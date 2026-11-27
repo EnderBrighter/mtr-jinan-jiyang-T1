@@ -1,0 +1,126 @@
+{
+  "parts": [
+    {
+      "names": [
+        "interior"
+      ],
+      "positionDefinitions": [
+        "origin"
+      ],
+      "renderStage": "INTERIOR"
+    },
+    {
+      "names": [
+        "shell"
+      ],
+      "positionDefinitions": [
+        "origin"
+      ],
+      "renderStage": "EXTERIOR"
+    },
+    {
+      "names": [
+        "glazing"
+      ],
+      "positionDefinitions": [
+        "origin"
+      ],
+      "renderStage": "INTERIOR_TRANSLUCENT"
+    },
+    {
+      "names": [
+        "passenger_lcd"
+      ],
+      "positionDefinitions": [
+        "origin"
+      ],
+      "renderStage": "EXTERIOR"
+    },
+    {
+      "names": [
+        "seats"
+      ],
+      "positionDefinitions": [
+        "origin"
+      ],
+      "renderStage": "INTERIOR"
+    },
+    {
+      "names": [
+        "lights"
+      ],
+      "positionDefinitions": [
+        "origin"
+      ],
+      "renderStage": "LIGHT"
+    },
+    {
+      "names": [
+        "headlights"
+      ],
+      "positionDefinitions": [
+        "origin"
+      ],
+      "renderStage": "ALWAYS_ON_LIGHT",
+      "condition": "ON_ROUTE_BACKWARDS"
+    },
+    {
+      "names": [
+        "taillights"
+      ],
+      "positionDefinitions": [
+        "origin"
+      ],
+      "renderStage": "ALWAYS_ON_LIGHT",
+      "condition": "ON_ROUTE_FORWARDS"
+    },
+    {
+      "names": [
+        "head_number"
+      ],
+      "positionDefinitions": [
+        "origin"
+      ],
+      "renderStage": "EXTERIOR"
+    },
+    {
+      "names": [
+        "cab_roof"
+      ],
+      "positionDefinitions": [
+        "origin"
+      ],
+      "renderStage": "EXTERIOR"
+    },
+    {
+      "names": [
+        "lcd"
+      ],
+      "positionDefinitions": [
+        "origin"
+      ],
+      "renderStage": "LIGHT"
+    }
+  ],
+  "modelYOffset": 0,
+  "gangwayWidth": 1.558,
+  "gangwayHeight": 2.339,
+  "gangwayYOffset": 0.35,
+  "gangwayZOffset": 0.275,
+  "barrierWidth": 2.583,
+  "barrierHeight": 2.96,
+  "barrierYOffset": 0.216,
+  "barrierZOffset": 0.265,
+  "gangwayInnerSideResource": "mtr:jiyang/textures/gangway_inner.png",
+  "barrierInnerSideResource": "mtr:jiyang/textures/gangway_skin.png",
+  "gangwayInnerTopResource": "mtr:jiyang/textures/gangway_inner.png",
+  "barrierInnerTopResource": "mtr:jiyang/textures/gangway_skin.png",
+  "gangwayInnerBottomResource": "mtr:jiyang/textures/gangway_floor.png",
+  "barrierInnerBottomResource": "mtr:jiyang/textures/gangway_base.png",
+  "gangwayOuterSideResource": "mtr:jiyang/textures/gangway_outer.png",
+  "barrierOuterSideResource": "mtr:jiyang/textures/gangway_skin.png",
+  "gangwayOuterTopResource": "mtr:jiyang/textures/gangway_outer.png",
+  "barrierOuterTopResource": "mtr:jiyang/textures/gangway_skin.png",
+  "gangwayOuterBottomResource": "mtr:jiyang/textures/gangway_floor.png",
+  "barrierOuterBottomResource": "mtr:jiyang/textures/gangway_base.png"
+}

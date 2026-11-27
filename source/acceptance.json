@@ -1,0 +1,177 @@
+{
+  "version": "v8",
+  "items": [
+    {
+      "id": "head_shape",
+      "requirement": "平直倾斜车头、T0101及白色圆角标识",
+      "implementation": "implemented",
+      "verification": "geometry + visual",
+      "in_game": "not marked passed without current-version observation"
+    },
+    {
+      "id": "doors",
+      "requirement": "门形、下部中心缝、上沿和侧边密封返回",
+      "implementation": "implemented",
+      "verification": "door sweep + jamb sightlines",
+      "in_game": "not marked passed without current-version observation"
+    },
+    {
+      "id": "doorway",
+      "requirement": "门洞、活动门和上下车范围使用相同翻转",
+      "implementation": "implemented",
+      "verification": "nativeDoorwayMatches",
+      "in_game": "not marked passed without current-version observation"
+    },
+    {
+      "id": "grid",
+      "requirement": "半格相位修正，三节12米，2米门洞",
+      "implementation": "implemented",
+      "verification": "gridAndThresholdChecks",
+      "in_game": "not marked passed without current-version observation"
+    },
+    {
+      "id": "middle_seats",
+      "requirement": "局部轮罩及座椅前落脚区",
+      "implementation": "implemented",
+      "verification": "middleSeatFootwellDepthM",
+      "in_game": "not marked passed without current-version observation"
+    },
+    {
+      "id": "wood",
+      "requirement": "木纹限定内侧固定端墙，不穿外壳",
+      "implementation": "implemented",
+      "verification": "wood bounds",
+      "in_game": "not marked passed without current-version observation"
+    },
+    {
+      "id": "gangway",
+      "requirement": "收短间隙、收窄内开口，原生活动矩形连接",
+      "implementation": "implemented",
+      "verification": "geometry; curve runtime pending",
+      "in_game": "not marked passed without current-version observation"
+    },
+    {
+      "id": "numbers",
+      "requirement": "三节T0101-1/-2/-3，独立OBJ材质绑定",
+      "implementation": "implemented",
+      "verification": "carNumberMaterialBindings",
+      "in_game": "not marked passed without current-version observation"
+    },
+    {
+      "id": "text",
+      "requirement": "牌面物理长宽比、单面贴纸、不拉伸",
+      "implementation": "implemented",
+      "verification": "artworkAspectChecks",
+      "in_game": "not marked passed without current-version observation"
+    },
+    {
+      "id": "reader",
+      "requirement": "薄圆角壳体、刷卡/扫码面板，排除包装",
+      "implementation": "implemented",
+      "verification": "visual + aspect",
+      "in_game": "not marked passed without current-version observation"
+    },
+    {
+      "id": "cab_glass",
+      "requirement": "单层灰青轻染色，不使用网点或透明盒体",
+      "implementation": "rendering path changed; in-game water verification pending",
+      "verification": "single surface; water runtime pending",
+      "in_game": "not marked passed without current-version observation"
+    },
+    {
+      "id": "console",
+      "requirement": "简洁图形，移除自拟标题，屏幕不被台面遮挡",
+      "implementation": "implemented",
+      "verification": "driverScreenSightlines",
+      "in_game": "not marked passed without current-version observation"
+    },
+    {
+      "id": "pantograph",
+      "requirement": "同首尔追加轨面基准校准接触高度",
+      "implementation": "implemented",
+      "verification": "pantographContactHeightM",
+      "in_game": "not marked passed without current-version observation"
+    },
+    {
+      "id": "livery",
+      "requirement": "中间车宽U形蓝青带与下探金线",
+      "implementation": "implemented",
+      "verification": "photo comparison",
+      "in_game": "not marked passed without current-version observation"
+    },
+    {
+      "id": "lcd",
+      "requirement": "贯通线路图、到站、换乘字样和开门图标",
+      "implementation": "implemented",
+      "verification": "Rhino paint previews",
+      "in_game": "not marked passed without current-version observation"
+    },
+    {
+      "id": "stop",
+      "requirement": "临停页面及火车图标",
+      "implementation": "implemented",
+      "verification": "Rhino state tests",
+      "in_game": "not marked passed without current-version observation"
+    },
+    {
+      "id": "route_cycles",
+      "requirement": "短线路重复轮次不重复绘制",
+      "implementation": "implemented",
+      "verification": "Rhino route dedup test",
+      "in_game": "not marked passed without current-version observation"
+    },
+    {
+      "id": "destination",
+      "requirement": "真实终点，短名静止、超长滚动，无数据不载客",
+      "implementation": "implemented",
+      "verification": "Rhino head integration tests",
+      "in_game": "not marked passed without current-version observation"
+    },
+    {
+      "id": "interior",
+      "requirement": "木纹墙、白顶、扶手、刷卡机，排除塑料泡沫胶带",
+      "implementation": "implemented",
+      "verification": "visual comparison",
+      "in_game": "not marked passed without current-version observation"
+    },
+    {
+      "id": "sources",
+      "requirement": "四条用户指定B站链接与来源说明",
+      "implementation": "implemented",
+      "verification": "README + SOURCES in ZIP",
+      "in_game": "not marked passed without current-version observation"
+    },
+    {
+      "id": "delivery",
+      "requirement": "更新预览、源场景及ZIP",
+      "implementation": "implemented",
+      "verification": "render + package checks",
+      "in_game": "not marked passed without current-version observation"
+    }
+  ],
+  "latest_changes": [
+    "Wheel casing recessed from exposed pod ends by at least 20 mm",
+    "Narrow door meeting stiles and visible lower seals",
+    "Repeated stop occurrences preserved",
+    "Two-row and circular route support",
+    "Arrival page aligned with user real-car reference",
+    "12 m nominal cars with 0.50 m visible connection gap",
+    "Open cab door and walkable native cab floor",
+    "Dedicated high-resolution T0101 front art",
+    "Temporary-stop detection no longer requires negative dwellTime",
+    "Native BB integer core and inflate fix for both interior/exterior doors",
+    "Recessed portal liner to avoid shared exterior surface",
+    "Flat-side normals isolated from window bevels",
+    "Off-centre single-bogie attitude replaced with two distinct rail samples and four visible bogies"
+  ],
+  "glass_water_status": "JCM vanilla translucent quad path replaces optimized OBJ glass; current-game observation required, not passed",
+  "door_verification": "224 integer-core cubes, exact inflated shape comparison, native uninﬂated bounds swept through 101 steps; not in-game acceptance",
+  "curve_pose_status": "Analytic 24040-state checks; saved consist must be rebuilt; current-version in-game verification pending",
+  "lcd_route_progress": {
+    "passed": "gray segments, nodes, text and interchange badges",
+    "future": "Jiyang teal",
+    "active": "Blinking red outline: 800 ms on, 800 ms off; interior empty; station text steady; no pink fill",
+    "verification": "Bundled JCM Rhino renders: sampled actual segment/node pixels, second-row reverse flow, repeated-name occurrences and both circular closing edges; runtime outline pixels and texture-cache invalidation in both blink phases",
+    "in_game": "pending current-revision observation"
+  }
+}

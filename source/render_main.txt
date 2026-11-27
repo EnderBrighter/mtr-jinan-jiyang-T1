@@ -1,0 +1,634 @@
+Compiled from "MainRenderer.java"
+public class org.mtr.mod.render.MainRenderer extends org.mtr.mapping.mapper.EntityRenderer<org.mtr.mod.entity.EntityRendering> implements org.mtr.mod.data.IGui {
+  private static long timerMillis;
+
+  private static long lastRenderedMillis;
+
+  public static final org.mtr.mod.render.WorkerThread WORKER_THREAD;
+
+  private static final int FLASHING_INTERVAL;
+
+  private static final int TOTAL_RENDER_STAGES;
+
+  private static final org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList<org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList<org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectArrayMap<org.mtr.mapping.holder.Identifier, org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList<java.util.function.BiConsumer<org.mtr.mapping.mapper.GraphicsHolder, org.mtr.mapping.holder.Vector3d>>>>> RENDERS;
+
+  private static final org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList<org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList<org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectArrayMap<org.mtr.mapping.holder.Identifier, org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList<java.util.function.BiConsumer<org.mtr.mapping.mapper.GraphicsHolder, org.mtr.mapping.holder.Vector3d>>>>> CURRENT_RENDERS;
+
+  public org.mtr.mod.render.MainRenderer(org.mtr.mapping.mapper.EntityRenderer$Argument);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #47                 // Method org/mtr/mapping/mapper/EntityRenderer."<init>":(Lorg/mtr/mapping/mapper/EntityRenderer$Argument;)V
+       5: return
+
+  public void render(org.mtr.mod.entity.EntityRendering, float, float, org.mtr.mapping.mapper.GraphicsHolder, int);
+    Code:
+       0: aload         4
+       2: aload_1
+       3: fload_3
+       4: invokevirtual #63                 // Method org/mtr/mod/entity/EntityRendering.getCameraPosVec2:(F)Lorg/mtr/mapping/holder/Vector3d;
+       7: invokestatic  #66                 // Method render:(Lorg/mtr/mapping/mapper/GraphicsHolder;Lorg/mtr/mapping/holder/Vector3d;)V
+      10: return
+
+  public boolean shouldRender2(org.mtr.mod.entity.EntityRendering, org.mtr.mapping.holder.Frustum, double, double, double);
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public org.mtr.mapping.holder.Identifier getTexture2(org.mtr.mod.entity.EntityRendering);
+    Code:
+       0: new           #83                 // class org/mtr/mapping/holder/Identifier
+       3: dup
+       4: ldc           #85                 // String
+       6: invokespecial #88                 // Method org/mtr/mapping/holder/Identifier."<init>":(Ljava/lang/String;)V
+       9: areturn
+
+  public static void render(org.mtr.mapping.mapper.GraphicsHolder, org.mtr.mapping.holder.Vector3d);
+    Code:
+       0: invokestatic  #95                 // Method org/mtr/mapping/holder/MinecraftClient.getInstance:()Lorg/mtr/mapping/holder/MinecraftClient;
+       3: astore_2
+       4: aload_2
+       5: invokevirtual #99                 // Method org/mtr/mapping/holder/MinecraftClient.getWorldMapped:()Lorg/mtr/mapping/holder/ClientWorld;
+       8: astore_3
+       9: aload_2
+      10: invokevirtual #103                // Method org/mtr/mapping/holder/MinecraftClient.getPlayerMapped:()Lorg/mtr/mapping/holder/ClientPlayerEntity;
+      13: astore        4
+      15: aload_3
+      16: ifnull        24
+      19: aload         4
+      21: ifnonnull     25
+      24: return
+      25: invokestatic  #113                // Method org/mtr/mapping/mapper/OptimizedRenderer.renderingShadows:()Z
+      28: ifeq          47
+      31: invokestatic  #119                // Method org/mtr/mod/config/Config.getClient:()Lorg/mtr/mod/config/Client;
+      34: invokevirtual #124                // Method org/mtr/mod/config/Client.getDisableShadowsForShaders:()Z
+      37: ifeq          41
+      40: return
+      41: lconst_0
+      42: lstore        5
+      44: goto          131
+      47: invokestatic  #128                // Method getMillisElapsed:()J
+      50: lstore        5
+      52: getstatic     #130                // Field timerMillis:J
+      55: lload         5
+      57: ladd
+      58: putstatic     #130                // Field timerMillis:J
+      61: invokestatic  #135                // Method org/mtr/mod/client/MinecraftClientData.getInstance:()Lorg/mtr/mod/client/MinecraftClientData;
+      64: getfield      #139                // Field org/mtr/mod/client/MinecraftClientData.blockedRailIds:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet;
+      67: invokevirtual #145                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet.clear:()V
+      70: invokestatic  #135                // Method org/mtr/mod/client/MinecraftClientData.getInstance:()Lorg/mtr/mod/client/MinecraftClientData;
+      73: getfield      #148                // Field org/mtr/mod/client/MinecraftClientData.vehicles:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet;
+      76: lload         5
+      78: invokedynamic #168,  0            // InvokeDynamic #0:accept:(J)Ljava/util/function/Consumer;
+      83: invokevirtual #172                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet.forEach:(Ljava/util/function/Consumer;)V
+      86: invokestatic  #135                // Method org/mtr/mod/client/MinecraftClientData.getInstance:()Lorg/mtr/mod/client/MinecraftClientData;
+      89: getfield      #175                // Field org/mtr/mod/client/MinecraftClientData.lifts:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet;
+      92: lload         5
+      94: aload         4
+      96: invokedynamic #185,  0            // InvokeDynamic #1:accept:(JLorg/mtr/mapping/holder/ClientPlayerEntity;)Ljava/util/function/Consumer;
+     101: invokevirtual #172                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet.forEach:(Ljava/util/function/Consumer;)V
+     104: invokestatic  #190                // Method org/mtr/mod/InitClient.getGameMillis:()J
+     107: putstatic     #192                // Field lastRenderedMillis:J
+     110: getstatic     #194                // Field WORKER_THREAD:Lorg/mtr/mod/render/WorkerThread;
+     113: invokevirtual #199                // Method org/mtr/mod/render/WorkerThread.start:()V
+     116: getstatic     #205                // Field org/mtr/mod/client/DynamicTextureCache.instance:Lorg/mtr/mod/client/DynamicTextureCache;
+     119: invokevirtual #208                // Method org/mtr/mod/client/DynamicTextureCache.tick:()V
+     122: invokestatic  #211                // Method org/mtr/mod/client/VehicleRidingMovement.tick:()V
+     125: getstatic     #217                // Field org/mtr/mod/data/ArrivalsCacheClient.INSTANCE:Lorg/mtr/mod/data/ArrivalsCacheClient;
+     128: invokevirtual #218                // Method org/mtr/mod/data/ArrivalsCacheClient.tick:()V
+     131: aload         4
+     133: invokevirtual #222                // Method org/mtr/mapping/holder/ClientPlayerEntity.getPos:()Lorg/mtr/mapping/holder/Vector3d;
+     136: aload_1
+     137: invokevirtual #228                // Method org/mtr/mapping/holder/Vector3d.subtract:(Lorg/mtr/mapping/holder/Vector3d;)Lorg/mtr/mapping/holder/Vector3d;
+     140: astore        7
+     142: lload         5
+     144: aload         7
+     146: invokestatic  #233                // Method org/mtr/mod/render/RenderVehicles.render:(JLorg/mtr/mapping/holder/Vector3d;)V
+     149: lload         5
+     151: aload         7
+     153: invokestatic  #236                // Method org/mtr/mod/render/RenderLifts.render:(JLorg/mtr/mapping/holder/Vector3d;)V
+     156: invokestatic  #240                // Method org/mtr/mod/render/RenderRails.render:()V
+     159: iconst_0
+     160: istore        8
+     162: iload         8
+     164: iconst_2
+     165: if_icmpge     277
+     168: iconst_0
+     169: istore        9
+     171: iload         9
+     173: invokestatic  #246                // Method org/mtr/mod/render/QueuedRenderLayer.values:()[Lorg/mtr/mod/render/QueuedRenderLayer;
+     176: arraylength
+     177: if_icmpge     271
+     180: getstatic     #248                // Field CURRENT_RENDERS:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+     183: iload         8
+     185: invokevirtual #254                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+     188: checkcast     #250                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+     191: iload         9
+     193: invokevirtual #254                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+     196: checkcast     #256                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectArrayMap
+     199: invokevirtual #257                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectArrayMap.clear:()V
+     202: getstatic     #248                // Field CURRENT_RENDERS:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+     205: iload         8
+     207: invokevirtual #254                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+     210: checkcast     #250                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+     213: iload         9
+     215: invokevirtual #254                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+     218: checkcast     #256                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectArrayMap
+     221: getstatic     #259                // Field RENDERS:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+     224: iload         8
+     226: invokevirtual #254                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+     229: checkcast     #250                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+     232: iload         9
+     234: invokevirtual #254                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+     237: checkcast     #261                // class java/util/Map
+     240: invokevirtual #265                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectArrayMap.putAll:(Ljava/util/Map;)V
+     243: getstatic     #259                // Field RENDERS:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+     246: iload         8
+     248: invokevirtual #254                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+     251: checkcast     #250                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+     254: iload         9
+     256: invokevirtual #254                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+     259: checkcast     #256                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectArrayMap
+     262: invokevirtual #257                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectArrayMap.clear:()V
+     265: iinc          9, 1
+     268: goto          171
+     271: iinc          8, 1
+     274: goto          162
+     277: iconst_0
+     278: istore        8
+     280: iload         8
+     282: iconst_2
+     283: if_icmpge     349
+     286: iconst_0
+     287: istore        9
+     289: iload         9
+     291: invokestatic  #246                // Method org/mtr/mod/render/QueuedRenderLayer.values:()[Lorg/mtr/mod/render/QueuedRenderLayer;
+     294: arraylength
+     295: if_icmpge     343
+     298: invokestatic  #246                // Method org/mtr/mod/render/QueuedRenderLayer.values:()[Lorg/mtr/mod/render/QueuedRenderLayer;
+     301: iload         9
+     303: aaload
+     304: astore        10
+     306: getstatic     #248                // Field CURRENT_RENDERS:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+     309: iload         8
+     311: invokevirtual #254                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+     314: checkcast     #250                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+     317: iload         9
+     319: invokevirtual #254                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+     322: checkcast     #256                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectArrayMap
+     325: aload         10
+     327: aload_0
+     328: aload_1
+     329: invokedynamic #277,  0            // InvokeDynamic #2:accept:(Lorg/mtr/mod/render/QueuedRenderLayer;Lorg/mtr/mapping/mapper/GraphicsHolder;Lorg/mtr/mapping/holder/Vector3d;)Ljava/util/function/BiConsumer;
+     334: invokevirtual #280                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectArrayMap.forEach:(Ljava/util/function/BiConsumer;)V
+     337: iinc          9, 1
+     340: goto          289
+     343: iinc          8, 1
+     346: goto          280
+     349: getstatic     #286                // Field org/mtr/mod/client/CustomResourceLoader.OPTIMIZED_RENDERER_WRAPPER:Lorg/mtr/mod/resource/OptimizedRendererWrapper;
+     352: invokestatic  #119                // Method org/mtr/mod/config/Config.getClient:()Lorg/mtr/mod/config/Client;
+     355: invokevirtual #289                // Method org/mtr/mod/config/Client.getHideTranslucentParts:()Z
+     358: ifne          365
+     361: iconst_1
+     362: goto          366
+     365: iconst_0
+     366: invokevirtual #296                // Method org/mtr/mod/resource/OptimizedRendererWrapper.render:(Z)V
+     369: return
+
+  public static void scheduleRender(org.mtr.mapping.holder.Identifier, boolean, org.mtr.mod.render.QueuedRenderLayer, java.util.function.BiConsumer<org.mtr.mapping.mapper.GraphicsHolder, org.mtr.mapping.holder.Vector3d>);
+    Code:
+       0: aload_0
+       1: ifnull        49
+       4: getstatic     #259                // Field RENDERS:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+       7: iload_1
+       8: ifeq          15
+      11: iconst_1
+      12: goto          16
+      15: iconst_0
+      16: invokevirtual #254                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+      19: checkcast     #250                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+      22: aload_2
+      23: invokevirtual #321                // Method org/mtr/mod/render/QueuedRenderLayer.ordinal:()I
+      26: invokevirtual #254                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+      29: checkcast     #256                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectArrayMap
+      32: aload_0
+      33: invokedynamic #332,  0            // InvokeDynamic #3:get:()Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectFunction;
+      38: invokevirtual #336                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectArrayMap.computeIfAbsent:(Ljava/lang/Object;Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectFunction;)Ljava/lang/Object;
+      41: checkcast     #250                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+      44: aload_3
+      45: invokevirtual #340                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.add:(Ljava/lang/Object;)Z
+      48: pop
+      49: return
+
+  public static void scheduleRender(org.mtr.mod.render.QueuedRenderLayer, java.util.function.BiConsumer<org.mtr.mapping.mapper.GraphicsHolder, org.mtr.mapping.holder.Vector3d>);
+    Code:
+       0: new           #83                 // class org/mtr/mapping/holder/Identifier
+       3: dup
+       4: ldc           #85                 // String
+       6: invokespecial #88                 // Method org/mtr/mapping/holder/Identifier."<init>":(Ljava/lang/String;)V
+       9: iconst_0
+      10: aload_0
+      11: aload_1
+      12: invokestatic  #348                // Method scheduleRender:(Lorg/mtr/mapping/holder/Identifier;ZLorg/mtr/mod/render/QueuedRenderLayer;Ljava/util/function/BiConsumer;)V
+      15: return
+
+  public static void cancelRender(org.mtr.mapping.holder.Identifier);
+    Code:
+       0: getstatic     #259                // Field RENDERS:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+       3: aload_0
+       4: invokedynamic #359,  0            // InvokeDynamic #4:accept:(Lorg/mtr/mapping/holder/Identifier;)Ljava/util/function/Consumer;
+       9: invokevirtual #360                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.forEach:(Ljava/util/function/Consumer;)V
+      12: getstatic     #248                // Field CURRENT_RENDERS:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+      15: aload_0
+      16: invokedynamic #365,  0            // InvokeDynamic #5:accept:(Lorg/mtr/mapping/holder/Identifier;)Ljava/util/function/Consumer;
+      21: invokevirtual #360                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.forEach:(Ljava/util/function/Consumer;)V
+      24: return
+
+  public static long getTimerMillis();
+    Code:
+       0: getstatic     #130                // Field timerMillis:J
+       3: lreturn
+
+  public static java.lang.String getInterchangeRouteNames(java.util.function.Consumer<java.util.function.BiConsumer<java.lang.String, org.mtr.core.data.InterchangeColorsForStationName>>);
+    Code:
+       0: new           #250                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+       3: dup
+       4: invokespecial #372                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList."<init>":()V
+       7: astore_1
+       8: aload_0
+       9: aload_1
+      10: invokedynamic #382,  0            // InvokeDynamic #6:accept:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;)Ljava/util/function/BiConsumer;
+      15: invokeinterface #386,  2          // InterfaceMethod java/util/function/Consumer.accept:(Ljava/lang/Object;)V
+      20: aload_1
+      21: invokestatic  #390                // InterfaceMethod org/mtr/mod/data/IGui.mergeStationsWithCommas:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;)Ljava/lang/String;
+      24: areturn
+
+  public static int getFlashingLight();
+    Code:
+       0: ldc2_w        #396                // double 6.283185307179586d
+       3: invokestatic  #399                // Method getTimerMillis:()J
+       6: ldc2_w        #400                // long 1000l
+       9: lrem
+      10: l2d
+      11: dmul
+      12: ldc2_w        #402                // double 1000.0d
+      15: ddiv
+      16: invokestatic  #409                // Method java/lang/Math.sin:(D)D
+      19: dconst_1
+      20: dadd
+      21: ldc2_w        #410                // double 2.0d
+      24: ddiv
+      25: ldc2_w        #412                // double 15.0d
+      28: dmul
+      29: invokestatic  #417                // Method java/lang/Math.round:(D)J
+      32: l2i
+      33: istore_0
+      34: iload_0
+      35: iload_0
+      36: invokestatic  #423                // Method org/mtr/mapping/holder/LightmapTextureManager.pack:(II)I
+      39: ireturn
+
+  public static int getFlashingColor(int, int);
+    Code:
+       0: ldc2_w        #396                // double 6.283185307179586d
+       3: invokestatic  #399                // Method getTimerMillis:()J
+       6: ldc2_w        #400                // long 1000l
+       9: lrem
+      10: l2d
+      11: dmul
+      12: ldc2_w        #402                // double 1000.0d
+      15: ddiv
+      16: invokestatic  #409                // Method java/lang/Math.sin:(D)D
+      19: dconst_1
+      20: dadd
+      21: ldc2_w        #410                // double 2.0d
+      24: ddiv
+      25: dstore_2
+      26: new           #429                // class java/awt/Color
+      29: dup
+      30: iload_0
+      31: invokespecial #432                // Method java/awt/Color."<init>":(I)V
+      34: astore        4
+      36: new           #429                // class java/awt/Color
+      39: dup
+      40: aload         4
+      42: invokevirtual #435                // Method java/awt/Color.getRed:()I
+      45: i2d
+      46: dconst_1
+      47: dload_2
+      48: iload_1
+      49: i2d
+      50: dmul
+      51: invokestatic  #439                // Method java/lang/Math.min:(DD)D
+      54: dmul
+      55: d2i
+      56: aload         4
+      58: invokevirtual #442                // Method java/awt/Color.getGreen:()I
+      61: i2d
+      62: dconst_1
+      63: dload_2
+      64: iload_1
+      65: i2d
+      66: dmul
+      67: invokestatic  #439                // Method java/lang/Math.min:(DD)D
+      70: dmul
+      71: d2i
+      72: aload         4
+      74: invokevirtual #445                // Method java/awt/Color.getBlue:()I
+      77: i2d
+      78: dconst_1
+      79: dload_2
+      80: iload_1
+      81: i2d
+      82: dmul
+      83: invokestatic  #439                // Method java/lang/Math.min:(DD)D
+      86: dmul
+      87: d2i
+      88: invokespecial #448                // Method java/awt/Color."<init>":(III)V
+      91: invokevirtual #451                // Method java/awt/Color.getRGB:()I
+      94: ireturn
+
+  private static long getMillisElapsed();
+    Code:
+       0: invokestatic  #190                // Method org/mtr/mod/InitClient.getGameMillis:()J
+       3: getstatic     #192                // Field lastRenderedMillis:J
+       6: lsub
+       7: lstore_0
+       8: invokestatic  #95                 // Method org/mtr/mapping/holder/MinecraftClient.getInstance:()Lorg/mtr/mapping/holder/MinecraftClient;
+      11: invokevirtual #458                // Method org/mtr/mapping/holder/MinecraftClient.getLastFrameDuration:()F
+      14: ldc_w         #459                // float 50.0f
+      17: fmul
+      18: f2l
+      19: lstore_2
+      20: lload_2
+      21: lload_0
+      22: lsub
+      23: invokestatic  #463                // Method java/lang/Math.abs:(J)J
+      26: ldc2_w        #464                // long 50l
+      29: lcmp
+      30: ifge          37
+      33: lload_2
+      34: goto          38
+      37: lload_0
+      38: lreturn
+
+  public boolean shouldRender2(org.mtr.mapping.mapper.EntityExtension, org.mtr.mapping.holder.Frustum, double, double, double);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: checkcast     #59                 // class org/mtr/mod/entity/EntityRendering
+       5: aload_2
+       6: dload_3
+       7: dload         5
+       9: dload         7
+      11: invokevirtual #469                // Method shouldRender2:(Lorg/mtr/mod/entity/EntityRendering;Lorg/mtr/mapping/holder/Frustum;DDD)Z
+      14: ireturn
+
+  public org.mtr.mapping.holder.Identifier getTexture2(org.mtr.mapping.mapper.EntityExtension);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: checkcast     #59                 // class org/mtr/mod/entity/EntityRendering
+       5: invokevirtual #472                // Method getTexture2:(Lorg/mtr/mod/entity/EntityRendering;)Lorg/mtr/mapping/holder/Identifier;
+       8: areturn
+
+  public void render(org.mtr.mapping.mapper.EntityExtension, float, float, org.mtr.mapping.mapper.GraphicsHolder, int);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: checkcast     #59                 // class org/mtr/mod/entity/EntityRendering
+       5: fload_2
+       6: fload_3
+       7: aload         4
+       9: iload         5
+      11: invokevirtual #475                // Method render:(Lorg/mtr/mod/entity/EntityRendering;FFLorg/mtr/mapping/mapper/GraphicsHolder;I)V
+      14: return
+
+  private static void lambda$getInterchangeRouteNames$10(org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList, java.lang.String, org.mtr.core.data.InterchangeColorsForStationName);
+    Code:
+       0: aload_2
+       1: aload_0
+       2: invokedynamic #487,  0            // InvokeDynamic #7:accept:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;)Lorg/mtr/core/data/InterchangeColorsForStationName$ColorConsumer;
+       7: invokevirtual #490                // Method org/mtr/core/data/InterchangeColorsForStationName.forEach:(Lorg/mtr/core/data/InterchangeColorsForStationName$ColorConsumer;)V
+      10: return
+
+  private static void lambda$getInterchangeRouteNames$9(org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList, int, org.mtr.core.data.InterchangeRouteNamesForColor);
+    Code:
+       0: aload_2
+       1: aload_0
+       2: dup
+       3: invokestatic  #498                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+       6: pop
+       7: invokedynamic #503,  0            // InvokeDynamic #8:accept:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;)Ljava/util/function/Consumer;
+      12: invokevirtual #506                // Method org/mtr/core/data/InterchangeRouteNamesForColor.forEach:(Ljava/util/function/Consumer;)V
+      15: return
+
+  private static void lambda$cancelRender$8(org.mtr.mapping.holder.Identifier, org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: invokedynamic #516,  0            // InvokeDynamic #9:accept:(Lorg/mtr/mapping/holder/Identifier;)Ljava/util/function/Consumer;
+       7: invokevirtual #360                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.forEach:(Ljava/util/function/Consumer;)V
+      10: return
+
+  private static void lambda$cancelRender$7(org.mtr.mapping.holder.Identifier, org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectArrayMap);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: invokevirtual #520                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectArrayMap.remove:(Ljava/lang/Object;)Ljava/lang/Object;
+       5: pop
+       6: return
+
+  private static void lambda$cancelRender$6(org.mtr.mapping.holder.Identifier, org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: invokedynamic #526,  0            // InvokeDynamic #10:accept:(Lorg/mtr/mapping/holder/Identifier;)Ljava/util/function/Consumer;
+       7: invokevirtual #360                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.forEach:(Ljava/util/function/Consumer;)V
+      10: return
+
+  private static void lambda$cancelRender$5(org.mtr.mapping.holder.Identifier, org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectArrayMap);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: invokevirtual #520                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectArrayMap.remove:(Ljava/lang/Object;)Ljava/lang/Object;
+       5: pop
+       6: return
+
+  private static org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList lambda$scheduleRender$4(java.lang.Object);
+    Code:
+       0: new           #250                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+       3: dup
+       4: invokespecial #372                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList."<init>":()V
+       7: areturn
+
+  private static void lambda$render$3(org.mtr.mod.render.QueuedRenderLayer, org.mtr.mapping.mapper.GraphicsHolder, org.mtr.mapping.holder.Vector3d, org.mtr.mapping.holder.Identifier, org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList);
+    Code:
+       0: getstatic     #533                // Field org/mtr/mod/render/MainRenderer$1.$SwitchMap$org$mtr$mod$render$QueuedRenderLayer:[I
+       3: aload_0
+       4: invokevirtual #321                // Method org/mtr/mod/render/QueuedRenderLayer.ordinal:()I
+       7: iaload
+       8: tableswitch   { // 1 to 8
+                     1: 56
+                     2: 66
+                     3: 76
+                     4: 85
+                     5: 94
+                     6: 103
+                     7: 112
+                     8: 121
+               default: 129
+          }
+      56: aload_3
+      57: iconst_0
+      58: invokestatic  #539                // Method org/mtr/mod/render/MoreRenderLayers.getLight:(Lorg/mtr/mapping/holder/Identifier;Z)Lorg/mtr/mapping/holder/RenderLayer;
+      61: astore        5
+      63: goto          132
+      66: aload_3
+      67: iconst_1
+      68: invokestatic  #539                // Method org/mtr/mod/render/MoreRenderLayers.getLight:(Lorg/mtr/mapping/holder/Identifier;Z)Lorg/mtr/mapping/holder/RenderLayer;
+      71: astore        5
+      73: goto          132
+      76: aload_3
+      77: invokestatic  #543                // Method org/mtr/mod/render/MoreRenderLayers.getLight2:(Lorg/mtr/mapping/holder/Identifier;)Lorg/mtr/mapping/holder/RenderLayer;
+      80: astore        5
+      82: goto          132
+      85: aload_3
+      86: invokestatic  #546                // Method org/mtr/mod/render/MoreRenderLayers.getInterior:(Lorg/mtr/mapping/holder/Identifier;)Lorg/mtr/mapping/holder/RenderLayer;
+      89: astore        5
+      91: goto          132
+      94: aload_3
+      95: invokestatic  #549                // Method org/mtr/mod/render/MoreRenderLayers.getInteriorTranslucent:(Lorg/mtr/mapping/holder/Identifier;)Lorg/mtr/mapping/holder/RenderLayer;
+      98: astore        5
+     100: goto          132
+     103: aload_3
+     104: invokestatic  #552                // Method org/mtr/mod/render/MoreRenderLayers.getExterior:(Lorg/mtr/mapping/holder/Identifier;)Lorg/mtr/mapping/holder/RenderLayer;
+     107: astore        5
+     109: goto          132
+     112: aload_3
+     113: invokestatic  #555                // Method org/mtr/mod/render/MoreRenderLayers.getExteriorTranslucent:(Lorg/mtr/mapping/holder/Identifier;)Lorg/mtr/mapping/holder/RenderLayer;
+     116: astore        5
+     118: goto          132
+     121: invokestatic  #561                // Method org/mtr/mapping/holder/RenderLayer.getLines:()Lorg/mtr/mapping/holder/RenderLayer;
+     124: astore        5
+     126: goto          132
+     129: aconst_null
+     130: astore        5
+     132: aload         5
+     134: ifnull        143
+     137: aload_1
+     138: aload         5
+     140: invokevirtual #565                // Method org/mtr/mapping/mapper/GraphicsHolder.createVertexConsumer:(Lorg/mtr/mapping/holder/RenderLayer;)V
+     143: aload         4
+     145: aload_1
+     146: aload_2
+     147: invokedynamic #574,  0            // InvokeDynamic #11:accept:(Lorg/mtr/mapping/mapper/GraphicsHolder;Lorg/mtr/mapping/holder/Vector3d;)Ljava/util/function/Consumer;
+     152: invokevirtual #360                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.forEach:(Ljava/util/function/Consumer;)V
+     155: return
+
+  private static void lambda$render$2(org.mtr.mapping.mapper.GraphicsHolder, org.mtr.mapping.holder.Vector3d, java.util.function.BiConsumer);
+    Code:
+       0: aload_2
+       1: aload_0
+       2: aload_1
+       3: invokeinterface #579,  3          // InterfaceMethod java/util/function/BiConsumer.accept:(Ljava/lang/Object;Ljava/lang/Object;)V
+       8: return
+
+  private static void lambda$render$1(long, org.mtr.mapping.holder.ClientPlayerEntity, org.mtr.core.data.Lift);
+    Code:
+       0: aload_3
+       1: lload_0
+       2: invokevirtual #585                // Method org/mtr/core/data/Lift.tick:(J)V
+       5: aload_3
+       6: invokevirtual #588                // Method org/mtr/core/data/Lift.getId:()J
+       9: invokestatic  #592                // Method org/mtr/mod/client/VehicleRidingMovement.isRiding:(J)Z
+      12: ifeq          48
+      15: invokestatic  #595                // Method org/mtr/mod/client/VehicleRidingMovement.showShiftProgressBar:()Z
+      18: ifeq          48
+      21: aload_2
+      22: getstatic     #599                // Field org/mtr/mod/generated/lang/TranslationProvider.GUI_MTR_PRESS_TO_SELECT_FLOOR:Lorg/mtr/mod/generated/lang/TranslationProvider$TranslationHolder;
+      25: iconst_1
+      26: anewarray     #601                // class java/lang/Object
+      29: dup
+      30: iconst_0
+      31: getstatic     #607                // Field org/mtr/mod/KeyBindings.LIFT_MENU:Lorg/mtr/mapping/holder/KeyBinding;
+      34: invokevirtual #613                // Method org/mtr/mapping/holder/KeyBinding.getBoundKeyLocalizedText:()Lorg/mtr/mapping/holder/Text;
+      37: invokevirtual #619                // Method org/mtr/mapping/holder/Text.getString:()Ljava/lang/String;
+      40: aastore
+      41: invokevirtual #623                // Method org/mtr/mod/generated/lang/TranslationProvider$TranslationHolder.getText:([Ljava/lang/Object;)Lorg/mtr/mapping/holder/Text;
+      44: iconst_1
+      45: invokevirtual #627                // Method org/mtr/mapping/holder/ClientPlayerEntity.sendMessage:(Lorg/mtr/mapping/holder/Text;Z)V
+      48: return
+
+  private static void lambda$render$0(long, org.mtr.mod.data.VehicleExtension);
+    Code:
+       0: aload_2
+       1: lload_0
+       2: invokevirtual #634                // Method org/mtr/mod/data/VehicleExtension.simulate:(J)V
+       5: return
+
+  static {};
+    Code:
+       0: new           #196                // class org/mtr/mod/render/WorkerThread
+       3: dup
+       4: invokespecial #637                // Method org/mtr/mod/render/WorkerThread."<init>":()V
+       7: putstatic     #194                // Field WORKER_THREAD:Lorg/mtr/mod/render/WorkerThread;
+      10: new           #250                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+      13: dup
+      14: iconst_2
+      15: invokespecial #638                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList."<init>":(I)V
+      18: putstatic     #259                // Field RENDERS:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+      21: new           #250                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+      24: dup
+      25: iconst_2
+      26: invokespecial #638                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList."<init>":(I)V
+      29: putstatic     #248                // Field CURRENT_RENDERS:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+      32: iconst_0
+      33: istore_0
+      34: iload_0
+      35: iconst_2
+      36: if_icmpge     125
+      39: invokestatic  #246                // Method org/mtr/mod/render/QueuedRenderLayer.values:()[Lorg/mtr/mod/render/QueuedRenderLayer;
+      42: arraylength
+      43: istore_1
+      44: new           #250                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+      47: dup
+      48: iload_1
+      49: invokespecial #638                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList."<init>":(I)V
+      52: astore_2
+      53: new           #250                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+      56: dup
+      57: iload_1
+      58: invokespecial #638                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList."<init>":(I)V
+      61: astore_3
+      62: iconst_0
+      63: istore        4
+      65: iload         4
+      67: iload_1
+      68: if_icmpge     103
+      71: aload_2
+      72: iload         4
+      74: new           #256                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectArrayMap
+      77: dup
+      78: invokespecial #639                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectArrayMap."<init>":()V
+      81: invokevirtual #642                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.add:(ILjava/lang/Object;)V
+      84: aload_3
+      85: iload         4
+      87: new           #256                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectArrayMap
+      90: dup
+      91: invokespecial #639                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectArrayMap."<init>":()V
+      94: invokevirtual #642                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.add:(ILjava/lang/Object;)V
+      97: iinc          4, 1
+     100: goto          65
+     103: getstatic     #259                // Field RENDERS:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+     106: iload_0
+     107: aload_2
+     108: invokevirtual #642                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.add:(ILjava/lang/Object;)V
+     111: getstatic     #248                // Field CURRENT_RENDERS:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+     114: iload_0
+     115: aload_3
+     116: invokevirtual #642                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.add:(ILjava/lang/Object;)V
+     119: iinc          0, 1
+     122: goto          34
+     125: return
+}

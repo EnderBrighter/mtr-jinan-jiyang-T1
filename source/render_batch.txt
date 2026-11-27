@@ -1,0 +1,127 @@
+Compiled from "BatchManager.java"
+public final class org.mtr.mapping.render.batch.BatchManager {
+  private final java.util.Map<org.mtr.mapping.render.batch.MaterialProperties, java.util.List<org.mtr.mapping.render.batch.BatchManager$RenderCall>> opaqueBatches;
+
+  private final java.util.Map<org.mtr.mapping.render.batch.MaterialProperties, java.util.List<org.mtr.mapping.render.batch.BatchManager$RenderCall>> cutoutBatches;
+
+  private final java.util.Map<org.mtr.mapping.render.batch.MaterialProperties, java.util.List<org.mtr.mapping.render.batch.BatchManager$RenderCall>> translucentBatches;
+
+  public org.mtr.mapping.render.batch.BatchManager();
+    Code:
+       0: aload_0
+       1: invokespecial #22                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: new           #24                 // class java/util/HashMap
+       8: dup
+       9: invokespecial #25                 // Method java/util/HashMap."<init>":()V
+      12: putfield      #27                 // Field opaqueBatches:Ljava/util/Map;
+      15: aload_0
+      16: new           #24                 // class java/util/HashMap
+      19: dup
+      20: invokespecial #25                 // Method java/util/HashMap."<init>":()V
+      23: putfield      #29                 // Field cutoutBatches:Ljava/util/Map;
+      26: aload_0
+      27: new           #24                 // class java/util/HashMap
+      30: dup
+      31: invokespecial #25                 // Method java/util/HashMap."<init>":()V
+      34: putfield      #31                 // Field translucentBatches:Ljava/util/Map;
+      37: return
+
+  public void queue(java.util.List<org.mtr.mapping.render.object.VertexArray>, org.mtr.mapping.render.vertex.VertexAttributeState);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: aload_2
+       3: invokedynamic #58,  0             // InvokeDynamic #0:accept:(Lorg/mtr/mapping/render/batch/BatchManager;Lorg/mtr/mapping/render/vertex/VertexAttributeState;)Ljava/util/function/Consumer;
+       8: invokeinterface #64,  2           // InterfaceMethod java/util/List.forEach:(Ljava/util/function/Consumer;)V
+      13: return
+
+  public void queue(org.mtr.mapping.render.object.VertexArray, org.mtr.mapping.render.vertex.VertexAttributeState);
+    Code:
+       0: aload_1
+       1: getfield      #75                 // Field org/mtr/mapping/render/object/VertexArray.materialProperties:Lorg/mtr/mapping/render/batch/MaterialProperties;
+       4: astore_3
+       5: aload_3
+       6: getfield      #81                 // Field org/mtr/mapping/render/batch/MaterialProperties.translucent:Z
+       9: ifeq          19
+      12: aload_0
+      13: getfield      #31                 // Field translucentBatches:Ljava/util/Map;
+      16: goto          37
+      19: aload_3
+      20: getfield      #84                 // Field org/mtr/mapping/render/batch/MaterialProperties.cutoutHack:Z
+      23: ifeq          33
+      26: aload_0
+      27: getfield      #29                 // Field cutoutBatches:Ljava/util/Map;
+      30: goto          37
+      33: aload_0
+      34: getfield      #27                 // Field opaqueBatches:Ljava/util/Map;
+      37: aload_3
+      38: invokedynamic #98,  0             // InvokeDynamic #1:apply:()Ljava/util/function/Function;
+      43: invokeinterface #102,  3          // InterfaceMethod java/util/Map.computeIfAbsent:(Ljava/lang/Object;Ljava/util/function/Function;)Ljava/lang/Object;
+      48: checkcast     #60                 // class java/util/List
+      51: new           #7                  // class org/mtr/mapping/render/batch/BatchManager$RenderCall
+      54: dup
+      55: aload_1
+      56: aload_2
+      57: invokespecial #104                // Method org/mtr/mapping/render/batch/BatchManager$RenderCall."<init>":(Lorg/mtr/mapping/render/object/VertexArray;Lorg/mtr/mapping/render/vertex/VertexAttributeState;)V
+      60: invokeinterface #108,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      65: pop
+      66: return
+
+  public void drawAll(org.mtr.mapping.render.shader.ShaderManager, boolean);
+    Code:
+       0: aload_0
+       1: getfield      #27                 // Field opaqueBatches:Ljava/util/Map;
+       4: aload_1
+       5: invokestatic  #117                // Method drawBatch:(Ljava/util/Map;Lorg/mtr/mapping/render/shader/ShaderManager;)V
+       8: aload_0
+       9: getfield      #29                 // Field cutoutBatches:Ljava/util/Map;
+      12: aload_1
+      13: invokestatic  #117                // Method drawBatch:(Ljava/util/Map;Lorg/mtr/mapping/render/shader/ShaderManager;)V
+      16: iload_2
+      17: ifeq          28
+      20: aload_0
+      21: getfield      #31                 // Field translucentBatches:Ljava/util/Map;
+      24: aload_1
+      25: invokestatic  #117                // Method drawBatch:(Ljava/util/Map;Lorg/mtr/mapping/render/shader/ShaderManager;)V
+      28: return
+
+  private static void drawBatch(java.util.Map<org.mtr.mapping.render.batch.MaterialProperties, java.util.List<org.mtr.mapping.render.batch.BatchManager$RenderCall>>, org.mtr.mapping.render.shader.ShaderManager);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokedynamic #132,  0            // InvokeDynamic #2:accept:(Lorg/mtr/mapping/render/shader/ShaderManager;)Ljava/util/function/BiConsumer;
+       7: invokeinterface #135,  2          // InterfaceMethod java/util/Map.forEach:(Ljava/util/function/BiConsumer;)V
+      12: aload_0
+      13: invokeinterface #138,  1          // InterfaceMethod java/util/Map.clear:()V
+      18: return
+
+  private static void lambda$drawBatch$2(org.mtr.mapping.render.shader.ShaderManager, org.mtr.mapping.render.batch.MaterialProperties, java.util.List);
+    Code:
+       0: aload_2
+       1: ifnull        24
+       4: aload_0
+       5: aload_1
+       6: invokevirtual #145                // Method org/mtr/mapping/render/shader/ShaderManager.setupShaderBatchState:(Lorg/mtr/mapping/render/batch/MaterialProperties;)V
+       9: aload_2
+      10: invokedynamic #154,  0            // InvokeDynamic #3:accept:()Ljava/util/function/Consumer;
+      15: invokeinterface #64,  2           // InterfaceMethod java/util/List.forEach:(Ljava/util/function/Consumer;)V
+      20: aload_0
+      21: invokevirtual #157                // Method org/mtr/mapping/render/shader/ShaderManager.cleanupShaderBatchState:()V
+      24: return
+
+  private static java.util.List lambda$queue$1(org.mtr.mapping.render.batch.MaterialProperties);
+    Code:
+       0: new           #160                // class java/util/ArrayList
+       3: dup
+       4: invokespecial #161                // Method java/util/ArrayList."<init>":()V
+       7: areturn
+
+  private void lambda$queue$0(org.mtr.mapping.render.vertex.VertexAttributeState, org.mtr.mapping.render.object.VertexArray);
+    Code:
+       0: aload_0
+       1: aload_2
+       2: aload_1
+       3: invokevirtual #163                // Method queue:(Lorg/mtr/mapping/render/object/VertexArray;Lorg/mtr/mapping/render/vertex/VertexAttributeState;)V
+       6: return
+}

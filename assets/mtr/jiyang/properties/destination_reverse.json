@@ -1,0 +1,25 @@
+{
+  "modelYOffset": 0,
+  "parts": [
+    {
+      "names": [
+        "destination"
+      ],
+      "positionDefinitions": [
+        "flipped"
+      ],
+      "type": "DISPLAY",
+      "displayType": "DESTINATION",
+      "displayDefaultText": "济阳线",
+      "displayColor": "FFA879",
+      "displayColorCjk": "FFA879",
+      "displayMaxLineHeight": 2,
+      "displayCjkSizeRatio": 1.8,
+      "displayOptions": [
+        "SINGLE_LINE",
+        "SCROLL_NORMAL",
+        "CYCLE_LANGUAGES"
+      ]
+    }
+  ]
+}

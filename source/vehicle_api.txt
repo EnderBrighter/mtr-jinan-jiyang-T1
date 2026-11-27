@@ -1,0 +1,947 @@
+Compiled from "VehicleWrapper.java"
+public class com.lx862.mtrscripting.mod.impl.mtr.vehicle.VehicleWrapper {
+  private static final int FULL_NOTCH_LEVEL;
+
+  protected final org.mtr.mod.data.VehicleExtension vehicleExtension;
+
+  protected final com.lx862.mtrscripting.mod.impl.mtr.vehicle.VehicleWrapper$StopsData stopsData;
+
+  protected final org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList<org.mtr.mod.render.PositionAndRotation> posAndRotations;
+
+  public final boolean[] doorLeftOpen;
+
+  public final boolean[] doorRightOpen;
+
+  private final boolean anyVehicleCarVisible;
+
+  public com.lx862.mtrscripting.mod.impl.mtr.vehicle.VehicleWrapper(com.lx862.mtrscripting.mod.impl.mtr.vehicle.VehicleScriptContext$DataFetchMode, org.mtr.mod.data.VehicleExtension);
+    Code:
+       0: aload_0
+       1: invokespecial #45                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_2
+       6: putfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       9: aload_0
+      10: aload_0
+      11: invokevirtual #51                 // Method getCarCount:()I
+      14: newarray       boolean
+      16: putfield      #53                 // Field doorLeftOpen:[Z
+      19: aload_0
+      20: aload_0
+      21: invokevirtual #51                 // Method getCarCount:()I
+      24: newarray       boolean
+      26: putfield      #55                 // Field doorRightOpen:[Z
+      29: iconst_0
+      30: istore_3
+      31: aload_2
+      32: getfield      #61                 // Field org/mtr/mod/data/VehicleExtension.persistentVehicleData:Lorg/mtr/mod/data/PersistentVehicleData;
+      35: getfield      #66                 // Field org/mtr/mod/data/PersistentVehicleData.rayTracing:[Z
+      38: astore        4
+      40: aload         4
+      42: arraylength
+      43: istore        5
+      45: iconst_0
+      46: istore        6
+      48: iload         6
+      50: iload         5
+      52: if_icmpge     78
+      55: aload         4
+      57: iload         6
+      59: baload
+      60: istore        7
+      62: iload         7
+      64: ifeq          72
+      67: iconst_1
+      68: istore_3
+      69: goto          78
+      72: iinc          6, 1
+      75: goto          48
+      78: aload_0
+      79: iload_3
+      80: putfield      #69                 // Field anyVehicleCarVisible:Z
+      83: aload_0
+      84: aload_2
+      85: lconst_0
+      86: invokevirtual #73                 // Method org/mtr/mod/data/VehicleExtension.getSmoothedVehicleCarsAndPositions:(J)Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+      89: invokevirtual #79                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.stream:()Ljava/util/stream/Stream;
+      92: aload_2
+      93: invokedynamic #99,  0             // InvokeDynamic #0:apply:(Lorg/mtr/mod/data/VehicleExtension;)Ljava/util/function/Function;
+      98: invokeinterface #105,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+     103: invokedynamic #115,  0            // InvokeDynamic #1:get:()Ljava/util/function/Supplier;
+     108: invokestatic  #121                // Method java/util/stream/Collectors.toCollection:(Ljava/util/function/Supplier;)Ljava/util/stream/Collector;
+     111: invokeinterface #125,  2          // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+     116: checkcast     #75                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+     119: putfield      #127                // Field posAndRotations:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+     122: iconst_0
+     123: istore        4
+     125: iload         4
+     127: aload_0
+     128: invokevirtual #51                 // Method getCarCount:()I
+     131: if_icmpge     286
+     134: aload_0
+     135: getfield      #127                // Field posAndRotations:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+     138: iload         4
+     140: invokevirtual #130                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+     143: checkcast     #132                // class org/mtr/mod/render/PositionAndRotation
+     146: astore        5
+     148: aload_0
+     149: iload         4
+     151: invokevirtual #136                // Method getWidth:(I)D
+     154: ldc2_w        #137                // double 2.0d
+     157: ddiv
+     158: dstore        6
+     160: aload_0
+     161: iload         4
+     163: invokevirtual #141                // Method getLength:(I)D
+     166: ldc2_w        #137                // double 2.0d
+     169: ddiv
+     170: dstore        8
+     172: aload_0
+     173: getfield      #53                 // Field doorLeftOpen:[Z
+     176: iload         4
+     178: aload_0
+     179: invokevirtual #145                // Method getDoorValue:()D
+     182: dconst_0
+     183: dcmpl
+     184: ifle          225
+     187: new           #147                // class org/mtr/mapping/holder/Box
+     190: dup
+     191: dload         6
+     193: dneg
+     194: ldc2_w        #148                // double 0.1d
+     197: dsub
+     198: ldc2_w        #150                // double -1.0d
+     201: dload         8
+     203: dneg
+     204: dload         6
+     206: dneg
+     207: dconst_1
+     208: dload         8
+     210: invokespecial #154                // Method org/mtr/mapping/holder/Box."<init>":(DDDDDD)V
+     213: aload         5
+     215: invokestatic  #160                // Method com/lx862/jcm/mod/util/MTRUtil.canOpenDoors:(Lorg/mtr/mapping/holder/Box;Lorg/mtr/mod/render/PositionAndRotation;)Z
+     218: ifeq          225
+     221: iconst_1
+     222: goto          226
+     225: iconst_0
+     226: bastore
+     227: aload_0
+     228: getfield      #55                 // Field doorRightOpen:[Z
+     231: iload         4
+     233: aload_0
+     234: invokevirtual #145                // Method getDoorValue:()D
+     237: dconst_0
+     238: dcmpl
+     239: ifle          278
+     242: new           #147                // class org/mtr/mapping/holder/Box
+     245: dup
+     246: dload         6
+     248: ldc2_w        #150                // double -1.0d
+     251: dload         8
+     253: dneg
+     254: dload         6
+     256: ldc2_w        #148                // double 0.1d
+     259: dadd
+     260: dconst_1
+     261: dload         8
+     263: invokespecial #154                // Method org/mtr/mapping/holder/Box."<init>":(DDDDDD)V
+     266: aload         5
+     268: invokestatic  #160                // Method com/lx862/jcm/mod/util/MTRUtil.canOpenDoors:(Lorg/mtr/mapping/holder/Box;Lorg/mtr/mod/render/PositionAndRotation;)Z
+     271: ifeq          278
+     274: iconst_1
+     275: goto          279
+     278: iconst_0
+     279: bastore
+     280: iinc          4, 1
+     283: goto          125
+     286: aload_0
+     287: aload_1
+     288: aload_2
+     289: invokestatic  #164                // Method com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$StopsData.constructData:(Lcom/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleScriptContext$DataFetchMode;Lorg/mtr/mod/data/VehicleExtension;)Lcom/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$StopsData;
+     292: putfield      #166                // Field stopsData:Lcom/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$StopsData;
+     295: return
+
+  public java.util.List<com.lx862.mtrscripting.mod.impl.mtr.vehicle.VehicleWrapper$Stop> getStops();
+    Code:
+       0: aload_0
+       1: getfield      #166                // Field stopsData:Lcom/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$StopsData;
+       4: getfield      #182                // Field com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$StopsData.allStops:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+       7: areturn
+
+  public java.util.List<com.lx862.mtrscripting.mod.impl.mtr.vehicle.VehicleWrapper$Stop> getThisRouteStops();
+    Code:
+       0: aload_0
+       1: aload_0
+       2: invokevirtual #185                // Method getStops:()Ljava/util/List;
+       5: invokevirtual #189                // Method getNextStopIndex:(Ljava/util/List;)I
+       8: istore_1
+       9: iload_1
+      10: aload_0
+      11: invokevirtual #185                // Method getStops:()Ljava/util/List;
+      14: invokeinterface #194,  1          // InterfaceMethod java/util/List.size:()I
+      19: if_icmplt     34
+      22: aload_0
+      23: invokevirtual #185                // Method getStops:()Ljava/util/List;
+      26: invokeinterface #194,  1          // InterfaceMethod java/util/List.size:()I
+      31: iconst_1
+      32: isub
+      33: istore_1
+      34: aload_0
+      35: iload_1
+      36: invokevirtual #198                // Method getRouteStops:(I)Ljava/util/List;
+      39: areturn
+
+  public java.util.List<com.lx862.mtrscripting.mod.impl.mtr.vehicle.VehicleWrapper$Stop> getNextRouteStops();
+    Code:
+       0: aload_0
+       1: aload_0
+       2: invokevirtual #185                // Method getStops:()Ljava/util/List;
+       5: invokevirtual #189                // Method getNextStopIndex:(Ljava/util/List;)I
+       8: istore_1
+       9: aload_0
+      10: invokevirtual #204                // Method getThisRouteId:()J
+      13: lstore_2
+      14: aload_0
+      15: getfield      #166                // Field stopsData:Lcom/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$StopsData;
+      18: getfield      #208                // Field com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$StopsData.routeToRun:Lit/unimi/dsi/fastutil/longs/LongArrayList;
+      21: lload_2
+      22: invokevirtual #214                // Method it/unimi/dsi/fastutil/longs/LongArrayList.indexOf:(J)I
+      25: iconst_1
+      26: iadd
+      27: istore        4
+      29: iload         4
+      31: aload_0
+      32: getfield      #166                // Field stopsData:Lcom/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$StopsData;
+      35: getfield      #208                // Field com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$StopsData.routeToRun:Lit/unimi/dsi/fastutil/longs/LongArrayList;
+      38: invokevirtual #215                // Method it/unimi/dsi/fastutil/longs/LongArrayList.size:()I
+      41: if_icmplt     48
+      44: invokestatic  #218                // InterfaceMethod java/util/List.of:()Ljava/util/List;
+      47: areturn
+      48: aload_0
+      49: getfield      #166                // Field stopsData:Lcom/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$StopsData;
+      52: getfield      #208                // Field com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$StopsData.routeToRun:Lit/unimi/dsi/fastutil/longs/LongArrayList;
+      55: iload         4
+      57: invokevirtual #222                // Method it/unimi/dsi/fastutil/longs/LongArrayList.getLong:(I)J
+      60: lstore        5
+      62: iconst_m1
+      63: istore        7
+      65: iload_1
+      66: istore        8
+      68: iload         8
+      70: aload_0
+      71: getfield      #166                // Field stopsData:Lcom/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$StopsData;
+      74: getfield      #182                // Field com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$StopsData.allStops:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+      77: invokevirtual #223                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.size:()I
+      80: if_icmpge     120
+      83: aload_0
+      84: getfield      #166                // Field stopsData:Lcom/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$StopsData;
+      87: getfield      #182                // Field com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$StopsData.allStops:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+      90: iload         8
+      92: invokevirtual #130                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+      95: checkcast     #7                  // class com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$Stop
+      98: getfield      #227                // Field com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$Stop.route:Lorg/mtr/core/data/SimplifiedRoute;
+     101: invokevirtual #232                // Method org/mtr/core/data/SimplifiedRoute.getId:()J
+     104: lload         5
+     106: lcmp
+     107: ifne          114
+     110: iload         8
+     112: istore        7
+     114: iinc          8, 1
+     117: goto          68
+     120: iload         7
+     122: iconst_m1
+     123: if_icmpne     130
+     126: invokestatic  #218                // InterfaceMethod java/util/List.of:()Ljava/util/List;
+     129: areturn
+     130: aload_0
+     131: iload         7
+     133: invokevirtual #198                // Method getRouteStops:(I)Ljava/util/List;
+     136: areturn
+
+  public int getNextStopIndex(java.util.List<com.lx862.mtrscripting.mod.impl.mtr.vehicle.VehicleWrapper$Stop>);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: ldc2_w        #240                // double 0.5d
+       5: invokevirtual #244                // Method getNextStopIndex:(Ljava/util/List;D)I
+       8: ireturn
+
+  public int getNextStopIndex(java.util.List<com.lx862.mtrscripting.mod.impl.mtr.vehicle.VehicleWrapper$Stop>, double);
+    Code:
+       0: aload_0
+       1: dload_2
+       2: aload_0
+       3: invokevirtual #251                // Method getRailProgress:()D
+       6: aload_1
+       7: invokevirtual #255                // Method findNextStopIndex:(DDLjava/util/List;)I
+      10: ireturn
+
+  public boolean isStopsDataFetched();
+    Code:
+       0: aload_0
+       1: getfield      #166                // Field stopsData:Lcom/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$StopsData;
+       4: getfield      #260                // Field com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$StopsData.isFullData:Z
+       7: ireturn
+
+  public boolean isStopsDataFullyFetched();
+    Code:
+       0: aload_0
+       1: invokevirtual #263                // Method isStopsDataFetched:()Z
+       4: ifne          9
+       7: iconst_0
+       8: ireturn
+       9: aload_0
+      10: getfield      #166                // Field stopsData:Lcom/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$StopsData;
+      13: getfield      #182                // Field com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$StopsData.allStops:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+      16: invokevirtual #267                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.iterator:()Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectListIterator;
+      19: astore_1
+      20: aload_1
+      21: invokeinterface #272,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      26: ifeq          51
+      29: aload_1
+      30: invokeinterface #275,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      35: checkcast     #7                  // class com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$Stop
+      38: astore_2
+      39: aload_2
+      40: getfield      #279                // Field com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$Stop.platform:Lorg/mtr/core/data/Platform;
+      43: ifnonnull     48
+      46: iconst_0
+      47: ireturn
+      48: goto          20
+      51: iconst_1
+      52: ireturn
+
+  protected long getThisRouteId();
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: getfield      #285                // Field org/mtr/mod/data/VehicleExtension.vehicleExtraData:Lorg/mtr/core/data/VehicleExtraData;
+       7: invokevirtual #288                // Method org/mtr/core/data/VehicleExtraData.getThisRouteId:()J
+      10: lstore_1
+      11: aload_0
+      12: invokevirtual #263                // Method isStopsDataFetched:()Z
+      15: ifeq          70
+      18: aload_0
+      19: aload_0
+      20: invokevirtual #185                // Method getStops:()Ljava/util/List;
+      23: dconst_0
+      24: invokevirtual #244                // Method getNextStopIndex:(Ljava/util/List;D)I
+      27: istore_3
+      28: iload_3
+      29: aload_0
+      30: invokevirtual #185                // Method getStops:()Ljava/util/List;
+      33: invokeinterface #194,  1          // InterfaceMethod java/util/List.size:()I
+      38: if_icmpge     70
+      41: aload_0
+      42: invokevirtual #185                // Method getStops:()Ljava/util/List;
+      45: iload_3
+      46: invokeinterface #289,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+      51: checkcast     #7                  // class com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$Stop
+      54: getfield      #227                // Field com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$Stop.route:Lorg/mtr/core/data/SimplifiedRoute;
+      57: astore        4
+      59: aload         4
+      61: ifnull        70
+      64: aload         4
+      66: invokevirtual #232                // Method org/mtr/core/data/SimplifiedRoute.getId:()J
+      69: lstore_1
+      70: lload_1
+      71: lreturn
+
+  protected java.util.List<com.lx862.mtrscripting.mod.impl.mtr.vehicle.VehicleWrapper$Stop> getRouteStops(int);
+    Code:
+       0: aload_0
+       1: getfield      #166                // Field stopsData:Lcom/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$StopsData;
+       4: getfield      #297                // Field com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$StopsData.stopIdxToRouteStops:Lit/unimi/dsi/fastutil/ints/Int2ObjectOpenHashMap;
+       7: iload_1
+       8: invokevirtual #300                // Method it/unimi/dsi/fastutil/ints/Int2ObjectOpenHashMap.get:(I)Ljava/lang/Object;
+      11: checkcast     #191                // class java/util/List
+      14: astore_2
+      15: aload_2
+      16: ifnonnull     25
+      19: invokestatic  #218                // InterfaceMethod java/util/List.of:()Ljava/util/List;
+      22: goto          26
+      25: aload_2
+      26: areturn
+
+  protected int findNextStopIndex(double, double, java.util.List<com.lx862.mtrscripting.mod.impl.mtr.vehicle.VehicleWrapper$Stop>);
+    Code:
+       0: aload         5
+       2: invokeinterface #305,  1          // InterfaceMethod java/util/List.isEmpty:()Z
+       7: ifne          33
+      10: aload         5
+      12: iconst_0
+      13: invokeinterface #289,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+      18: checkcast     #7                  // class com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$Stop
+      21: getfield      #308                // Field com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$Stop.distance:D
+      24: dconst_0
+      25: dcmpl
+      26: iflt          33
+      29: iconst_1
+      30: goto          34
+      33: iconst_0
+      34: istore        6
+      36: iload         6
+      38: ifeq          96
+      41: iconst_0
+      42: istore        7
+      44: aload         5
+      46: invokeinterface #311,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      51: astore        8
+      53: aload         8
+      55: invokeinterface #272,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      60: ifeq          93
+      63: aload         8
+      65: invokeinterface #275,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      70: checkcast     #7                  // class com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$Stop
+      73: astore        9
+      75: dload_3
+      76: aload         9
+      78: getfield      #308                // Field com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$Stop.distance:D
+      81: dload_1
+      82: dadd
+      83: dcmpl
+      84: ifle          93
+      87: iinc          7, 1
+      90: goto          53
+      93: iload         7
+      95: ireturn
+      96: aload_0
+      97: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+     100: getfield      #285                // Field org/mtr/mod/data/VehicleExtension.vehicleExtraData:Lorg/mtr/core/data/VehicleExtraData;
+     103: invokevirtual #314                // Method org/mtr/core/data/VehicleExtraData.getThisPlatformId:()J
+     106: lstore        7
+     108: aload         5
+     110: invokeinterface #315,  1          // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+     115: lload         7
+     117: invokedynamic #328,  0            // InvokeDynamic #2:test:(J)Ljava/util/function/Predicate;
+     122: invokeinterface #332,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+     127: invokeinterface #336,  1          // InterfaceMethod java/util/stream/Stream.findFirst:()Ljava/util/Optional;
+     132: aconst_null
+     133: invokevirtual #341                // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+     136: checkcast     #7                  // class com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$Stop
+     139: astore        9
+     141: aload         9
+     143: ifnull        166
+     146: aload         5
+     148: aload         9
+     150: invokeinterface #344,  2          // InterfaceMethod java/util/List.indexOf:(Ljava/lang/Object;)I
+     155: istore        10
+     157: iload         10
+     159: iconst_m1
+     160: if_icmpeq     166
+     163: iload         10
+     165: ireturn
+     166: aload         5
+     168: invokeinterface #194,  1          // InterfaceMethod java/util/List.size:()I
+     173: ireturn
+
+  public boolean isRendered();
+    Code:
+       0: aload_0
+       1: getfield      #69                 // Field anyVehicleCarVisible:Z
+       4: ireturn
+
+  public boolean isCarRendered(int...);
+    Code:
+       0: aload_1
+       1: astore_2
+       2: aload_2
+       3: arraylength
+       4: istore_3
+       5: iconst_0
+       6: istore        4
+       8: iload         4
+      10: iload_3
+      11: if_icmpge     44
+      14: aload_2
+      15: iload         4
+      17: iaload
+      18: istore        5
+      20: aload_0
+      21: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+      24: getfield      #61                 // Field org/mtr/mod/data/VehicleExtension.persistentVehicleData:Lorg/mtr/mod/data/PersistentVehicleData;
+      27: getfield      #66                 // Field org/mtr/mod/data/PersistentVehicleData.rayTracing:[Z
+      30: iload         5
+      32: baload
+      33: ifeq          38
+      36: iconst_1
+      37: ireturn
+      38: iinc          4, 1
+      41: goto          8
+      44: iconst_0
+      45: ireturn
+
+  public boolean isClientPlayerRiding();
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: invokevirtual #358                // Method org/mtr/mod/data/VehicleExtension.getId:()J
+       7: invokestatic  #364                // Method org/mtr/mod/client/VehicleRidingMovement.isRiding:(J)Z
+      10: ireturn
+
+  public org.mtr.mod.data.VehicleExtension getMtrVehicle();
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: areturn
+
+  public long getId();
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: invokevirtual #358                // Method org/mtr/mod/data/VehicleExtension.getId:()J
+       7: lreturn
+
+  public org.mtr.core.data.Siding getSiding();
+    Code:
+       0: aload_0
+       1: getfield      #166                // Field stopsData:Lcom/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$StopsData;
+       4: getfield      #373                // Field com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$StopsData.siding:Lorg/mtr/core/data/Siding;
+       7: areturn
+
+  public java.lang.String getVehicleId(int);
+    Code:
+       0: iload_1
+       1: aload_0
+       2: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       5: getfield      #285                // Field org/mtr/mod/data/VehicleExtension.vehicleExtraData:Lorg/mtr/core/data/VehicleExtraData;
+       8: getfield      #380                // Field org/mtr/core/data/VehicleExtraData.immutableVehicleCars:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList;
+      11: invokevirtual #383                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList.size:()I
+      14: if_icmplt     19
+      17: aconst_null
+      18: areturn
+      19: aload_0
+      20: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+      23: getfield      #285                // Field org/mtr/mod/data/VehicleExtension.vehicleExtraData:Lorg/mtr/core/data/VehicleExtraData;
+      26: getfield      #380                // Field org/mtr/core/data/VehicleExtraData.immutableVehicleCars:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList;
+      29: iload_1
+      30: invokevirtual #384                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList.get:(I)Ljava/lang/Object;
+      33: checkcast     #386                // class org/mtr/core/data/VehicleCar
+      36: invokevirtual #389                // Method org/mtr/core/data/VehicleCar.getVehicleId:()Ljava/lang/String;
+      39: areturn
+
+  public double getLength(int);
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: getfield      #285                // Field org/mtr/mod/data/VehicleExtension.vehicleExtraData:Lorg/mtr/core/data/VehicleExtraData;
+       7: getfield      #380                // Field org/mtr/core/data/VehicleExtraData.immutableVehicleCars:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList;
+      10: iload_1
+      11: invokevirtual #384                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList.get:(I)Ljava/lang/Object;
+      14: checkcast     #386                // class org/mtr/core/data/VehicleCar
+      17: invokevirtual #391                // Method org/mtr/core/data/VehicleCar.getLength:()D
+      20: dreturn
+
+  public double getWidth(int);
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: getfield      #285                // Field org/mtr/mod/data/VehicleExtension.vehicleExtraData:Lorg/mtr/core/data/VehicleExtraData;
+       7: getfield      #380                // Field org/mtr/core/data/VehicleExtraData.immutableVehicleCars:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList;
+      10: iload_1
+      11: invokevirtual #384                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList.get:(I)Ljava/lang/Object;
+      14: checkcast     #386                // class org/mtr/core/data/VehicleCar
+      17: invokevirtual #393                // Method org/mtr/core/data/VehicleCar.getWidth:()D
+      20: dreturn
+
+  public org.mtr.core.data.TransportMode getTransportMode();
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: invokevirtual #397                // Method org/mtr/mod/data/VehicleExtension.getTransportMode:()Lorg/mtr/core/data/TransportMode;
+       7: areturn
+
+  public int getCarCount();
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: getfield      #285                // Field org/mtr/mod/data/VehicleExtension.vehicleExtraData:Lorg/mtr/core/data/VehicleExtraData;
+       7: getfield      #380                // Field org/mtr/core/data/VehicleExtraData.immutableVehicleCars:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList;
+      10: invokevirtual #383                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList.size:()I
+      13: ireturn
+
+  public double getServiceAcceleration();
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: getfield      #285                // Field org/mtr/mod/data/VehicleExtension.vehicleExtraData:Lorg/mtr/core/data/VehicleExtraData;
+       7: invokevirtual #401                // Method org/mtr/core/data/VehicleExtraData.getAcceleration:()D
+      10: dreturn
+
+  public double getServiceDeceleration();
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: getfield      #285                // Field org/mtr/mod/data/VehicleExtension.vehicleExtraData:Lorg/mtr/core/data/VehicleExtraData;
+       7: invokevirtual #405                // Method org/mtr/core/data/VehicleExtraData.getDeceleration:()D
+      10: dreturn
+
+  public double getMaxManualSpeed();
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: getfield      #285                // Field org/mtr/mod/data/VehicleExtension.vehicleExtraData:Lorg/mtr/core/data/VehicleExtraData;
+       7: invokevirtual #408                // Method org/mtr/core/data/VehicleExtraData.getMaxManualSpeed:()D
+      10: dreturn
+
+  public boolean isManualAllowed();
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: getfield      #285                // Field org/mtr/mod/data/VehicleExtension.vehicleExtraData:Lorg/mtr/core/data/VehicleExtraData;
+       7: invokevirtual #412                // Method org/mtr/core/data/VehicleExtraData.getIsManualAllowed:()Z
+      10: ireturn
+
+  public int getManualToAutomaticTime();
+    Code:
+       0: aload_0
+       1: invokevirtual #415                // Method getSiding:()Lorg/mtr/core/data/Siding;
+       4: astore_1
+       5: aload_1
+       6: ifnonnull     13
+       9: iconst_m1
+      10: goto          17
+      13: aload_1
+      14: invokevirtual #419                // Method org/mtr/core/data/Siding.getManualToAutomaticTime:()I
+      17: ireturn
+
+  public java.util.List<org.mtr.core.data.PathData> getPathData();
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: getfield      #285                // Field org/mtr/mod/data/VehicleExtension.vehicleExtraData:Lorg/mtr/core/data/VehicleExtraData;
+       7: getfield      #424                // Field org/mtr/core/data/VehicleExtraData.immutablePath:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList;
+      10: areturn
+
+  public double getRailProgress();
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: checkcast     #426                // class com/lx862/jcm/mixin/mtrscripting/VehicleSchemaMixin
+       7: invokeinterface #427,  1          // InterfaceMethod com/lx862/jcm/mixin/mtrscripting/VehicleSchemaMixin.getRailProgress:()D
+      12: dreturn
+
+  public double getRailProgress(int);
+    Code:
+       0: aload_0
+       1: invokevirtual #251                // Method getRailProgress:()D
+       4: dstore_2
+       5: iconst_0
+       6: istore        4
+       8: iload         4
+      10: aload_0
+      11: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+      14: getfield      #285                // Field org/mtr/mod/data/VehicleExtension.vehicleExtraData:Lorg/mtr/core/data/VehicleExtraData;
+      17: getfield      #380                // Field org/mtr/core/data/VehicleExtraData.immutableVehicleCars:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList;
+      20: invokevirtual #383                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList.size:()I
+      23: iload_1
+      24: invokestatic  #433                // Method java/lang/Math.min:(II)I
+      27: if_icmpge     60
+      30: dload_2
+      31: aload_0
+      32: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+      35: getfield      #285                // Field org/mtr/mod/data/VehicleExtension.vehicleExtraData:Lorg/mtr/core/data/VehicleExtraData;
+      38: getfield      #380                // Field org/mtr/core/data/VehicleExtraData.immutableVehicleCars:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList;
+      41: iload         4
+      43: invokevirtual #384                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList.get:(I)Ljava/lang/Object;
+      46: checkcast     #386                // class org/mtr/core/data/VehicleCar
+      49: invokevirtual #391                // Method org/mtr/core/data/VehicleCar.getLength:()D
+      52: dsub
+      53: dstore_2
+      54: iinc          4, 1
+      57: goto          8
+      60: dload_2
+      61: dreturn
+
+  public int getRailIndex(double, boolean);
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: getfield      #285                // Field org/mtr/mod/data/VehicleExtension.vehicleExtraData:Lorg/mtr/core/data/VehicleExtraData;
+       7: getfield      #424                // Field org/mtr/core/data/VehicleExtraData.immutablePath:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList;
+      10: dload_1
+      11: iload_3
+      12: ifeq          19
+      15: fconst_1
+      16: goto          20
+      19: fconst_0
+      20: f2d
+      21: dsub
+      22: invokestatic  #443                // InterfaceMethod org/mtr/core/tool/Utilities.getIndexFromConditionalList:(Ljava/util/List;D)I
+      25: ireturn
+
+  public double getRailSpeed(int);
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: getfield      #285                // Field org/mtr/mod/data/VehicleExtension.vehicleExtraData:Lorg/mtr/core/data/VehicleExtraData;
+       7: getfield      #424                // Field org/mtr/core/data/VehicleExtraData.immutablePath:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList;
+      10: iload_1
+      11: invokevirtual #384                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList.get:(I)Ljava/lang/Object;
+      14: checkcast     #447                // class org/mtr/core/data/PathData
+      17: invokevirtual #450                // Method org/mtr/core/data/PathData.getSpeedLimitKilometersPerHour:()J
+      20: l2d
+      21: ldc2_w        #451                // double 3.6d
+      24: ddiv
+      25: ldc2_w        #453                // double 20.0d
+      28: ddiv
+      29: dreturn
+
+  public int getNotchLevel();
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: getfield      #285                // Field org/mtr/mod/data/VehicleExtension.vehicleExtraData:Lorg/mtr/core/data/VehicleExtraData;
+       7: invokevirtual #458                // Method org/mtr/core/data/VehicleExtraData.getPowerLevel:()I
+      10: ireturn
+
+  public long getDepartureIndex();
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: invokevirtual #461                // Method org/mtr/mod/data/VehicleExtension.getDepartureIndex:()J
+       7: lreturn
+
+  public double getNotchPosition();
+    Code:
+       0: aload_0
+       1: invokevirtual #464                // Method getNotchLevel:()I
+       4: i2d
+       5: ldc2_w        #465                // double 5.0d
+       8: ddiv
+       9: dreturn
+
+  public double getSpeedMs();
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: invokevirtual #470                // Method org/mtr/mod/data/VehicleExtension.getSpeed:()D
+       7: ldc2_w        #471                // double 1000.0d
+      10: dmul
+      11: dreturn
+
+  public double getSpeedKmh();
+    Code:
+       0: aload_0
+       1: invokevirtual #475                // Method getSpeedMs:()D
+       4: ldc2_w        #451                // double 3.6d
+       7: dmul
+       8: dreturn
+
+  public double getDoorValue();
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: getfield      #61                 // Field org/mtr/mod/data/VehicleExtension.persistentVehicleData:Lorg/mtr/mod/data/PersistentVehicleData;
+       7: invokevirtual #476                // Method org/mtr/mod/data/PersistentVehicleData.getDoorValue:()D
+      10: dreturn
+
+  public boolean isCurrentlyManual();
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: getfield      #285                // Field org/mtr/mod/data/VehicleExtension.vehicleExtraData:Lorg/mtr/core/data/VehicleExtraData;
+       7: invokevirtual #480                // Method org/mtr/core/data/VehicleExtraData.getIsCurrentlyManual:()Z
+      10: ireturn
+
+  public boolean isReversed();
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: invokevirtual #484                // Method org/mtr/mod/data/VehicleExtension.getReversed:()Z
+       7: ireturn
+
+  public boolean isOnRoute();
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: invokevirtual #488                // Method org/mtr/mod/data/VehicleExtension.getIsOnRoute:()Z
+       7: ireturn
+
+  public boolean isDoorOpening();
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: getfield      #61                 // Field org/mtr/mod/data/VehicleExtension.persistentVehicleData:Lorg/mtr/mod/data/PersistentVehicleData;
+       7: aload_0
+       8: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+      11: getfield      #285                // Field org/mtr/mod/data/VehicleExtension.vehicleExtraData:Lorg/mtr/core/data/VehicleExtraData;
+      14: invokevirtual #493                // Method org/mtr/mod/data/PersistentVehicleData.getAdjustedDoorMultiplier:(Lorg/mtr/core/data/VehicleExtraData;)I
+      17: ifle          24
+      20: iconst_1
+      21: goto          25
+      24: iconst_0
+      25: ireturn
+
+  public long getTotalDwellTime();
+    Code:
+       0: aload_0
+       1: aload_0
+       2: invokevirtual #251                // Method getRailProgress:()D
+       5: iconst_1
+       6: invokevirtual #496                // Method getRailIndex:(DZ)I
+       9: istore_1
+      10: iload_1
+      11: aload_0
+      12: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+      15: getfield      #285                // Field org/mtr/mod/data/VehicleExtension.vehicleExtraData:Lorg/mtr/core/data/VehicleExtraData;
+      18: getfield      #424                // Field org/mtr/core/data/VehicleExtraData.immutablePath:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList;
+      21: invokevirtual #383                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList.size:()I
+      24: if_icmpge     54
+      27: aload_0
+      28: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+      31: getfield      #285                // Field org/mtr/mod/data/VehicleExtension.vehicleExtraData:Lorg/mtr/core/data/VehicleExtraData;
+      34: getfield      #424                // Field org/mtr/core/data/VehicleExtraData.immutablePath:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList;
+      37: iload_1
+      38: invokevirtual #384                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList.get:(I)Ljava/lang/Object;
+      41: checkcast     #447                // class org/mtr/core/data/PathData
+      44: astore_2
+      45: aload_2
+      46: ifnull        54
+      49: aload_2
+      50: invokevirtual #499                // Method org/mtr/core/data/PathData.getDwellTime:()J
+      53: lreturn
+      54: ldc2_w        #500                // long -1l
+      57: lreturn
+
+  public long getElapsedDwellTime();
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field vehicleExtension:Lorg/mtr/mod/data/VehicleExtension;
+       4: checkcast     #507                // class com/lx862/jcm/mixin/mtrscripting/VehicleAccessorMixin
+       7: invokeinterface #509,  1          // InterfaceMethod com/lx862/jcm/mixin/mtrscripting/VehicleAccessorMixin.getElapsedDwellTime:()J
+      12: lreturn
+
+  public boolean isDoorOpenable(int, com.lx862.mtrscripting.core.util.ScriptVector3f, com.lx862.mtrscripting.core.util.ScriptVector3f);
+    Code:
+       0: iload_1
+       1: aload_0
+       2: getfield      #127                // Field posAndRotations:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+       5: invokevirtual #223                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.size:()I
+       8: if_icmplt     13
+      11: iconst_0
+      12: ireturn
+      13: aload_0
+      14: getfield      #127                // Field posAndRotations:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+      17: iload_1
+      18: invokevirtual #130                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+      21: checkcast     #132                // class org/mtr/mod/render/PositionAndRotation
+      24: astore        4
+      26: new           #147                // class org/mtr/mapping/holder/Box
+      29: dup
+      30: aload_2
+      31: invokevirtual #519                // Method com/lx862/mtrscripting/core/util/ScriptVector3f.rawVector3d:()Lorg/mtr/mapping/holder/Vector3d;
+      34: aload_3
+      35: invokevirtual #519                // Method com/lx862/mtrscripting/core/util/ScriptVector3f.rawVector3d:()Lorg/mtr/mapping/holder/Vector3d;
+      38: invokespecial #522                // Method org/mtr/mapping/holder/Box."<init>":(Lorg/mtr/mapping/holder/Vector3d;Lorg/mtr/mapping/holder/Vector3d;)V
+      41: aload         4
+      43: invokestatic  #160                // Method com/lx862/jcm/mod/util/MTRUtil.canOpenDoors:(Lorg/mtr/mapping/holder/Box;Lorg/mtr/mod/render/PositionAndRotation;)Z
+      46: ireturn
+
+  public boolean isDoorOpenable(int, com.lx862.mtrscripting.core.util.ScriptVector3f);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: aload_2
+       3: aload_2
+       4: invokevirtual #528                // Method isDoorOpenable:(ILcom/lx862/mtrscripting/core/util/ScriptVector3f;Lcom/lx862/mtrscripting/core/util/ScriptVector3f;)Z
+       7: ireturn
+
+  public boolean isDoorOpen(int, com.lx862.mtrscripting.core.util.ScriptVector3f, com.lx862.mtrscripting.core.util.ScriptVector3f);
+    Code:
+       0: aload_0
+       1: invokevirtual #145                // Method getDoorValue:()D
+       4: dconst_0
+       5: dcmpl
+       6: ifle          23
+       9: aload_0
+      10: iload_1
+      11: aload_2
+      12: aload_3
+      13: invokevirtual #528                // Method isDoorOpenable:(ILcom/lx862/mtrscripting/core/util/ScriptVector3f;Lcom/lx862/mtrscripting/core/util/ScriptVector3f;)Z
+      16: ifeq          23
+      19: iconst_1
+      20: goto          24
+      23: iconst_0
+      24: ireturn
+
+  public boolean isDoorOpen(int, com.lx862.mtrscripting.core.util.ScriptVector3f);
+    Code:
+       0: aload_0
+       1: invokevirtual #145                // Method getDoorValue:()D
+       4: dconst_0
+       5: dcmpl
+       6: ifle          22
+       9: aload_0
+      10: iload_1
+      11: aload_2
+      12: invokevirtual #531                // Method isDoorOpenable:(ILcom/lx862/mtrscripting/core/util/ScriptVector3f;)Z
+      15: ifeq          22
+      18: iconst_1
+      19: goto          23
+      22: iconst_0
+      23: ireturn
+
+  private static boolean lambda$findNextStopIndex$2(long, com.lx862.mtrscripting.mod.impl.mtr.vehicle.VehicleWrapper$Stop);
+    Code:
+       0: aload_2
+       1: getfield      #279                // Field com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$Stop.platform:Lorg/mtr/core/data/Platform;
+       4: ifnull        23
+       7: aload_2
+       8: getfield      #279                // Field com/lx862/mtrscripting/mod/impl/mtr/vehicle/VehicleWrapper$Stop.platform:Lorg/mtr/core/data/Platform;
+      11: invokevirtual #535                // Method org/mtr/core/data/Platform.getId:()J
+      14: lload_0
+      15: lcmp
+      16: ifne          23
+      19: iconst_1
+      20: goto          24
+      23: iconst_0
+      24: ireturn
+
+  private static org.mtr.mod.render.PositionAndRotation lambda$new$1(org.mtr.mod.data.VehicleExtension, org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectObjectImmutablePair);
+    Code:
+       0: aload_1
+       1: invokevirtual #541                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectObjectImmutablePair.right:()Ljava/lang/Object;
+       4: checkcast     #75                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+       7: invokevirtual #79                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.stream:()Ljava/util/stream/Stream;
+      10: invokedynamic #548,  0            // InvokeDynamic #3:apply:()Ljava/util/function/Function;
+      15: invokeinterface #105,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      20: invokedynamic #115,  0            // InvokeDynamic #1:get:()Ljava/util/function/Supplier;
+      25: invokestatic  #121                // Method java/util/stream/Collectors.toCollection:(Ljava/util/function/Supplier;)Ljava/util/stream/Collector;
+      28: invokeinterface #125,  2          // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+      33: checkcast     #75                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+      36: astore_2
+      37: new           #132                // class org/mtr/mod/render/PositionAndRotation
+      40: dup
+      41: aload_2
+      42: aload_1
+      43: invokevirtual #551                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectObjectImmutablePair.left:()Ljava/lang/Object;
+      46: checkcast     #386                // class org/mtr/core/data/VehicleCar
+      49: aload_0
+      50: invokevirtual #397                // Method org/mtr/mod/data/VehicleExtension.getTransportMode:()Lorg/mtr/core/data/TransportMode;
+      53: getfield      #556                // Field org/mtr/core/data/TransportMode.hasPitchAscending:Z
+      56: ifne          69
+      59: aload_0
+      60: invokevirtual #397                // Method org/mtr/mod/data/VehicleExtension.getTransportMode:()Lorg/mtr/core/data/TransportMode;
+      63: getfield      #559                // Field org/mtr/core/data/TransportMode.hasPitchDescending:Z
+      66: ifeq          73
+      69: iconst_1
+      70: goto          74
+      73: iconst_0
+      74: invokespecial #562                // Method org/mtr/mod/render/PositionAndRotation."<init>":(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;Lorg/mtr/core/data/VehicleCar;Z)V
+      77: areturn
+
+  private static org.mtr.mod.render.PositionAndRotation lambda$new$0(org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectObjectImmutablePair);
+    Code:
+       0: new           #132                // class org/mtr/mod/render/PositionAndRotation
+       3: dup
+       4: aload_0
+       5: invokevirtual #551                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectObjectImmutablePair.left:()Ljava/lang/Object;
+       8: checkcast     #567                // class org/mtr/core/tool/Vector
+      11: aload_0
+      12: invokevirtual #541                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectObjectImmutablePair.right:()Ljava/lang/Object;
+      15: checkcast     #567                // class org/mtr/core/tool/Vector
+      18: iconst_1
+      19: invokespecial #570                // Method org/mtr/mod/render/PositionAndRotation."<init>":(Lorg/mtr/core/tool/Vector;Lorg/mtr/core/tool/Vector;Z)V
+      22: areturn
+}

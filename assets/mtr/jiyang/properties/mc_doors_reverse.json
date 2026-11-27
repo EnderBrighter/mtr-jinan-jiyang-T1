@@ -1,0 +1,93 @@
+{
+  "parts": [
+    {
+      "names": [
+        "door_l_0_a"
+      ],
+      "positionDefinitions": [
+        "origin"
+      ],
+      "renderStage": "INTERIOR",
+      "doorAnimationType": "STANDARD",
+      "doorZMultiplier": 16
+    },
+    {
+      "names": [
+        "door_l_0_b"
+      ],
+      "positionDefinitions": [
+        "origin"
+      ],
+      "renderStage": "INTERIOR",
+      "doorAnimationType": "STANDARD",
+      "doorZMultiplier": -16
+    },
+    {
+      "names": [
+        "door_l_1_a"
+      ],
+      "positionDefinitions": [
+        "origin"
+      ],
+      "renderStage": "INTERIOR",
+      "doorAnimationType": "STANDARD",
+      "doorZMultiplier": 16
+    },
+    {
+      "names": [
+        "door_l_1_b"
+      ],
+      "positionDefinitions": [
+        "origin"
+      ],
+      "renderStage": "INTERIOR",
+      "doorAnimationType": "STANDARD",
+      "doorZMultiplier": -16
+    },
+    {
+      "names": [
+        "door_r_0_a"
+      ],
+      "positionDefinitions": [
+        "origin"
+      ],
+      "renderStage": "INTERIOR",
+      "doorAnimationType": "STANDARD",
+      "doorZMultiplier": 16
+    },
+    {
+      "names": [
+        "door_r_0_b"
+      ],
+      "positionDefinitions": [
+        "origin"
+      ],
+      "renderStage": "INTERIOR",
+      "doorAnimationType": "STANDARD",
+      "doorZMultiplier": -16
+    },
+    {
+      "names": [
+        "door_r_1_a"
+      ],
+      "positionDefinitions": [
+        "origin"
+      ],
+      "renderStage": "INTERIOR",
+      "doorAnimationType": "STANDARD",
+      "doorZMultiplier": 16
+    },
+    {
+      "names": [
+        "door_r_1_b"
+      ],
+      "positionDefinitions": [
+        "origin"
+      ],
+      "renderStage": "INTERIOR",
+      "doorAnimationType": "STANDARD",
+      "doorZMultiplier": -16
+    }
+  ],
+  "modelYOffset": 0
+}

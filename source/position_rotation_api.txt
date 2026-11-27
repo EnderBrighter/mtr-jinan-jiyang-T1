@@ -1,0 +1,344 @@
+Compiled from "PositionAndRotation.java"
+public final class org.mtr.mod.render.PositionAndRotation {
+  public final org.mtr.core.tool.Vector position;
+
+  public final double yaw;
+
+  public final double pitch;
+
+  public final int light;
+
+  public org.mtr.mod.render.PositionAndRotation(org.mtr.core.tool.Vector, double, double);
+    Code:
+       0: aload_0
+       1: invokespecial #23                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: putfield      #25                 // Field position:Lorg/mtr/core/tool/Vector;
+       9: aload_0
+      10: dload_2
+      11: putfield      #27                 // Field yaw:D
+      14: aload_0
+      15: dload         4
+      17: putfield      #29                 // Field pitch:D
+      20: aload_0
+      21: aload_1
+      22: invokestatic  #33                 // Method getLight:(Lorg/mtr/core/tool/Vector;)I
+      25: putfield      #35                 // Field light:I
+      28: return
+
+  public org.mtr.mod.render.PositionAndRotation(org.mtr.core.tool.Vector, org.mtr.core.tool.Vector, boolean);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokestatic  #47                 // Method org/mtr/core/tool/Vector.getAverage:(Lorg/mtr/core/tool/Vector;Lorg/mtr/core/tool/Vector;)Lorg/mtr/core/tool/Vector;
+       6: aload_1
+       7: aload_2
+       8: invokestatic  #51                 // Method getYaw:(Lorg/mtr/core/tool/Vector;Lorg/mtr/core/tool/Vector;)D
+      11: iload_3
+      12: ifeq          23
+      15: aload_1
+      16: aload_2
+      17: invokestatic  #54                 // Method getPitch:(Lorg/mtr/core/tool/Vector;Lorg/mtr/core/tool/Vector;)D
+      20: goto          24
+      23: dconst_0
+      24: invokespecial #56                 // Method "<init>":(Lorg/mtr/core/tool/Vector;DD)V
+      27: return
+
+  public org.mtr.mod.render.PositionAndRotation(org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList<org.mtr.mod.render.PositionAndRotation>, org.mtr.core.data.VehicleCar, boolean);
+    Code:
+       0: aload_0
+       1: invokespecial #23                 // Method java/lang/Object."<init>":()V
+       4: aload_1
+       5: invokevirtual #67                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.size:()I
+       8: iconst_1
+       9: if_icmpeq     20
+      12: aload_1
+      13: invokevirtual #67                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.size:()I
+      16: iconst_2
+      17: if_icmpne     254
+      20: aload_1
+      21: invokevirtual #67                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.size:()I
+      24: iconst_1
+      25: if_icmpne     74
+      28: aload_1
+      29: iconst_0
+      30: invokevirtual #73                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+      33: checkcast     #2                  // class org/mtr/mod/render/PositionAndRotation
+      36: astore        5
+      38: aload         5
+      40: getfield      #25                 // Field position:Lorg/mtr/core/tool/Vector;
+      43: astore        4
+      45: aload_0
+      46: aload         5
+      48: getfield      #27                 // Field yaw:D
+      51: putfield      #27                 // Field yaw:D
+      54: aload_0
+      55: iload_3
+      56: ifeq          67
+      59: aload         5
+      61: getfield      #29                 // Field pitch:D
+      64: goto          68
+      67: dconst_0
+      68: putfield      #29                 // Field pitch:D
+      71: goto          147
+      74: aload_1
+      75: iconst_0
+      76: invokevirtual #73                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+      79: checkcast     #2                  // class org/mtr/mod/render/PositionAndRotation
+      82: astore        5
+      84: aload_1
+      85: iconst_1
+      86: invokevirtual #73                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+      89: checkcast     #2                  // class org/mtr/mod/render/PositionAndRotation
+      92: astore        6
+      94: aload         5
+      96: getfield      #25                 // Field position:Lorg/mtr/core/tool/Vector;
+      99: astore        7
+     101: aload         6
+     103: getfield      #25                 // Field position:Lorg/mtr/core/tool/Vector;
+     106: astore        8
+     108: aload         7
+     110: aload         8
+     112: invokestatic  #47                 // Method org/mtr/core/tool/Vector.getAverage:(Lorg/mtr/core/tool/Vector;Lorg/mtr/core/tool/Vector;)Lorg/mtr/core/tool/Vector;
+     115: astore        4
+     117: aload_0
+     118: aload         7
+     120: aload         8
+     122: invokestatic  #51                 // Method getYaw:(Lorg/mtr/core/tool/Vector;Lorg/mtr/core/tool/Vector;)D
+     125: putfield      #27                 // Field yaw:D
+     128: aload_0
+     129: iload_3
+     130: ifeq          143
+     133: aload         7
+     135: aload         8
+     137: invokestatic  #54                 // Method getPitch:(Lorg/mtr/core/tool/Vector;Lorg/mtr/core/tool/Vector;)D
+     140: goto          144
+     143: dconst_0
+     144: putfield      #29                 // Field pitch:D
+     147: aload_2
+     148: invokevirtual #77                 // Method org/mtr/core/data/VehicleCar.getBogie1Position:()D
+     151: aload_2
+     152: invokevirtual #80                 // Method org/mtr/core/data/VehicleCar.getBogie2Position:()D
+     155: invokestatic  #85                 // InterfaceMethod org/mtr/core/tool/Utilities.getAverage:(DD)D
+     158: dstore        5
+     160: aload_2
+     161: invokevirtual #88                 // Method org/mtr/core/data/VehicleCar.getLength:()D
+     164: ldc2_w        #89                 // double 2.0d
+     167: ddiv
+     168: dstore        7
+     170: dload         5
+     172: dneg
+     173: dload         7
+     175: dsub
+     176: dstore        9
+     178: dload         5
+     180: dneg
+     181: dload         7
+     183: dadd
+     184: dstore        11
+     186: new           #43                 // class org/mtr/core/tool/Vector
+     189: dup
+     190: dconst_0
+     191: dconst_0
+     192: dconst_1
+     193: invokespecial #93                 // Method org/mtr/core/tool/Vector."<init>":(DDD)V
+     196: aload_0
+     197: getfield      #29                 // Field pitch:D
+     200: invokevirtual #97                 // Method org/mtr/core/tool/Vector.rotateX:(D)Lorg/mtr/core/tool/Vector;
+     203: aload_0
+     204: getfield      #27                 // Field yaw:D
+     207: invokevirtual #100                // Method org/mtr/core/tool/Vector.rotateY:(D)Lorg/mtr/core/tool/Vector;
+     210: astore        13
+     212: aload_0
+     213: aload         13
+     215: dload         9
+     217: dload         9
+     219: dload         9
+     221: invokevirtual #104                // Method org/mtr/core/tool/Vector.multiply:(DDD)Lorg/mtr/core/tool/Vector;
+     224: aload         4
+     226: invokevirtual #108                // Method org/mtr/core/tool/Vector.add:(Lorg/mtr/core/tool/Vector;)Lorg/mtr/core/tool/Vector;
+     229: aload         13
+     231: dload         11
+     233: dload         11
+     235: dload         11
+     237: invokevirtual #104                // Method org/mtr/core/tool/Vector.multiply:(DDD)Lorg/mtr/core/tool/Vector;
+     240: aload         4
+     242: invokevirtual #108                // Method org/mtr/core/tool/Vector.add:(Lorg/mtr/core/tool/Vector;)Lorg/mtr/core/tool/Vector;
+     245: invokestatic  #47                 // Method org/mtr/core/tool/Vector.getAverage:(Lorg/mtr/core/tool/Vector;Lorg/mtr/core/tool/Vector;)Lorg/mtr/core/tool/Vector;
+     248: putfield      #25                 // Field position:Lorg/mtr/core/tool/Vector;
+     251: goto          278
+     254: aload_0
+     255: new           #43                 // class org/mtr/core/tool/Vector
+     258: dup
+     259: dconst_0
+     260: dconst_0
+     261: dconst_0
+     262: invokespecial #93                 // Method org/mtr/core/tool/Vector."<init>":(DDD)V
+     265: putfield      #25                 // Field position:Lorg/mtr/core/tool/Vector;
+     268: aload_0
+     269: dconst_0
+     270: putfield      #27                 // Field yaw:D
+     273: aload_0
+     274: dconst_0
+     275: putfield      #29                 // Field pitch:D
+     278: aload_0
+     279: aload_0
+     280: getfield      #25                 // Field position:Lorg/mtr/core/tool/Vector;
+     283: invokestatic  #33                 // Method getLight:(Lorg/mtr/core/tool/Vector;)I
+     286: putfield      #35                 // Field light:I
+     289: return
+
+  public <T> T transformForwards(T, org.mtr.mod.render.PositionAndRotation$Rotate<T>, org.mtr.mod.render.PositionAndRotation$Rotate<T>, org.mtr.mod.render.PositionAndRotation$Translate<T>);
+    Code:
+       0: aload         4
+       2: aload_3
+       3: aload_2
+       4: aload_1
+       5: aload_0
+       6: getfield      #29                 // Field pitch:D
+       9: d2f
+      10: invokeinterface #131,  3          // InterfaceMethod org/mtr/mod/render/PositionAndRotation$Rotate.apply:(Ljava/lang/Object;F)Ljava/lang/Object;
+      15: aload_0
+      16: getfield      #27                 // Field yaw:D
+      19: d2f
+      20: invokeinterface #131,  3          // InterfaceMethod org/mtr/mod/render/PositionAndRotation$Rotate.apply:(Ljava/lang/Object;F)Ljava/lang/Object;
+      25: aload_0
+      26: getfield      #25                 // Field position:Lorg/mtr/core/tool/Vector;
+      29: getfield      #134                // Field org/mtr/core/tool/Vector.x:D
+      32: aload_0
+      33: getfield      #25                 // Field position:Lorg/mtr/core/tool/Vector;
+      36: getfield      #137                // Field org/mtr/core/tool/Vector.y:D
+      39: aload_0
+      40: getfield      #25                 // Field position:Lorg/mtr/core/tool/Vector;
+      43: getfield      #140                // Field org/mtr/core/tool/Vector.z:D
+      46: invokeinterface #143,  8          // InterfaceMethod org/mtr/mod/render/PositionAndRotation$Translate.apply:(Ljava/lang/Object;DDD)Ljava/lang/Object;
+      51: areturn
+
+  public <T> T transformBackwards(T, org.mtr.mod.render.PositionAndRotation$Rotate<T>, org.mtr.mod.render.PositionAndRotation$Rotate<T>, org.mtr.mod.render.PositionAndRotation$Translate<T>);
+    Code:
+       0: aload_2
+       1: aload_3
+       2: aload         4
+       4: aload_1
+       5: aload_0
+       6: getfield      #25                 // Field position:Lorg/mtr/core/tool/Vector;
+       9: getfield      #134                // Field org/mtr/core/tool/Vector.x:D
+      12: dneg
+      13: aload_0
+      14: getfield      #25                 // Field position:Lorg/mtr/core/tool/Vector;
+      17: getfield      #137                // Field org/mtr/core/tool/Vector.y:D
+      20: dneg
+      21: aload_0
+      22: getfield      #25                 // Field position:Lorg/mtr/core/tool/Vector;
+      25: getfield      #140                // Field org/mtr/core/tool/Vector.z:D
+      28: dneg
+      29: invokeinterface #143,  8          // InterfaceMethod org/mtr/mod/render/PositionAndRotation$Translate.apply:(Ljava/lang/Object;DDD)Ljava/lang/Object;
+      34: aload_0
+      35: getfield      #27                 // Field yaw:D
+      38: dneg
+      39: d2f
+      40: invokeinterface #131,  3          // InterfaceMethod org/mtr/mod/render/PositionAndRotation$Rotate.apply:(Ljava/lang/Object;F)Ljava/lang/Object;
+      45: aload_0
+      46: getfield      #29                 // Field pitch:D
+      49: dneg
+      50: d2f
+      51: invokeinterface #131,  3          // InterfaceMethod org/mtr/mod/render/PositionAndRotation$Rotate.apply:(Ljava/lang/Object;F)Ljava/lang/Object;
+      56: areturn
+
+  private static int getLight(org.mtr.core.tool.Vector);
+    Code:
+       0: invokestatic  #156                // Method org/mtr/mapping/holder/MinecraftClient.getInstance:()Lorg/mtr/mapping/holder/MinecraftClient;
+       3: invokevirtual #160                // Method org/mtr/mapping/holder/MinecraftClient.getWorldMapped:()Lorg/mtr/mapping/holder/ClientWorld;
+       6: astore_1
+       7: aload_1
+       8: ifnonnull     13
+      11: iconst_0
+      12: ireturn
+      13: aload_0
+      14: getfield      #134                // Field org/mtr/core/tool/Vector.x:D
+      17: aload_0
+      18: getfield      #137                // Field org/mtr/core/tool/Vector.y:D
+      21: dconst_1
+      22: dadd
+      23: aload_0
+      24: getfield      #140                // Field org/mtr/core/tool/Vector.z:D
+      27: invokestatic  #168                // Method org/mtr/mod/Init.newBlockPos:(DDD)Lorg/mtr/mapping/holder/BlockPos;
+      30: astore_2
+      31: aload_1
+      32: invokestatic  #174                // Method org/mtr/mapping/holder/LightType.getBlockMapped:()Lorg/mtr/mapping/holder/LightType;
+      35: aload_2
+      36: invokevirtual #178                // Method org/mtr/mapping/holder/ClientWorld.getLightLevel:(Lorg/mtr/mapping/holder/LightType;Lorg/mtr/mapping/holder/BlockPos;)I
+      39: aload_1
+      40: invokestatic  #181                // Method org/mtr/mapping/holder/LightType.getSkyMapped:()Lorg/mtr/mapping/holder/LightType;
+      43: aload_2
+      44: invokevirtual #178                // Method org/mtr/mapping/holder/ClientWorld.getLightLevel:(Lorg/mtr/mapping/holder/LightType;Lorg/mtr/mapping/holder/BlockPos;)I
+      47: invokestatic  #187                // Method org/mtr/mapping/holder/LightmapTextureManager.pack:(II)I
+      50: ireturn
+
+  private static double getYaw(org.mtr.core.tool.Vector, org.mtr.core.tool.Vector);
+    Code:
+       0: aload_0
+       1: getfield      #134                // Field org/mtr/core/tool/Vector.x:D
+       4: dstore_2
+       5: aload_0
+       6: getfield      #140                // Field org/mtr/core/tool/Vector.z:D
+       9: dstore        4
+      11: aload_1
+      12: getfield      #134                // Field org/mtr/core/tool/Vector.x:D
+      15: dstore        6
+      17: aload_1
+      18: getfield      #140                // Field org/mtr/core/tool/Vector.z:D
+      21: dstore        8
+      23: dload         6
+      25: dload_2
+      26: dsub
+      27: dload         8
+      29: dload         4
+      31: dsub
+      32: invokestatic  #196                // Method java/lang/Math.atan2:(DD)D
+      35: dreturn
+
+  private static double getPitch(org.mtr.core.tool.Vector, org.mtr.core.tool.Vector);
+    Code:
+       0: aload_0
+       1: getfield      #134                // Field org/mtr/core/tool/Vector.x:D
+       4: dstore_2
+       5: aload_0
+       6: getfield      #137                // Field org/mtr/core/tool/Vector.y:D
+       9: dstore        4
+      11: aload_0
+      12: getfield      #140                // Field org/mtr/core/tool/Vector.z:D
+      15: dstore        6
+      17: aload_1
+      18: getfield      #134                // Field org/mtr/core/tool/Vector.x:D
+      21: dstore        8
+      23: aload_1
+      24: getfield      #137                // Field org/mtr/core/tool/Vector.y:D
+      27: dstore        10
+      29: aload_1
+      30: getfield      #140                // Field org/mtr/core/tool/Vector.z:D
+      33: dstore        12
+      35: dload         10
+      37: dload         4
+      39: dsub
+      40: dload         8
+      42: dload_2
+      43: dsub
+      44: dload         8
+      46: dload_2
+      47: dsub
+      48: dmul
+      49: dload         12
+      51: dload         6
+      53: dsub
+      54: dload         12
+      56: dload         6
+      58: dsub
+      59: dmul
+      60: dadd
+      61: invokestatic  #204                // Method java/lang/Math.sqrt:(D)D
+      64: invokestatic  #196                // Method java/lang/Math.atan2:(DD)D
+      67: dreturn
+}

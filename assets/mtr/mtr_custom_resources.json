@@ -1,0 +1,326 @@
+{
+  "vehicles": [
+    {
+      "id": "jiyang_sfy08_mc1",
+      "name": "济南济阳线 SFY08 | Mc1 头车",
+      "color": "14BCE1",
+      "transportMode": "TRAIN",
+      "width": 2.69,
+      "length": 12,
+      "couplingPadding1": 0,
+      "couplingPadding2": 0,
+      "hasGangway1": false,
+      "hasGangway2": true,
+      "bogie1Position": -3.8,
+      "bogie2Position": 4.75,
+      "models": [
+        {
+          "modelResource": "mtr:jiyang/models/mc.obj",
+          "modelPropertiesResource": "mtr:jiyang/properties/mc.json",
+          "positionDefinitionsResource": "mtr:jiyang/properties/origin.json",
+          "textureResource": "mtr:jiyang/textures/atlas.png",
+          "flipTextureV": false
+        },
+        {
+          "modelResource": "mtr:jiyang/models/mc_doors.bbmodel",
+          "modelPropertiesResource": "mtr:jiyang/properties/mc_doors.json",
+          "positionDefinitionsResource": "mtr:jiyang/properties/origin.json",
+          "textureResource": "mtr:jiyang/textures/atlas.png",
+          "flipTextureV": false
+        },
+        {
+          "modelResource": "mtr:jiyang/models/mc_interaction.bbmodel",
+          "modelPropertiesResource": "mtr:jiyang/properties/mc_interaction.json",
+          "positionDefinitionsResource": "mtr:jiyang/properties/origin.json",
+          "textureResource": "mtr:jiyang/textures/atlas.png",
+          "flipTextureV": false
+        }
+      ],
+      "bogie1Models": [
+        {
+          "modelResource": "mtr:jiyang/models/bogie.obj",
+          "modelPropertiesResource": "mtr:jiyang/properties/bogie.json",
+          "positionDefinitionsResource": "mtr:jiyang/properties/origin.json",
+          "textureResource": "mtr:jiyang/textures/atlas.png",
+          "flipTextureV": false
+        }
+      ],
+      "bogie2Models": [],
+      "tags": [
+        "family:jiyang_sfy08",
+        "iso_3166:CN",
+        "doors:2",
+        "floor:350mm"
+      ],
+      "legacySpeedSoundBaseResource": "sp1900",
+      "legacySpeedSoundCount": 120,
+      "legacyDoorSoundBaseResource": "sp1900",
+      "legacyDoorCloseSoundTime": 0.5,
+      "hasBarrier1": false,
+      "hasBarrier2": true,
+      "scriptId": "jiyang_sfy08_lcd"
+    },
+    {
+      "id": "jiyang_sfy08_mp",
+      "name": "济南济阳线 SFY08 | Mp 中间受电弓车",
+      "color": "14BCE1",
+      "transportMode": "TRAIN",
+      "width": 2.69,
+      "length": 12,
+      "couplingPadding1": 0,
+      "couplingPadding2": 0,
+      "hasGangway1": true,
+      "hasGangway2": true,
+      "bogie1Position": -4.85,
+      "bogie2Position": 4.85,
+      "models": [
+        {
+          "modelResource": "mtr:jiyang/models/mp.obj",
+          "modelPropertiesResource": "mtr:jiyang/properties/mp.json",
+          "positionDefinitionsResource": "mtr:jiyang/properties/origin.json",
+          "textureResource": "mtr:jiyang/textures/atlas_2.png",
+          "flipTextureV": false
+        },
+        {
+          "modelResource": "mtr:jiyang/models/mp_doors.bbmodel",
+          "modelPropertiesResource": "mtr:jiyang/properties/mp_doors.json",
+          "positionDefinitionsResource": "mtr:jiyang/properties/origin.json",
+          "textureResource": "mtr:jiyang/textures/atlas.png",
+          "flipTextureV": false
+        },
+        {
+          "modelResource": "mtr:jiyang/models/mp_interaction.bbmodel",
+          "modelPropertiesResource": "mtr:jiyang/properties/mp_interaction.json",
+          "positionDefinitionsResource": "mtr:jiyang/properties/origin.json",
+          "textureResource": "mtr:jiyang/textures/atlas.png",
+          "flipTextureV": false
+        }
+      ],
+      "bogie1Models": [
+        {
+          "modelResource": "mtr:jiyang/models/bogie.obj",
+          "modelPropertiesResource": "mtr:jiyang/properties/bogie.json",
+          "positionDefinitionsResource": "mtr:jiyang/properties/origin.json",
+          "textureResource": "mtr:jiyang/textures/atlas.png",
+          "flipTextureV": false
+        }
+      ],
+      "bogie2Models": [
+        {
+          "modelResource": "mtr:jiyang/models/bogie.obj",
+          "modelPropertiesResource": "mtr:jiyang/properties/bogie.json",
+          "positionDefinitionsResource": "mtr:jiyang/properties/origin.json",
+          "textureResource": "mtr:jiyang/textures/atlas.png",
+          "flipTextureV": false
+        }
+      ],
+      "tags": [
+        "family:jiyang_sfy08",
+        "iso_3166:CN",
+        "doors:2",
+        "floor:350mm"
+      ],
+      "legacySpeedSoundBaseResource": "sp1900",
+      "legacySpeedSoundCount": 120,
+      "legacyDoorSoundBaseResource": "sp1900",
+      "legacyDoorCloseSoundTime": 0.5,
+      "hasBarrier1": true,
+      "hasBarrier2": true,
+      "scriptId": "jiyang_sfy08_lcd"
+    },
+    {
+      "id": "jiyang_sfy08_tmc2",
+      "name": "济南济阳线 SFY08 | TMc2 尾车",
+      "color": "14BCE1",
+      "transportMode": "TRAIN",
+      "width": 2.69,
+      "length": 12,
+      "couplingPadding1": 0,
+      "couplingPadding2": 0,
+      "hasGangway1": true,
+      "hasGangway2": false,
+      "bogie1Position": -4.75,
+      "bogie2Position": 3.8,
+      "models": [
+        {
+          "modelResource": "mtr:jiyang/models/mc_tail.obj",
+          "modelPropertiesResource": "mtr:jiyang/properties/mc_reverse.json",
+          "positionDefinitionsResource": "mtr:jiyang/properties/origin.json",
+          "textureResource": "mtr:jiyang/textures/atlas_3.png",
+          "flipTextureV": false
+        },
+        {
+          "modelResource": "mtr:jiyang/models/mc_doors.bbmodel",
+          "modelPropertiesResource": "mtr:jiyang/properties/mc_doors_reverse.json",
+          "positionDefinitionsResource": "mtr:jiyang/properties/origin.json",
+          "textureResource": "mtr:jiyang/textures/atlas.png",
+          "flipTextureV": false
+        },
+        {
+          "modelResource": "mtr:jiyang/models/mc_interaction.bbmodel",
+          "modelPropertiesResource": "mtr:jiyang/properties/mc_interaction_reverse.json",
+          "positionDefinitionsResource": "mtr:jiyang/properties/origin.json",
+          "textureResource": "mtr:jiyang/textures/atlas.png",
+          "flipTextureV": false
+        }
+      ],
+      "bogie1Models": [],
+      "bogie2Models": [
+        {
+          "modelResource": "mtr:jiyang/models/bogie.obj",
+          "modelPropertiesResource": "mtr:jiyang/properties/bogie.json",
+          "positionDefinitionsResource": "mtr:jiyang/properties/origin.json",
+          "textureResource": "mtr:jiyang/textures/atlas.png",
+          "flipTextureV": false
+        }
+      ],
+      "tags": [
+        "family:jiyang_sfy08",
+        "iso_3166:CN",
+        "doors:2",
+        "floor:350mm"
+      ],
+      "legacySpeedSoundBaseResource": "sp1900",
+      "legacySpeedSoundCount": 120,
+      "legacyDoorSoundBaseResource": "sp1900",
+      "legacyDoorCloseSoundTime": 0.5,
+      "hasBarrier1": true,
+      "hasBarrier2": false,
+      "scriptId": "jiyang_sfy08_lcd"
+    }
+  ],
+  "vehicleScripts": [
+    {
+      "id": "jiyang_sfy08_lcd",
+      "scriptLocations": [
+        "mtr:jiyang/scripts/lcd.js"
+      ],
+      "dataFetchMode": "ALL",
+      "input": {
+        "cabGlassById": {
+          "jiyang_sfy08_mc1": [
+            [
+              -0.3625691206351975,
+              0.398,
+              -3.390975023907783
+            ],
+            [
+              -0.34002404576538175,
+              0.398,
+              -4.036581498162119
+            ],
+            [
+              -0.34002404576538175,
+              2.642,
+              -4.036581498162119
+            ],
+            [
+              -0.3625691206351975,
+              2.642,
+              -3.390975023907783
+            ]
+          ],
+          "jiyang_sfy08_tmc2": [
+            [
+              -0.3625691206351975,
+              0.398,
+              -3.390975023907783
+            ],
+            [
+              -0.34002404576538175,
+              0.398,
+              -4.036581498162119
+            ],
+            [
+              -0.34002404576538175,
+              2.642,
+              -4.036581498162119
+            ],
+            [
+              -0.3625691206351975,
+              2.642,
+              -3.390975023907783
+            ]
+          ]
+        },
+        "headFacesById": {
+          "jiyang_sfy08_mc1": [
+            [
+              0.51,
+              3.17,
+              -5.060832268942224
+            ],
+            [
+              0.51,
+              3.01,
+              -5.131726721365464
+            ],
+            [
+              -0.51,
+              3.01,
+              -5.131726721365464
+            ],
+            [
+              -0.51,
+              3.17,
+              -5.060832268942224
+            ]
+          ],
+          "jiyang_sfy08_tmc2": [
+            [
+              0.51,
+              3.17,
+              -5.060832268942224
+            ],
+            [
+              0.51,
+              3.01,
+              -5.131726721365464
+            ],
+            [
+              -0.51,
+              3.01,
+              -5.131726721365464
+            ],
+            [
+              -0.51,
+              3.17,
+              -5.060832268942224
+            ]
+          ]
+        },
+        "doorsById": {
+          "jiyang_sfy08_mc1": [
+            -1.5,
+            2.5
+          ],
+          "jiyang_sfy08_mp": [
+            -2.5,
+            2.5
+          ],
+          "jiyang_sfy08_tmc2": [
+            -1.5,
+            2.5
+          ]
+        },
+        "display": {
+          "halfWidth": 0.975,
+          "bottom": 2.435,
+          "top": 2.765,
+          "xAtBase": 1.14,
+          "baseY": 2.42,
+          "slope": 0.24324324324324323,
+          "inset": 0.012
+        },
+        "flipIds": [
+          "jiyang_sfy08_mc1",
+          "jiyang_sfy08_mp"
+        ]
+      }
+    }
+  ],
+  "signs": [],
+  "rails": [],
+  "objects": [],
+  "lifts": []
+}

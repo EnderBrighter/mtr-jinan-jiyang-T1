@@ -1,0 +1,205 @@
+Compiled from "MoreRenderLayers.java"
+public class org.mtr.mod.render.MoreRenderLayers {
+  private static final org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap<org.mtr.mapping.holder.Identifier, org.mtr.mapping.holder.RenderLayer> LIGHT_CACHE;
+
+  private static final org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap<org.mtr.mapping.holder.Identifier, org.mtr.mapping.holder.RenderLayer> LIGHT_TRANSLUCENT_CACHE;
+
+  private static final org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap<org.mtr.mapping.holder.Identifier, org.mtr.mapping.holder.RenderLayer> LIGHT_2_CACHE;
+
+  private static final org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap<org.mtr.mapping.holder.Identifier, org.mtr.mapping.holder.RenderLayer> INTERIOR_CACHE;
+
+  private static final org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap<org.mtr.mapping.holder.Identifier, org.mtr.mapping.holder.RenderLayer> INTERIOR_TRANSLUCENT_CACHE;
+
+  private static final org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap<org.mtr.mapping.holder.Identifier, org.mtr.mapping.holder.RenderLayer> EXTERIOR_CACHE;
+
+  private static final org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap<org.mtr.mapping.holder.Identifier, org.mtr.mapping.holder.RenderLayer> EXTERIOR_TRANSLUCENT_CACHE;
+
+  public org.mtr.mod.render.MoreRenderLayers();
+    Code:
+       0: aload_0
+       1: invokespecial #23                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void removeFromCache(org.mtr.mapping.holder.Identifier);
+    Code:
+       0: getstatic     #30                 // Field LIGHT_CACHE:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+       3: aload_0
+       4: invokevirtual #36                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.remove:(Ljava/lang/Object;)Ljava/lang/Object;
+       7: pop
+       8: getstatic     #38                 // Field LIGHT_TRANSLUCENT_CACHE:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      11: aload_0
+      12: invokevirtual #36                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.remove:(Ljava/lang/Object;)Ljava/lang/Object;
+      15: pop
+      16: getstatic     #40                 // Field LIGHT_2_CACHE:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      19: aload_0
+      20: invokevirtual #36                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.remove:(Ljava/lang/Object;)Ljava/lang/Object;
+      23: pop
+      24: getstatic     #42                 // Field INTERIOR_CACHE:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      27: aload_0
+      28: invokevirtual #36                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.remove:(Ljava/lang/Object;)Ljava/lang/Object;
+      31: pop
+      32: getstatic     #44                 // Field INTERIOR_TRANSLUCENT_CACHE:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      35: aload_0
+      36: invokevirtual #36                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.remove:(Ljava/lang/Object;)Ljava/lang/Object;
+      39: pop
+      40: getstatic     #46                 // Field EXTERIOR_CACHE:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      43: aload_0
+      44: invokevirtual #36                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.remove:(Ljava/lang/Object;)Ljava/lang/Object;
+      47: pop
+      48: getstatic     #48                 // Field EXTERIOR_TRANSLUCENT_CACHE:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      51: aload_0
+      52: invokevirtual #36                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.remove:(Ljava/lang/Object;)Ljava/lang/Object;
+      55: pop
+      56: return
+
+  public static org.mtr.mapping.holder.RenderLayer getLight(org.mtr.mapping.holder.Identifier, boolean);
+    Code:
+       0: aload_0
+       1: aload_0
+       2: iload_1
+       3: invokedynamic #72,  0             // InvokeDynamic #0:get:(Lorg/mtr/mapping/holder/Identifier;Z)Ljava/util/function/Supplier;
+       8: iload_1
+       9: ifeq          18
+      12: getstatic     #38                 // Field LIGHT_TRANSLUCENT_CACHE:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      15: goto          21
+      18: getstatic     #30                 // Field LIGHT_CACHE:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      21: invokestatic  #80                 // Method checkCache:(Lorg/mtr/mapping/holder/Identifier;Ljava/util/function/Supplier;Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;)Lorg/mtr/mapping/holder/RenderLayer;
+      24: areturn
+
+  public static org.mtr.mapping.holder.RenderLayer getLight2(org.mtr.mapping.holder.Identifier);
+    Code:
+       0: aload_0
+       1: aload_0
+       2: invokedynamic #90,  0             // InvokeDynamic #1:get:(Lorg/mtr/mapping/holder/Identifier;)Ljava/util/function/Supplier;
+       7: getstatic     #40                 // Field LIGHT_2_CACHE:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      10: invokestatic  #80                 // Method checkCache:(Lorg/mtr/mapping/holder/Identifier;Ljava/util/function/Supplier;Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;)Lorg/mtr/mapping/holder/RenderLayer;
+      13: areturn
+
+  public static org.mtr.mapping.holder.RenderLayer getInterior(org.mtr.mapping.holder.Identifier);
+    Code:
+       0: aload_0
+       1: aload_0
+       2: invokedynamic #96,  0             // InvokeDynamic #2:get:(Lorg/mtr/mapping/holder/Identifier;)Ljava/util/function/Supplier;
+       7: getstatic     #42                 // Field INTERIOR_CACHE:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      10: invokestatic  #80                 // Method checkCache:(Lorg/mtr/mapping/holder/Identifier;Ljava/util/function/Supplier;Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;)Lorg/mtr/mapping/holder/RenderLayer;
+      13: areturn
+
+  public static org.mtr.mapping.holder.RenderLayer getInteriorTranslucent(org.mtr.mapping.holder.Identifier);
+    Code:
+       0: aload_0
+       1: aload_0
+       2: invokedynamic #102,  0            // InvokeDynamic #3:get:(Lorg/mtr/mapping/holder/Identifier;)Ljava/util/function/Supplier;
+       7: getstatic     #44                 // Field INTERIOR_TRANSLUCENT_CACHE:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      10: invokestatic  #80                 // Method checkCache:(Lorg/mtr/mapping/holder/Identifier;Ljava/util/function/Supplier;Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;)Lorg/mtr/mapping/holder/RenderLayer;
+      13: areturn
+
+  public static org.mtr.mapping.holder.RenderLayer getExterior(org.mtr.mapping.holder.Identifier);
+    Code:
+       0: aload_0
+       1: aload_0
+       2: invokedynamic #108,  0            // InvokeDynamic #4:get:(Lorg/mtr/mapping/holder/Identifier;)Ljava/util/function/Supplier;
+       7: getstatic     #46                 // Field EXTERIOR_CACHE:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      10: invokestatic  #80                 // Method checkCache:(Lorg/mtr/mapping/holder/Identifier;Ljava/util/function/Supplier;Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;)Lorg/mtr/mapping/holder/RenderLayer;
+      13: areturn
+
+  public static org.mtr.mapping.holder.RenderLayer getExteriorTranslucent(org.mtr.mapping.holder.Identifier);
+    Code:
+       0: aload_0
+       1: aload_0
+       2: invokedynamic #114,  0            // InvokeDynamic #5:get:(Lorg/mtr/mapping/holder/Identifier;)Ljava/util/function/Supplier;
+       7: getstatic     #48                 // Field EXTERIOR_TRANSLUCENT_CACHE:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      10: invokestatic  #80                 // Method checkCache:(Lorg/mtr/mapping/holder/Identifier;Ljava/util/function/Supplier;Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;)Lorg/mtr/mapping/holder/RenderLayer;
+      13: areturn
+
+  private static org.mtr.mapping.holder.RenderLayer checkCache(org.mtr.mapping.holder.Identifier, java.util.function.Supplier<org.mtr.mapping.holder.RenderLayer>, org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap<org.mtr.mapping.holder.Identifier, org.mtr.mapping.holder.RenderLayer>);
+    Code:
+       0: aload_2
+       1: aload_0
+       2: invokevirtual #121                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.containsKey:(Ljava/lang/Object;)Z
+       5: ifeq          17
+       8: aload_2
+       9: aload_0
+      10: invokevirtual #123                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      13: checkcast     #125                // class org/mtr/mapping/holder/RenderLayer
+      16: areturn
+      17: aload_1
+      18: invokeinterface #127,  1          // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+      23: checkcast     #125                // class org/mtr/mapping/holder/RenderLayer
+      26: astore_3
+      27: aload_2
+      28: aload_0
+      29: aload_3
+      30: invokevirtual #131                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      33: pop
+      34: aload_3
+      35: areturn
+
+  private static org.mtr.mapping.holder.RenderLayer lambda$getExteriorTranslucent$5(org.mtr.mapping.holder.Identifier);
+    Code:
+       0: aload_0
+       1: invokestatic  #138                // Method org/mtr/mapping/holder/RenderLayer.getEntityTranslucentCull:(Lorg/mtr/mapping/holder/Identifier;)Lorg/mtr/mapping/holder/RenderLayer;
+       4: areturn
+
+  private static org.mtr.mapping.holder.RenderLayer lambda$getExterior$4(org.mtr.mapping.holder.Identifier);
+    Code:
+       0: aload_0
+       1: invokestatic  #141                // Method org/mtr/mapping/holder/RenderLayer.getEntityCutout:(Lorg/mtr/mapping/holder/Identifier;)Lorg/mtr/mapping/holder/RenderLayer;
+       4: areturn
+
+  private static org.mtr.mapping.holder.RenderLayer lambda$getInteriorTranslucent$3(org.mtr.mapping.holder.Identifier);
+    Code:
+       0: aload_0
+       1: invokestatic  #138                // Method org/mtr/mapping/holder/RenderLayer.getEntityTranslucentCull:(Lorg/mtr/mapping/holder/Identifier;)Lorg/mtr/mapping/holder/RenderLayer;
+       4: areturn
+
+  private static org.mtr.mapping.holder.RenderLayer lambda$getInterior$2(org.mtr.mapping.holder.Identifier);
+    Code:
+       0: aload_0
+       1: invokestatic  #141                // Method org/mtr/mapping/holder/RenderLayer.getEntityCutout:(Lorg/mtr/mapping/holder/Identifier;)Lorg/mtr/mapping/holder/RenderLayer;
+       4: areturn
+
+  private static org.mtr.mapping.holder.RenderLayer lambda$getLight2$1(org.mtr.mapping.holder.Identifier);
+    Code:
+       0: aload_0
+       1: invokestatic  #144                // Method org/mtr/mapping/holder/RenderLayer.getText:(Lorg/mtr/mapping/holder/Identifier;)Lorg/mtr/mapping/holder/RenderLayer;
+       4: areturn
+
+  private static org.mtr.mapping.holder.RenderLayer lambda$getLight$0(org.mtr.mapping.holder.Identifier, boolean);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: invokestatic  #147                // Method org/mtr/mapping/holder/RenderLayer.getBeaconBeam:(Lorg/mtr/mapping/holder/Identifier;Z)Lorg/mtr/mapping/holder/RenderLayer;
+       5: areturn
+
+  static {};
+    Code:
+       0: new           #32                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap
+       3: dup
+       4: invokespecial #149                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap."<init>":()V
+       7: putstatic     #30                 // Field LIGHT_CACHE:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      10: new           #32                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap
+      13: dup
+      14: invokespecial #149                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap."<init>":()V
+      17: putstatic     #38                 // Field LIGHT_TRANSLUCENT_CACHE:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      20: new           #32                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap
+      23: dup
+      24: invokespecial #149                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap."<init>":()V
+      27: putstatic     #40                 // Field LIGHT_2_CACHE:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      30: new           #32                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap
+      33: dup
+      34: invokespecial #149                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap."<init>":()V
+      37: putstatic     #42                 // Field INTERIOR_CACHE:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      40: new           #32                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap
+      43: dup
+      44: invokespecial #149                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap."<init>":()V
+      47: putstatic     #44                 // Field INTERIOR_TRANSLUCENT_CACHE:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      50: new           #32                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap
+      53: dup
+      54: invokespecial #149                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap."<init>":()V
+      57: putstatic     #46                 // Field EXTERIOR_CACHE:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      60: new           #32                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap
+      63: dup
+      64: invokespecial #149                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap."<init>":()V
+      67: putstatic     #48                 // Field EXTERIOR_TRANSLUCENT_CACHE:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      70: return
+}

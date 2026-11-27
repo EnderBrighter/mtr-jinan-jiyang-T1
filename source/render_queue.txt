@@ -1,0 +1,147 @@
+Compiled from "QueuedRenderLayer.java"
+public final class org.mtr.mod.render.QueuedRenderLayer extends java.lang.Enum<org.mtr.mod.render.QueuedRenderLayer> {
+  public static final org.mtr.mod.render.QueuedRenderLayer LIGHT;
+
+  public static final org.mtr.mod.render.QueuedRenderLayer INTERIOR;
+
+  public static final org.mtr.mod.render.QueuedRenderLayer EXTERIOR;
+
+  public static final org.mtr.mod.render.QueuedRenderLayer LIGHT_TRANSLUCENT;
+
+  public static final org.mtr.mod.render.QueuedRenderLayer INTERIOR_TRANSLUCENT;
+
+  public static final org.mtr.mod.render.QueuedRenderLayer EXTERIOR_TRANSLUCENT;
+
+  public static final org.mtr.mod.render.QueuedRenderLayer LIGHT_2;
+
+  public static final org.mtr.mod.render.QueuedRenderLayer LINES;
+
+  public static final org.mtr.mod.render.QueuedRenderLayer TEXT;
+
+  private static final org.mtr.mod.render.QueuedRenderLayer[] $VALUES;
+
+  public static org.mtr.mod.render.QueuedRenderLayer[] values();
+    Code:
+       0: getstatic     #22                 // Field $VALUES:[Lorg/mtr/mod/render/QueuedRenderLayer;
+       3: invokevirtual #27                 // Method "[Lorg/mtr/mod/render/QueuedRenderLayer;".clone:()Ljava/lang/Object;
+       6: checkcast     #23                 // class "[Lorg/mtr/mod/render/QueuedRenderLayer;"
+       9: areturn
+
+  public static org.mtr.mod.render.QueuedRenderLayer valueOf(java.lang.String);
+    Code:
+       0: ldc           #2                  // class org/mtr/mod/render/QueuedRenderLayer
+       2: aload_0
+       3: invokestatic  #33                 // Method java/lang/Enum.valueOf:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+       6: checkcast     #2                  // class org/mtr/mod/render/QueuedRenderLayer
+       9: areturn
+
+  private org.mtr.mod.render.QueuedRenderLayer();
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokespecial #39                 // Method java/lang/Enum."<init>":(Ljava/lang/String;I)V
+       6: return
+
+  private static org.mtr.mod.render.QueuedRenderLayer[] $values();
+    Code:
+       0: bipush        9
+       2: anewarray     #2                  // class org/mtr/mod/render/QueuedRenderLayer
+       5: dup
+       6: iconst_0
+       7: getstatic     #43                 // Field LIGHT:Lorg/mtr/mod/render/QueuedRenderLayer;
+      10: aastore
+      11: dup
+      12: iconst_1
+      13: getstatic     #45                 // Field INTERIOR:Lorg/mtr/mod/render/QueuedRenderLayer;
+      16: aastore
+      17: dup
+      18: iconst_2
+      19: getstatic     #47                 // Field EXTERIOR:Lorg/mtr/mod/render/QueuedRenderLayer;
+      22: aastore
+      23: dup
+      24: iconst_3
+      25: getstatic     #49                 // Field LIGHT_TRANSLUCENT:Lorg/mtr/mod/render/QueuedRenderLayer;
+      28: aastore
+      29: dup
+      30: iconst_4
+      31: getstatic     #51                 // Field INTERIOR_TRANSLUCENT:Lorg/mtr/mod/render/QueuedRenderLayer;
+      34: aastore
+      35: dup
+      36: iconst_5
+      37: getstatic     #53                 // Field EXTERIOR_TRANSLUCENT:Lorg/mtr/mod/render/QueuedRenderLayer;
+      40: aastore
+      41: dup
+      42: bipush        6
+      44: getstatic     #55                 // Field LIGHT_2:Lorg/mtr/mod/render/QueuedRenderLayer;
+      47: aastore
+      48: dup
+      49: bipush        7
+      51: getstatic     #57                 // Field LINES:Lorg/mtr/mod/render/QueuedRenderLayer;
+      54: aastore
+      55: dup
+      56: bipush        8
+      58: getstatic     #59                 // Field TEXT:Lorg/mtr/mod/render/QueuedRenderLayer;
+      61: aastore
+      62: areturn
+
+  static {};
+    Code:
+       0: new           #2                  // class org/mtr/mod/render/QueuedRenderLayer
+       3: dup
+       4: ldc           #61                 // String LIGHT
+       6: iconst_0
+       7: invokespecial #62                 // Method "<init>":(Ljava/lang/String;I)V
+      10: putstatic     #43                 // Field LIGHT:Lorg/mtr/mod/render/QueuedRenderLayer;
+      13: new           #2                  // class org/mtr/mod/render/QueuedRenderLayer
+      16: dup
+      17: ldc           #63                 // String INTERIOR
+      19: iconst_1
+      20: invokespecial #62                 // Method "<init>":(Ljava/lang/String;I)V
+      23: putstatic     #45                 // Field INTERIOR:Lorg/mtr/mod/render/QueuedRenderLayer;
+      26: new           #2                  // class org/mtr/mod/render/QueuedRenderLayer
+      29: dup
+      30: ldc           #64                 // String EXTERIOR
+      32: iconst_2
+      33: invokespecial #62                 // Method "<init>":(Ljava/lang/String;I)V
+      36: putstatic     #47                 // Field EXTERIOR:Lorg/mtr/mod/render/QueuedRenderLayer;
+      39: new           #2                  // class org/mtr/mod/render/QueuedRenderLayer
+      42: dup
+      43: ldc           #65                 // String LIGHT_TRANSLUCENT
+      45: iconst_3
+      46: invokespecial #62                 // Method "<init>":(Ljava/lang/String;I)V
+      49: putstatic     #49                 // Field LIGHT_TRANSLUCENT:Lorg/mtr/mod/render/QueuedRenderLayer;
+      52: new           #2                  // class org/mtr/mod/render/QueuedRenderLayer
+      55: dup
+      56: ldc           #66                 // String INTERIOR_TRANSLUCENT
+      58: iconst_4
+      59: invokespecial #62                 // Method "<init>":(Ljava/lang/String;I)V
+      62: putstatic     #51                 // Field INTERIOR_TRANSLUCENT:Lorg/mtr/mod/render/QueuedRenderLayer;
+      65: new           #2                  // class org/mtr/mod/render/QueuedRenderLayer
+      68: dup
+      69: ldc           #67                 // String EXTERIOR_TRANSLUCENT
+      71: iconst_5
+      72: invokespecial #62                 // Method "<init>":(Ljava/lang/String;I)V
+      75: putstatic     #53                 // Field EXTERIOR_TRANSLUCENT:Lorg/mtr/mod/render/QueuedRenderLayer;
+      78: new           #2                  // class org/mtr/mod/render/QueuedRenderLayer
+      81: dup
+      82: ldc           #68                 // String LIGHT_2
+      84: bipush        6
+      86: invokespecial #62                 // Method "<init>":(Ljava/lang/String;I)V
+      89: putstatic     #55                 // Field LIGHT_2:Lorg/mtr/mod/render/QueuedRenderLayer;
+      92: new           #2                  // class org/mtr/mod/render/QueuedRenderLayer
+      95: dup
+      96: ldc           #69                 // String LINES
+      98: bipush        7
+     100: invokespecial #62                 // Method "<init>":(Ljava/lang/String;I)V
+     103: putstatic     #57                 // Field LINES:Lorg/mtr/mod/render/QueuedRenderLayer;
+     106: new           #2                  // class org/mtr/mod/render/QueuedRenderLayer
+     109: dup
+     110: ldc           #70                 // String TEXT
+     112: bipush        8
+     114: invokespecial #62                 // Method "<init>":(Ljava/lang/String;I)V
+     117: putstatic     #59                 // Field TEXT:Lorg/mtr/mod/render/QueuedRenderLayer;
+     120: invokestatic  #72                 // Method $values:()[Lorg/mtr/mod/render/QueuedRenderLayer;
+     123: putstatic     #22                 // Field $VALUES:[Lorg/mtr/mod/render/QueuedRenderLayer;
+     126: return
+}

@@ -1,0 +1,595 @@
+Compiled from "RenderVehicleHelper.java"
+public class org.mtr.mod.render.RenderVehicleHelper {
+  public static final float HALF_PLAYER_WIDTH;
+
+  private static final int CHECK_DOOR_RADIUS_XZ;
+
+  private static final int CHECK_DOOR_RADIUS_Y;
+
+  private static final double RIDE_STEP_THRESHOLD;
+
+  public org.mtr.mod.render.RenderVehicleHelper();
+    Code:
+       0: aload_0
+       1: invokespecial #39                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static boolean canOpenDoors(org.mtr.mapping.holder.Box, org.mtr.mod.render.PositionAndRotation, double);
+    Code:
+       0: invokestatic  #52                 // Method org/mtr/mapping/holder/MinecraftClient.getInstance:()Lorg/mtr/mapping/holder/MinecraftClient;
+       3: invokevirtual #56                 // Method org/mtr/mapping/holder/MinecraftClient.getWorldMapped:()Lorg/mtr/mapping/holder/ClientWorld;
+       6: astore        4
+       8: aload         4
+      10: ifnonnull     15
+      13: iconst_0
+      14: ireturn
+      15: aload_1
+      16: new           #60                 // class org/mtr/mapping/holder/Vector3d
+      19: dup
+      20: aload_0
+      21: invokevirtual #66                 // Method org/mtr/mapping/holder/Box.getMinXMapped:()D
+      24: aload_0
+      25: invokevirtual #69                 // Method org/mtr/mapping/holder/Box.getMaxYMapped:()D
+      28: aload_0
+      29: invokevirtual #72                 // Method org/mtr/mapping/holder/Box.getMinZMapped:()D
+      32: invokespecial #75                 // Method org/mtr/mapping/holder/Vector3d."<init>":(DDD)V
+      35: invokedynamic #95,  0             // InvokeDynamic #0:apply:()Lorg/mtr/mod/render/PositionAndRotation$Rotate;
+      40: invokedynamic #100,  0            // InvokeDynamic #1:apply:()Lorg/mtr/mod/render/PositionAndRotation$Rotate;
+      45: invokedynamic #112,  0            // InvokeDynamic #2:apply:()Lorg/mtr/mod/render/PositionAndRotation$Translate;
+      50: invokevirtual #116                // Method org/mtr/mod/render/PositionAndRotation.transformForwards:(Ljava/lang/Object;Lorg/mtr/mod/render/PositionAndRotation$Rotate;Lorg/mtr/mod/render/PositionAndRotation$Rotate;Lorg/mtr/mod/render/PositionAndRotation$Translate;)Ljava/lang/Object;
+      53: checkcast     #60                 // class org/mtr/mapping/holder/Vector3d
+      56: astore        5
+      58: aload_1
+      59: new           #60                 // class org/mtr/mapping/holder/Vector3d
+      62: dup
+      63: aload_0
+      64: invokevirtual #119                // Method org/mtr/mapping/holder/Box.getMaxXMapped:()D
+      67: aload_0
+      68: invokevirtual #69                 // Method org/mtr/mapping/holder/Box.getMaxYMapped:()D
+      71: aload_0
+      72: invokevirtual #72                 // Method org/mtr/mapping/holder/Box.getMinZMapped:()D
+      75: invokespecial #75                 // Method org/mtr/mapping/holder/Vector3d."<init>":(DDD)V
+      78: invokedynamic #95,  0             // InvokeDynamic #0:apply:()Lorg/mtr/mod/render/PositionAndRotation$Rotate;
+      83: invokedynamic #100,  0            // InvokeDynamic #1:apply:()Lorg/mtr/mod/render/PositionAndRotation$Rotate;
+      88: invokedynamic #112,  0            // InvokeDynamic #2:apply:()Lorg/mtr/mod/render/PositionAndRotation$Translate;
+      93: invokevirtual #116                // Method org/mtr/mod/render/PositionAndRotation.transformForwards:(Ljava/lang/Object;Lorg/mtr/mod/render/PositionAndRotation$Rotate;Lorg/mtr/mod/render/PositionAndRotation$Rotate;Lorg/mtr/mod/render/PositionAndRotation$Translate;)Ljava/lang/Object;
+      96: checkcast     #60                 // class org/mtr/mapping/holder/Vector3d
+      99: astore        6
+     101: aload_1
+     102: new           #60                 // class org/mtr/mapping/holder/Vector3d
+     105: dup
+     106: aload_0
+     107: invokevirtual #119                // Method org/mtr/mapping/holder/Box.getMaxXMapped:()D
+     110: aload_0
+     111: invokevirtual #69                 // Method org/mtr/mapping/holder/Box.getMaxYMapped:()D
+     114: aload_0
+     115: invokevirtual #122                // Method org/mtr/mapping/holder/Box.getMaxZMapped:()D
+     118: invokespecial #75                 // Method org/mtr/mapping/holder/Vector3d."<init>":(DDD)V
+     121: invokedynamic #95,  0             // InvokeDynamic #0:apply:()Lorg/mtr/mod/render/PositionAndRotation$Rotate;
+     126: invokedynamic #100,  0            // InvokeDynamic #1:apply:()Lorg/mtr/mod/render/PositionAndRotation$Rotate;
+     131: invokedynamic #112,  0            // InvokeDynamic #2:apply:()Lorg/mtr/mod/render/PositionAndRotation$Translate;
+     136: invokevirtual #116                // Method org/mtr/mod/render/PositionAndRotation.transformForwards:(Ljava/lang/Object;Lorg/mtr/mod/render/PositionAndRotation$Rotate;Lorg/mtr/mod/render/PositionAndRotation$Rotate;Lorg/mtr/mod/render/PositionAndRotation$Translate;)Ljava/lang/Object;
+     139: checkcast     #60                 // class org/mtr/mapping/holder/Vector3d
+     142: astore        7
+     144: aload_1
+     145: new           #60                 // class org/mtr/mapping/holder/Vector3d
+     148: dup
+     149: aload_0
+     150: invokevirtual #66                 // Method org/mtr/mapping/holder/Box.getMinXMapped:()D
+     153: aload_0
+     154: invokevirtual #69                 // Method org/mtr/mapping/holder/Box.getMaxYMapped:()D
+     157: aload_0
+     158: invokevirtual #122                // Method org/mtr/mapping/holder/Box.getMaxZMapped:()D
+     161: invokespecial #75                 // Method org/mtr/mapping/holder/Vector3d."<init>":(DDD)V
+     164: invokedynamic #95,  0             // InvokeDynamic #0:apply:()Lorg/mtr/mod/render/PositionAndRotation$Rotate;
+     169: invokedynamic #100,  0            // InvokeDynamic #1:apply:()Lorg/mtr/mod/render/PositionAndRotation$Rotate;
+     174: invokedynamic #112,  0            // InvokeDynamic #2:apply:()Lorg/mtr/mod/render/PositionAndRotation$Translate;
+     179: invokevirtual #116                // Method org/mtr/mod/render/PositionAndRotation.transformForwards:(Ljava/lang/Object;Lorg/mtr/mod/render/PositionAndRotation$Rotate;Lorg/mtr/mod/render/PositionAndRotation$Rotate;Lorg/mtr/mod/render/PositionAndRotation$Translate;)Ljava/lang/Object;
+     182: checkcast     #60                 // class org/mtr/mapping/holder/Vector3d
+     185: astore        8
+     187: aload         5
+     189: invokevirtual #125                // Method org/mtr/mapping/holder/Vector3d.getXMapped:()D
+     192: aload         6
+     194: invokevirtual #125                // Method org/mtr/mapping/holder/Vector3d.getXMapped:()D
+     197: invokestatic  #131                // Method java/lang/Math.min:(DD)D
+     200: aload         7
+     202: invokevirtual #125                // Method org/mtr/mapping/holder/Vector3d.getXMapped:()D
+     205: aload         8
+     207: invokevirtual #125                // Method org/mtr/mapping/holder/Vector3d.getXMapped:()D
+     210: invokestatic  #131                // Method java/lang/Math.min:(DD)D
+     213: invokestatic  #131                // Method java/lang/Math.min:(DD)D
+     216: dstore        9
+     218: aload         5
+     220: invokevirtual #125                // Method org/mtr/mapping/holder/Vector3d.getXMapped:()D
+     223: aload         6
+     225: invokevirtual #125                // Method org/mtr/mapping/holder/Vector3d.getXMapped:()D
+     228: invokestatic  #134                // Method java/lang/Math.max:(DD)D
+     231: aload         7
+     233: invokevirtual #125                // Method org/mtr/mapping/holder/Vector3d.getXMapped:()D
+     236: aload         8
+     238: invokevirtual #125                // Method org/mtr/mapping/holder/Vector3d.getXMapped:()D
+     241: invokestatic  #134                // Method java/lang/Math.max:(DD)D
+     244: invokestatic  #134                // Method java/lang/Math.max:(DD)D
+     247: dstore        11
+     249: aload         5
+     251: invokevirtual #137                // Method org/mtr/mapping/holder/Vector3d.getYMapped:()D
+     254: aload         6
+     256: invokevirtual #137                // Method org/mtr/mapping/holder/Vector3d.getYMapped:()D
+     259: invokestatic  #131                // Method java/lang/Math.min:(DD)D
+     262: aload         7
+     264: invokevirtual #137                // Method org/mtr/mapping/holder/Vector3d.getYMapped:()D
+     267: aload         8
+     269: invokevirtual #137                // Method org/mtr/mapping/holder/Vector3d.getYMapped:()D
+     272: invokestatic  #131                // Method java/lang/Math.min:(DD)D
+     275: invokestatic  #131                // Method java/lang/Math.min:(DD)D
+     278: dstore        13
+     280: aload         5
+     282: invokevirtual #137                // Method org/mtr/mapping/holder/Vector3d.getYMapped:()D
+     285: aload         6
+     287: invokevirtual #137                // Method org/mtr/mapping/holder/Vector3d.getYMapped:()D
+     290: invokestatic  #134                // Method java/lang/Math.max:(DD)D
+     293: aload         7
+     295: invokevirtual #137                // Method org/mtr/mapping/holder/Vector3d.getYMapped:()D
+     298: aload         8
+     300: invokevirtual #137                // Method org/mtr/mapping/holder/Vector3d.getYMapped:()D
+     303: invokestatic  #134                // Method java/lang/Math.max:(DD)D
+     306: invokestatic  #134                // Method java/lang/Math.max:(DD)D
+     309: dstore        15
+     311: aload         5
+     313: invokevirtual #140                // Method org/mtr/mapping/holder/Vector3d.getZMapped:()D
+     316: aload         6
+     318: invokevirtual #140                // Method org/mtr/mapping/holder/Vector3d.getZMapped:()D
+     321: invokestatic  #131                // Method java/lang/Math.min:(DD)D
+     324: aload         7
+     326: invokevirtual #140                // Method org/mtr/mapping/holder/Vector3d.getZMapped:()D
+     329: aload         8
+     331: invokevirtual #140                // Method org/mtr/mapping/holder/Vector3d.getZMapped:()D
+     334: invokestatic  #131                // Method java/lang/Math.min:(DD)D
+     337: invokestatic  #131                // Method java/lang/Math.min:(DD)D
+     340: dstore        17
+     342: aload         5
+     344: invokevirtual #140                // Method org/mtr/mapping/holder/Vector3d.getZMapped:()D
+     347: aload         6
+     349: invokevirtual #140                // Method org/mtr/mapping/holder/Vector3d.getZMapped:()D
+     352: invokestatic  #134                // Method java/lang/Math.max:(DD)D
+     355: aload         7
+     357: invokevirtual #140                // Method org/mtr/mapping/holder/Vector3d.getZMapped:()D
+     360: aload         8
+     362: invokevirtual #140                // Method org/mtr/mapping/holder/Vector3d.getZMapped:()D
+     365: invokestatic  #134                // Method java/lang/Math.max:(DD)D
+     368: invokestatic  #134                // Method java/lang/Math.max:(DD)D
+     371: dstore        19
+     373: iconst_0
+     374: istore        21
+     376: dload         9
+     378: dconst_1
+     379: dsub
+     380: dstore        22
+     382: dload         22
+     384: dload         11
+     386: dconst_1
+     387: dadd
+     388: dcmpg
+     389: ifgt          580
+     392: dload         13
+     394: ldc2_w        #141                // double 2.0d
+     397: dsub
+     398: dstore        24
+     400: dload         24
+     402: dload         15
+     404: ldc2_w        #141                // double 2.0d
+     407: dadd
+     408: dcmpg
+     409: ifgt          571
+     412: dload         17
+     414: dconst_1
+     415: dsub
+     416: dstore        26
+     418: dload         26
+     420: dload         19
+     422: dconst_1
+     423: dadd
+     424: dcmpg
+     425: ifgt          562
+     428: dload         22
+     430: dload         24
+     432: dload         26
+     434: invokestatic  #148                // Method org/mtr/mod/Init.newBlockPos:(DDD)Lorg/mtr/mapping/holder/BlockPos;
+     437: astore        28
+     439: aload         4
+     441: aload         28
+     443: invokevirtual #152                // Method org/mtr/mapping/holder/ClientWorld.getBlockState:(Lorg/mtr/mapping/holder/BlockPos;)Lorg/mtr/mapping/holder/BlockState;
+     446: astore        29
+     448: aload         29
+     450: invokevirtual #158                // Method org/mtr/mapping/holder/BlockState.getBlock:()Lorg/mtr/mapping/holder/Block;
+     453: astore        30
+     455: aload         30
+     457: getfield      #164                // Field org/mtr/mapping/holder/Block.data:Ljava/lang/Object;
+     460: instanceof    #166                // class org/mtr/mod/block/PlatformHelper
+     463: ifeq          472
+     466: iconst_1
+     467: istore        21
+     469: goto          553
+     472: aload         30
+     474: getfield      #164                // Field org/mtr/mapping/holder/Block.data:Ljava/lang/Object;
+     477: instanceof    #17                 // class org/mtr/mod/block/BlockPSDAPGDoorBase
+     480: ifeq          553
+     483: aload         29
+     485: new           #170                // class org/mtr/mapping/holder/Property
+     488: dup
+     489: getstatic     #174                // Field org/mtr/mod/block/BlockPSDAPGDoorBase.UNLOCKED:Lorg/mtr/mapping/holder/BooleanProperty;
+     492: getfield      #177                // Field org/mtr/mapping/holder/BooleanProperty.data:Ljava/lang/Object;
+     495: checkcast     #179                // class net/minecraft/class_2769
+     498: invokespecial #182                // Method org/mtr/mapping/holder/Property."<init>":(Lnet/minecraft/class_2769;)V
+     501: invokevirtual #186                // Method org/mtr/mapping/holder/BlockState.get:(Lorg/mtr/mapping/holder/Property;)Ljava/lang/Comparable;
+     504: checkcast     #188                // class java/lang/Boolean
+     507: invokevirtual #192                // Method java/lang/Boolean.booleanValue:()Z
+     510: ifeq          553
+     513: iconst_1
+     514: istore        21
+     516: aload         4
+     518: aload         28
+     520: invokevirtual #196                // Method org/mtr/mapping/holder/ClientWorld.getBlockEntity:(Lorg/mtr/mapping/holder/BlockPos;)Lorg/mtr/mapping/holder/BlockEntity;
+     523: astore        31
+     525: aload         31
+     527: ifnull        553
+     530: aload         31
+     532: getfield      #199                // Field org/mtr/mapping/holder/BlockEntity.data:Ljava/lang/Object;
+     535: instanceof    #15                 // class org/mtr/mod/block/BlockPSDAPGDoorBase$BlockEntityBase
+     538: ifeq          553
+     541: aload         31
+     543: getfield      #199                // Field org/mtr/mapping/holder/BlockEntity.data:Ljava/lang/Object;
+     546: checkcast     #15                 // class org/mtr/mod/block/BlockPSDAPGDoorBase$BlockEntityBase
+     549: dload_2
+     550: invokevirtual #203                // Method org/mtr/mod/block/BlockPSDAPGDoorBase$BlockEntityBase.setDoorValue:(D)V
+     553: dload         26
+     555: dconst_1
+     556: dadd
+     557: dstore        26
+     559: goto          418
+     562: dload         24
+     564: dconst_1
+     565: dadd
+     566: dstore        24
+     568: goto          400
+     571: dload         22
+     573: dconst_1
+     574: dadd
+     575: dstore        22
+     577: goto          382
+     580: iload         21
+     582: ireturn
+
+  public static double getDoorBlockedAmount(org.mtr.mapping.holder.Box, double, double, double);
+    Code:
+       0: dload_1
+       1: aload_0
+       2: invokevirtual #66                 // Method org/mtr/mapping/holder/Box.getMinXMapped:()D
+       5: ldc2_w        #236                // double 0.30000001192092896d
+       8: dsub
+       9: dcmpl
+      10: ifle          125
+      13: dload_1
+      14: aload_0
+      15: invokevirtual #119                // Method org/mtr/mapping/holder/Box.getMaxXMapped:()D
+      18: ldc2_w        #236                // double 0.30000001192092896d
+      21: dadd
+      22: dcmpg
+      23: ifge          125
+      26: dload_3
+      27: aload_0
+      28: invokevirtual #240                // Method org/mtr/mapping/holder/Box.getMinYMapped:()D
+      31: aload_0
+      32: invokevirtual #69                 // Method org/mtr/mapping/holder/Box.getMaxYMapped:()D
+      35: invokestatic  #246                // InterfaceMethod org/mtr/core/tool/Utilities.isBetween:(DDD)Z
+      38: ifeq          125
+      41: dload         5
+      43: aload_0
+      44: invokevirtual #72                 // Method org/mtr/mapping/holder/Box.getMinZMapped:()D
+      47: ldc2_w        #236                // double 0.30000001192092896d
+      50: dsub
+      51: dcmpl
+      52: ifle          125
+      55: dload         5
+      57: aload_0
+      58: invokevirtual #122                // Method org/mtr/mapping/holder/Box.getMaxZMapped:()D
+      61: ldc2_w        #236                // double 0.30000001192092896d
+      64: dadd
+      65: dcmpg
+      66: ifge          125
+      69: aload_0
+      70: invokevirtual #122                // Method org/mtr/mapping/holder/Box.getMaxZMapped:()D
+      73: aload_0
+      74: invokevirtual #72                 // Method org/mtr/mapping/holder/Box.getMinZMapped:()D
+      77: dsub
+      78: ldc2_w        #141                // double 2.0d
+      81: ddiv
+      82: dstore        7
+      84: dload         5
+      86: ldc2_w        #236                // double 0.30000001192092896d
+      89: dsub
+      90: aload_0
+      91: invokevirtual #72                 // Method org/mtr/mapping/holder/Box.getMinZMapped:()D
+      94: dsub
+      95: aload_0
+      96: invokevirtual #122                // Method org/mtr/mapping/holder/Box.getMaxZMapped:()D
+      99: ldc2_w        #236                // double 0.30000001192092896d
+     102: dsub
+     103: dload         5
+     105: dsub
+     106: invokestatic  #131                // Method java/lang/Math.min:(DD)D
+     109: dstore        9
+     111: dload         7
+     113: dload         9
+     115: dsub
+     116: dload         7
+     118: ddiv
+     119: dconst_0
+     120: dconst_1
+     121: invokestatic  #250                // InterfaceMethod org/mtr/core/tool/Utilities.clamp:(DDD)D
+     124: dreturn
+     125: dconst_0
+     126: dreturn
+
+  public static void renderFloorOrDoorway(org.mtr.mapping.holder.Box, int, org.mtr.mapping.holder.Vector3d, org.mtr.mod.render.PositionAndRotation, boolean);
+    Code:
+       0: invokestatic  #52                 // Method org/mtr/mapping/holder/MinecraftClient.getInstance:()Lorg/mtr/mapping/holder/MinecraftClient;
+       3: invokevirtual #262                // Method org/mtr/mapping/holder/MinecraftClient.getPlayerMapped:()Lorg/mtr/mapping/holder/ClientPlayerEntity;
+       6: astore        5
+       8: aload         5
+      10: ifnull        346
+      13: aload         5
+      15: getstatic     #268                // Field org/mtr/mod/Items.BRUSH:Lorg/mtr/mapping/registry/ItemRegistryObject;
+      18: invokevirtual #273                // Method org/mtr/mapping/registry/ItemRegistryObject.get:()Lorg/mtr/mapping/holder/Item;
+      21: invokevirtual #279                // Method org/mtr/mapping/holder/ClientPlayerEntity.isHolding:(Lorg/mtr/mapping/holder/Item;)Z
+      24: ifeq          346
+      27: aload_3
+      28: new           #60                 // class org/mtr/mapping/holder/Vector3d
+      31: dup
+      32: aload_0
+      33: invokevirtual #66                 // Method org/mtr/mapping/holder/Box.getMinXMapped:()D
+      36: aload_0
+      37: invokevirtual #69                 // Method org/mtr/mapping/holder/Box.getMaxYMapped:()D
+      40: aload_0
+      41: invokevirtual #72                 // Method org/mtr/mapping/holder/Box.getMinZMapped:()D
+      44: invokespecial #75                 // Method org/mtr/mapping/holder/Vector3d."<init>":(DDD)V
+      47: invokedynamic #95,  0             // InvokeDynamic #0:apply:()Lorg/mtr/mod/render/PositionAndRotation$Rotate;
+      52: invokedynamic #100,  0            // InvokeDynamic #1:apply:()Lorg/mtr/mod/render/PositionAndRotation$Rotate;
+      57: invokedynamic #112,  0            // InvokeDynamic #2:apply:()Lorg/mtr/mod/render/PositionAndRotation$Translate;
+      62: invokevirtual #116                // Method org/mtr/mod/render/PositionAndRotation.transformForwards:(Ljava/lang/Object;Lorg/mtr/mod/render/PositionAndRotation$Rotate;Lorg/mtr/mod/render/PositionAndRotation$Rotate;Lorg/mtr/mod/render/PositionAndRotation$Translate;)Ljava/lang/Object;
+      65: checkcast     #60                 // class org/mtr/mapping/holder/Vector3d
+      68: astore        6
+      70: aload_3
+      71: new           #60                 // class org/mtr/mapping/holder/Vector3d
+      74: dup
+      75: aload_0
+      76: invokevirtual #119                // Method org/mtr/mapping/holder/Box.getMaxXMapped:()D
+      79: aload_0
+      80: invokevirtual #69                 // Method org/mtr/mapping/holder/Box.getMaxYMapped:()D
+      83: aload_0
+      84: invokevirtual #72                 // Method org/mtr/mapping/holder/Box.getMinZMapped:()D
+      87: invokespecial #75                 // Method org/mtr/mapping/holder/Vector3d."<init>":(DDD)V
+      90: invokedynamic #95,  0             // InvokeDynamic #0:apply:()Lorg/mtr/mod/render/PositionAndRotation$Rotate;
+      95: invokedynamic #100,  0            // InvokeDynamic #1:apply:()Lorg/mtr/mod/render/PositionAndRotation$Rotate;
+     100: invokedynamic #112,  0            // InvokeDynamic #2:apply:()Lorg/mtr/mod/render/PositionAndRotation$Translate;
+     105: invokevirtual #116                // Method org/mtr/mod/render/PositionAndRotation.transformForwards:(Ljava/lang/Object;Lorg/mtr/mod/render/PositionAndRotation$Rotate;Lorg/mtr/mod/render/PositionAndRotation$Rotate;Lorg/mtr/mod/render/PositionAndRotation$Translate;)Ljava/lang/Object;
+     108: checkcast     #60                 // class org/mtr/mapping/holder/Vector3d
+     111: astore        7
+     113: aload_3
+     114: new           #60                 // class org/mtr/mapping/holder/Vector3d
+     117: dup
+     118: aload_0
+     119: invokevirtual #119                // Method org/mtr/mapping/holder/Box.getMaxXMapped:()D
+     122: aload_0
+     123: invokevirtual #69                 // Method org/mtr/mapping/holder/Box.getMaxYMapped:()D
+     126: aload_0
+     127: invokevirtual #122                // Method org/mtr/mapping/holder/Box.getMaxZMapped:()D
+     130: invokespecial #75                 // Method org/mtr/mapping/holder/Vector3d."<init>":(DDD)V
+     133: invokedynamic #95,  0             // InvokeDynamic #0:apply:()Lorg/mtr/mod/render/PositionAndRotation$Rotate;
+     138: invokedynamic #100,  0            // InvokeDynamic #1:apply:()Lorg/mtr/mod/render/PositionAndRotation$Rotate;
+     143: invokedynamic #112,  0            // InvokeDynamic #2:apply:()Lorg/mtr/mod/render/PositionAndRotation$Translate;
+     148: invokevirtual #116                // Method org/mtr/mod/render/PositionAndRotation.transformForwards:(Ljava/lang/Object;Lorg/mtr/mod/render/PositionAndRotation$Rotate;Lorg/mtr/mod/render/PositionAndRotation$Rotate;Lorg/mtr/mod/render/PositionAndRotation$Translate;)Ljava/lang/Object;
+     151: checkcast     #60                 // class org/mtr/mapping/holder/Vector3d
+     154: astore        8
+     156: aload_3
+     157: new           #60                 // class org/mtr/mapping/holder/Vector3d
+     160: dup
+     161: aload_0
+     162: invokevirtual #66                 // Method org/mtr/mapping/holder/Box.getMinXMapped:()D
+     165: aload_0
+     166: invokevirtual #69                 // Method org/mtr/mapping/holder/Box.getMaxYMapped:()D
+     169: aload_0
+     170: invokevirtual #122                // Method org/mtr/mapping/holder/Box.getMaxZMapped:()D
+     173: invokespecial #75                 // Method org/mtr/mapping/holder/Vector3d."<init>":(DDD)V
+     176: invokedynamic #95,  0             // InvokeDynamic #0:apply:()Lorg/mtr/mod/render/PositionAndRotation$Rotate;
+     181: invokedynamic #100,  0            // InvokeDynamic #1:apply:()Lorg/mtr/mod/render/PositionAndRotation$Rotate;
+     186: invokedynamic #112,  0            // InvokeDynamic #2:apply:()Lorg/mtr/mod/render/PositionAndRotation$Translate;
+     191: invokevirtual #116                // Method org/mtr/mod/render/PositionAndRotation.transformForwards:(Ljava/lang/Object;Lorg/mtr/mod/render/PositionAndRotation$Rotate;Lorg/mtr/mod/render/PositionAndRotation$Rotate;Lorg/mtr/mod/render/PositionAndRotation$Translate;)Ljava/lang/Object;
+     194: checkcast     #60                 // class org/mtr/mapping/holder/Vector3d
+     197: astore        9
+     199: aload_0
+     200: aload_2
+     201: invokevirtual #125                // Method org/mtr/mapping/holder/Vector3d.getXMapped:()D
+     204: ldc2_w        #236                // double 0.30000001192092896d
+     207: dsub
+     208: aload_2
+     209: invokevirtual #137                // Method org/mtr/mapping/holder/Vector3d.getYMapped:()D
+     212: aload_2
+     213: invokevirtual #140                // Method org/mtr/mapping/holder/Vector3d.getZMapped:()D
+     216: ldc2_w        #236                // double 0.30000001192092896d
+     219: dsub
+     220: invokestatic  #283                // Method boxContains:(Lorg/mtr/mapping/holder/Box;DDD)Z
+     223: ifne          307
+     226: aload_0
+     227: aload_2
+     228: invokevirtual #125                // Method org/mtr/mapping/holder/Vector3d.getXMapped:()D
+     231: ldc2_w        #236                // double 0.30000001192092896d
+     234: dadd
+     235: aload_2
+     236: invokevirtual #137                // Method org/mtr/mapping/holder/Vector3d.getYMapped:()D
+     239: aload_2
+     240: invokevirtual #140                // Method org/mtr/mapping/holder/Vector3d.getZMapped:()D
+     243: ldc2_w        #236                // double 0.30000001192092896d
+     246: dsub
+     247: invokestatic  #283                // Method boxContains:(Lorg/mtr/mapping/holder/Box;DDD)Z
+     250: ifne          307
+     253: aload_0
+     254: aload_2
+     255: invokevirtual #125                // Method org/mtr/mapping/holder/Vector3d.getXMapped:()D
+     258: ldc2_w        #236                // double 0.30000001192092896d
+     261: dadd
+     262: aload_2
+     263: invokevirtual #137                // Method org/mtr/mapping/holder/Vector3d.getYMapped:()D
+     266: aload_2
+     267: invokevirtual #140                // Method org/mtr/mapping/holder/Vector3d.getZMapped:()D
+     270: ldc2_w        #236                // double 0.30000001192092896d
+     273: dadd
+     274: invokestatic  #283                // Method boxContains:(Lorg/mtr/mapping/holder/Box;DDD)Z
+     277: ifne          307
+     280: aload_0
+     281: aload_2
+     282: invokevirtual #125                // Method org/mtr/mapping/holder/Vector3d.getXMapped:()D
+     285: ldc2_w        #236                // double 0.30000001192092896d
+     288: dsub
+     289: aload_2
+     290: invokevirtual #137                // Method org/mtr/mapping/holder/Vector3d.getYMapped:()D
+     293: aload_2
+     294: invokevirtual #140                // Method org/mtr/mapping/holder/Vector3d.getZMapped:()D
+     297: ldc2_w        #236                // double 0.30000001192092896d
+     300: dadd
+     301: invokestatic  #283                // Method boxContains:(Lorg/mtr/mapping/holder/Box;DDD)Z
+     304: ifeq          313
+     307: ldc_w         #284                // int -16711936
+     310: goto          314
+     313: iload_1
+     314: istore        10
+     316: invokestatic  #288                // Method org/mtr/mapping/holder/Vector3d.getZeroMapped:()Lorg/mtr/mapping/holder/Vector3d;
+     319: astore        11
+     321: getstatic     #294                // Field org/mtr/mod/render/QueuedRenderLayer.LINES:Lorg/mtr/mod/render/QueuedRenderLayer;
+     324: aload         6
+     326: aload         7
+     328: iload         4
+     330: aload         11
+     332: iload         10
+     334: aload         8
+     336: aload         9
+     338: invokedynamic #307,  0            // InvokeDynamic #3:accept:(Lorg/mtr/mapping/holder/Vector3d;Lorg/mtr/mapping/holder/Vector3d;ZLorg/mtr/mapping/holder/Vector3d;ILorg/mtr/mapping/holder/Vector3d;Lorg/mtr/mapping/holder/Vector3d;)Ljava/util/function/BiConsumer;
+     343: invokestatic  #313                // Method org/mtr/mod/render/MainRenderer.scheduleRender:(Lorg/mtr/mod/render/QueuedRenderLayer;Ljava/util/function/BiConsumer;)V
+     346: return
+
+  public static boolean boxContains(org.mtr.mapping.holder.Box, double, double, double);
+    Code:
+       0: dload_1
+       1: aload_0
+       2: invokevirtual #66                 // Method org/mtr/mapping/holder/Box.getMinXMapped:()D
+       5: aload_0
+       6: invokevirtual #119                // Method org/mtr/mapping/holder/Box.getMaxXMapped:()D
+       9: invokestatic  #246                // InterfaceMethod org/mtr/core/tool/Utilities.isBetween:(DDD)Z
+      12: ifeq          53
+      15: dload_3
+      16: aload_0
+      17: invokevirtual #240                // Method org/mtr/mapping/holder/Box.getMinYMapped:()D
+      20: aload_0
+      21: invokevirtual #69                 // Method org/mtr/mapping/holder/Box.getMaxYMapped:()D
+      24: ldc2_w        #34                 // double 0.75d
+      27: invokestatic  #328                // InterfaceMethod org/mtr/core/tool/Utilities.isBetween:(DDDD)Z
+      30: ifeq          53
+      33: dload         5
+      35: aload_0
+      36: invokevirtual #72                 // Method org/mtr/mapping/holder/Box.getMinZMapped:()D
+      39: aload_0
+      40: invokevirtual #122                // Method org/mtr/mapping/holder/Box.getMaxZMapped:()D
+      43: invokestatic  #246                // InterfaceMethod org/mtr/core/tool/Utilities.isBetween:(DDD)Z
+      46: ifeq          53
+      49: iconst_1
+      50: goto          54
+      53: iconst_0
+      54: ireturn
+
+  private static void drawLine(org.mtr.mapping.mapper.GraphicsHolder, org.mtr.mapping.holder.Vector3d, org.mtr.mapping.holder.Vector3d, org.mtr.mapping.holder.Vector3d, int);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #125                // Method org/mtr/mapping/holder/Vector3d.getXMapped:()D
+       5: aload_3
+       6: invokevirtual #125                // Method org/mtr/mapping/holder/Vector3d.getXMapped:()D
+       9: dsub
+      10: d2f
+      11: aload_1
+      12: invokevirtual #137                // Method org/mtr/mapping/holder/Vector3d.getYMapped:()D
+      15: aload_3
+      16: invokevirtual #137                // Method org/mtr/mapping/holder/Vector3d.getYMapped:()D
+      19: dsub
+      20: d2f
+      21: aload_1
+      22: invokevirtual #140                // Method org/mtr/mapping/holder/Vector3d.getZMapped:()D
+      25: aload_3
+      26: invokevirtual #140                // Method org/mtr/mapping/holder/Vector3d.getZMapped:()D
+      29: dsub
+      30: d2f
+      31: aload_2
+      32: invokevirtual #125                // Method org/mtr/mapping/holder/Vector3d.getXMapped:()D
+      35: aload_3
+      36: invokevirtual #125                // Method org/mtr/mapping/holder/Vector3d.getXMapped:()D
+      39: dsub
+      40: d2f
+      41: aload_2
+      42: invokevirtual #137                // Method org/mtr/mapping/holder/Vector3d.getYMapped:()D
+      45: aload_3
+      46: invokevirtual #137                // Method org/mtr/mapping/holder/Vector3d.getYMapped:()D
+      49: dsub
+      50: d2f
+      51: aload_2
+      52: invokevirtual #140                // Method org/mtr/mapping/holder/Vector3d.getZMapped:()D
+      55: aload_3
+      56: invokevirtual #140                // Method org/mtr/mapping/holder/Vector3d.getZMapped:()D
+      59: dsub
+      60: d2f
+      61: iload         4
+      63: invokevirtual #338                // Method org/mtr/mapping/mapper/GraphicsHolder.drawLineInWorld:(FFFFFFI)V
+      66: return
+
+  private static void lambda$renderFloorOrDoorway$0(org.mtr.mapping.holder.Vector3d, org.mtr.mapping.holder.Vector3d, boolean, org.mtr.mapping.holder.Vector3d, int, org.mtr.mapping.holder.Vector3d, org.mtr.mapping.holder.Vector3d, org.mtr.mapping.mapper.GraphicsHolder, org.mtr.mapping.holder.Vector3d);
+    Code:
+       0: aload         7
+       2: aload_0
+       3: aload_1
+       4: iload_2
+       5: ifeq          13
+       8: aload         8
+      10: goto          14
+      13: aload_3
+      14: iload         4
+      16: invokestatic  #341                // Method drawLine:(Lorg/mtr/mapping/mapper/GraphicsHolder;Lorg/mtr/mapping/holder/Vector3d;Lorg/mtr/mapping/holder/Vector3d;Lorg/mtr/mapping/holder/Vector3d;I)V
+      19: aload         7
+      21: aload_1
+      22: aload         5
+      24: iload_2
+      25: ifeq          33
+      28: aload         8
+      30: goto          34
+      33: aload_3
+      34: iload         4
+      36: invokestatic  #341                // Method drawLine:(Lorg/mtr/mapping/mapper/GraphicsHolder;Lorg/mtr/mapping/holder/Vector3d;Lorg/mtr/mapping/holder/Vector3d;Lorg/mtr/mapping/holder/Vector3d;I)V
+      39: aload         7
+      41: aload         5
+      43: aload         6
+      45: iload_2
+      46: ifeq          54
+      49: aload         8
+      51: goto          55
+      54: aload_3
+      55: iload         4
+      57: invokestatic  #341                // Method drawLine:(Lorg/mtr/mapping/mapper/GraphicsHolder;Lorg/mtr/mapping/holder/Vector3d;Lorg/mtr/mapping/holder/Vector3d;Lorg/mtr/mapping/holder/Vector3d;I)V
+      60: aload         7
+      62: aload         6
+      64: aload_0
+      65: iload_2
+      66: ifeq          74
+      69: aload         8
+      71: goto          75
+      74: aload_3
+      75: iload         4
+      77: invokestatic  #341                // Method drawLine:(Lorg/mtr/mapping/mapper/GraphicsHolder;Lorg/mtr/mapping/holder/Vector3d;Lorg/mtr/mapping/holder/Vector3d;Lorg/mtr/mapping/holder/Vector3d;I)V
+      80: return
+}

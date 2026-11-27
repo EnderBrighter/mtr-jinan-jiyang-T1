@@ -1,0 +1,36 @@
+{
+  "method": "MTR 4.0.5 planar pose formula; analytic check, not in-game acceptance",
+  "old_R68": [
+    {
+      "shear": 0.6121990135157441,
+      "gap": 0.5773753188878132,
+      "minimum_side_gap": 0.2779660771334226,
+      "yaw_degrees": 13.312842886863221
+    },
+    {
+      "shear": -0.6121990135157411,
+      "gap": 0.5773753188878028,
+      "minimum_side_gap": 0.27796607713341226,
+      "yaw_degrees": 13.312842886863221
+    }
+  ],
+  "new_R68": [
+    {
+      "shear": -0.0017920287633622634,
+      "gap": 0.5296628846043984,
+      "minimum_side_gap": 0.3110345198900484,
+      "yaw_degrees": 9.710792042474532
+    },
+    {
+      "shear": 0.0017920287633574061,
+      "gap": 0.5296628846043925,
+      "minimum_side_gap": 0.31103451989004155,
+      "yaw_degrees": 9.710792042474646
+    }
+  ],
+  "transition_samples": 24040,
+  "maximum_transition_shear_m": 0.12514751684654765,
+  "minimum_connection_side_gap_m": 0.23237951067326418,
+  "R68_transition_max_shear_m": 0.09183923506324171,
+  "old_R68_transition_max_shear_m": 0.7055164732205017
+}

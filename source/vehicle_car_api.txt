@@ -1,0 +1,113 @@
+Compiled from "VehicleCar.java"
+public final class org.mtr.core.data.VehicleCar extends org.mtr.core.generated.data.VehicleCarSchema {
+  public final boolean hasOneBogie;
+
+  public org.mtr.core.data.VehicleCar(java.lang.String, double, double, double, double, double, double);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: dload_2
+       3: dload         4
+       5: dload         6
+       7: dload         8
+       9: dload         10
+      11: dload         12
+      13: invokespecial #18                 // Method org/mtr/core/generated/data/VehicleCarSchema."<init>":(Ljava/lang/String;DDDDDD)V
+      16: aload_0
+      17: aload_0
+      18: getfield      #21                 // Field bogie1Position:D
+      21: aload_0
+      22: getfield      #23                 // Field bogie2Position:D
+      25: dcmpl
+      26: ifne          33
+      29: iconst_1
+      30: goto          34
+      33: iconst_0
+      34: putfield      #27                 // Field hasOneBogie:Z
+      37: return
+
+  public org.mtr.core.data.VehicleCar(org.mtr.core.serializer.ReaderBase);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #34                 // Method org/mtr/core/generated/data/VehicleCarSchema."<init>":(Lorg/mtr/core/serializer/ReaderBase;)V
+       5: aload_0
+       6: aload_0
+       7: getfield      #21                 // Field bogie1Position:D
+      10: aload_0
+      11: getfield      #23                 // Field bogie2Position:D
+      14: dcmpl
+      15: ifne          22
+      18: iconst_1
+      19: goto          23
+      22: iconst_0
+      23: putfield      #27                 // Field hasOneBogie:Z
+      26: aload_0
+      27: aload_1
+      28: invokevirtual #39                 // Method updateData:(Lorg/mtr/core/serializer/ReaderBase;)V
+      31: return
+
+  public java.lang.String getVehicleId();
+    Code:
+       0: aload_0
+       1: getfield      #44                 // Field vehicleId:Ljava/lang/String;
+       4: areturn
+
+  public double getLength();
+    Code:
+       0: aload_0
+       1: getfield      #48                 // Field length:D
+       4: dreturn
+
+  public double getWidth();
+    Code:
+       0: aload_0
+       1: getfield      #51                 // Field width:D
+       4: dreturn
+
+  public double getBogie1Position();
+    Code:
+       0: aload_0
+       1: getfield      #21                 // Field bogie1Position:D
+       4: dreturn
+
+  public double getBogie2Position();
+    Code:
+       0: aload_0
+       1: getfield      #23                 // Field bogie2Position:D
+       4: dreturn
+
+  public double getTotalLength(boolean, boolean);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: invokevirtual #61                 // Method getCouplingPadding1:(Z)D
+       5: aload_0
+       6: getfield      #48                 // Field length:D
+       9: dadd
+      10: aload_0
+      11: iload_2
+      12: invokevirtual #64                 // Method getCouplingPadding2:(Z)D
+      15: dadd
+      16: dreturn
+
+  double getCouplingPadding1(boolean);
+    Code:
+       0: iload_1
+       1: ifeq          8
+       4: dconst_0
+       5: goto          12
+       8: aload_0
+       9: getfield      #66                 // Field couplingPadding1:D
+      12: dreturn
+
+  double getCouplingPadding2(boolean);
+    Code:
+       0: iload_1
+       1: ifeq          8
+       4: dconst_0
+       5: goto          12
+       8: aload_0
+       9: getfield      #68                 // Field couplingPadding2:D
+      12: dreturn
+}

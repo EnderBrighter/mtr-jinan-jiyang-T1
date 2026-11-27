@@ -1,0 +1,598 @@
+Compiled from "DynamicVehicleModel.java"
+public final class org.mtr.mod.render.DynamicVehicleModel extends org.mtr.mapping.mapper.EntityModelExtension<org.mtr.mapping.holder.EntityAbstractMapping> {
+  public final org.mtr.mod.resource.ModelProperties modelProperties;
+
+  private final org.mtr.mapping.holder.Identifier texture;
+
+  private final org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArraySet<org.mtr.mapping.holder.Box> floors;
+
+  private final org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArraySet<org.mtr.mapping.holder.Box> doorways;
+
+  private final org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap<org.mtr.mod.resource.PartCondition, org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap<org.mtr.mod.resource.RenderStage, org.mtr.mod.resource.OptimizedModelWrapper$MaterialGroupWrapper>> materialGroupsForPartConditionAndRenderStage;
+
+  private final org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap<org.mtr.mod.resource.PartCondition, org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap<org.mtr.mod.resource.RenderStage, org.mtr.mod.resource.OptimizedModelWrapper$MaterialGroupWrapper>> materialGroupsForPartConditionAndRenderStageDoorsClosed;
+
+  private final org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap<org.mtr.mod.resource.PartCondition, org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap<org.mtr.mod.resource.RenderStage, org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList<org.mtr.mod.resource.OptimizedModelWrapper$ObjModelWrapper>>> objModelsForPartConditionAndRenderStage;
+
+  private final org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap<org.mtr.mod.resource.PartCondition, org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap<org.mtr.mod.resource.RenderStage, org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList<org.mtr.mod.resource.OptimizedModelWrapper$ObjModelWrapper>>> objModelsForPartConditionAndRenderStageDoorsClosed;
+
+  public org.mtr.mod.render.DynamicVehicleModel(org.mtr.mod.resource.BlockbenchModel, org.mtr.mapping.holder.Identifier, org.mtr.mod.resource.ModelProperties, org.mtr.mod.resource.PositionDefinitions, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #50                 // Method org/mtr/mod/resource/BlockbenchModel.getTextureWidth:()I
+       5: aload_1
+       6: invokevirtual #53                 // Method org/mtr/mod/resource/BlockbenchModel.getTextureHeight:()I
+       9: invokespecial #56                 // Method org/mtr/mapping/mapper/EntityModelExtension."<init>":(II)V
+      12: aload_0
+      13: new           #58                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet
+      16: dup
+      17: invokespecial #61                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet."<init>":()V
+      20: putfield      #63                 // Field floors:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet;
+      23: aload_0
+      24: new           #58                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet
+      27: dup
+      28: invokespecial #61                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet."<init>":()V
+      31: putfield      #65                 // Field doorways:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet;
+      34: aload_0
+      35: new           #67                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap
+      38: dup
+      39: invokespecial #68                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap."<init>":()V
+      42: putfield      #70                 // Field materialGroupsForPartConditionAndRenderStage:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      45: aload_0
+      46: new           #67                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap
+      49: dup
+      50: invokespecial #68                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap."<init>":()V
+      53: putfield      #72                 // Field materialGroupsForPartConditionAndRenderStageDoorsClosed:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      56: aload_0
+      57: new           #67                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap
+      60: dup
+      61: invokespecial #68                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap."<init>":()V
+      64: putfield      #74                 // Field objModelsForPartConditionAndRenderStage:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      67: aload_0
+      68: new           #67                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap
+      71: dup
+      72: invokespecial #68                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap."<init>":()V
+      75: putfield      #76                 // Field objModelsForPartConditionAndRenderStageDoorsClosed:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      78: new           #67                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap
+      81: dup
+      82: invokespecial #68                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap."<init>":()V
+      85: astore        6
+      87: aload_1
+      88: invokevirtual #80                 // Method org/mtr/mod/resource/BlockbenchModel.getElements:()Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+      91: aload         6
+      93: invokedynamic #100,  0            // InvokeDynamic #0:accept:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;)Ljava/util/function/Consumer;
+      98: invokevirtual #106                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.forEach:(Ljava/util/function/Consumer;)V
+     101: new           #67                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap
+     104: dup
+     105: invokespecial #68                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap."<init>":()V
+     108: astore        7
+     110: new           #67                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap
+     113: dup
+     114: invokespecial #68                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap."<init>":()V
+     117: astore        8
+     119: aload_1
+     120: invokevirtual #109                // Method org/mtr/mod/resource/BlockbenchModel.getOutlines:()Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+     123: aload_0
+     124: aload         5
+     126: aload         6
+     128: aload_3
+     129: aload         7
+     131: aload         8
+     133: invokedynamic #119,  0            // InvokeDynamic #1:accept:(Lorg/mtr/mod/render/DynamicVehicleModel;Ljava/lang/String;Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;Lorg/mtr/mod/resource/ModelProperties;Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;)Ljava/util/function/Consumer;
+     138: invokevirtual #106                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.forEach:(Ljava/util/function/Consumer;)V
+     141: aload_0
+     142: invokevirtual #122                // Method buildModel:()V
+     145: aload_3
+     146: aload         7
+     148: invokevirtual #126                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.keySet:()Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectSet;
+     151: invokevirtual #132                // Method org/mtr/mod/resource/ModelProperties.addPartsIfEmpty:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectSet;)V
+     154: aload_0
+     155: aload_2
+     156: putfield      #134                // Field texture:Lorg/mtr/mapping/holder/Identifier;
+     159: aload_0
+     160: aload_3
+     161: putfield      #136                // Field modelProperties:Lorg/mtr/mod/resource/ModelProperties;
+     164: aload_3
+     165: aload_0
+     166: aload_2
+     167: aload         7
+     169: aload         8
+     171: aload         4
+     173: invokedynamic #146,  0            // InvokeDynamic #2:accept:(Lorg/mtr/mod/render/DynamicVehicleModel;Lorg/mtr/mapping/holder/Identifier;Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;Lorg/mtr/mod/resource/PositionDefinitions;)Ljava/util/function/Consumer;
+     178: invokevirtual #149                // Method org/mtr/mod/resource/ModelProperties.iterateParts:(Ljava/util/function/Consumer;)V
+     181: aload_0
+     182: aload         5
+     184: invokevirtual #153                // Method testDoors:(Ljava/lang/String;)V
+     187: return
+
+  public org.mtr.mod.render.DynamicVehicleModel(org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectAVLTreeMap<java.lang.String, org.mtr.mapping.mapper.OptimizedModel$ObjModel>, org.mtr.mapping.holder.Identifier, org.mtr.mod.resource.ModelProperties, org.mtr.mod.resource.PositionDefinitions, java.lang.String);
+    Code:
+       0: aload_0
+       1: iconst_0
+       2: iconst_0
+       3: invokespecial #56                 // Method org/mtr/mapping/mapper/EntityModelExtension."<init>":(II)V
+       6: aload_0
+       7: new           #58                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet
+      10: dup
+      11: invokespecial #61                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet."<init>":()V
+      14: putfield      #63                 // Field floors:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet;
+      17: aload_0
+      18: new           #58                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet
+      21: dup
+      22: invokespecial #61                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet."<init>":()V
+      25: putfield      #65                 // Field doorways:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet;
+      28: aload_0
+      29: new           #67                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap
+      32: dup
+      33: invokespecial #68                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap."<init>":()V
+      36: putfield      #70                 // Field materialGroupsForPartConditionAndRenderStage:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      39: aload_0
+      40: new           #67                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap
+      43: dup
+      44: invokespecial #68                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap."<init>":()V
+      47: putfield      #72                 // Field materialGroupsForPartConditionAndRenderStageDoorsClosed:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      50: aload_0
+      51: new           #67                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap
+      54: dup
+      55: invokespecial #68                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap."<init>":()V
+      58: putfield      #74                 // Field objModelsForPartConditionAndRenderStage:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      61: aload_0
+      62: new           #67                 // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap
+      65: dup
+      66: invokespecial #68                 // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap."<init>":()V
+      69: putfield      #76                 // Field objModelsForPartConditionAndRenderStageDoorsClosed:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      72: aload_0
+      73: invokevirtual #122                // Method buildModel:()V
+      76: aload_3
+      77: aload_1
+      78: invokevirtual #172                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectAVLTreeMap.keySet:()Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectSortedSet;
+      81: invokevirtual #132                // Method org/mtr/mod/resource/ModelProperties.addPartsIfEmpty:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectSet;)V
+      84: aload_0
+      85: aload_2
+      86: putfield      #134                // Field texture:Lorg/mtr/mapping/holder/Identifier;
+      89: aload_0
+      90: aload_3
+      91: putfield      #136                // Field modelProperties:Lorg/mtr/mod/resource/ModelProperties;
+      94: aload_3
+      95: aload_0
+      96: aload_1
+      97: aload         4
+      99: aload_3
+     100: invokedynamic #180,  0            // InvokeDynamic #3:accept:(Lorg/mtr/mod/render/DynamicVehicleModel;Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectAVLTreeMap;Lorg/mtr/mod/resource/PositionDefinitions;Lorg/mtr/mod/resource/ModelProperties;)Ljava/util/function/Consumer;
+     105: invokevirtual #149                // Method org/mtr/mod/resource/ModelProperties.iterateParts:(Ljava/util/function/Consumer;)V
+     108: aload_0
+     109: aload         5
+     111: invokevirtual #153                // Method testDoors:(Ljava/lang/String;)V
+     114: return
+
+  public void setAngles2(org.mtr.mapping.holder.EntityAbstractMapping, float, float, float, float, float);
+    Code:
+       0: return
+
+  public void render(org.mtr.mapping.mapper.GraphicsHolder, int, int, float, float, float, float);
+    Code:
+       0: return
+
+  public void render(org.mtr.mod.render.StoredMatrixTransformations, org.mtr.mod.data.VehicleExtension, int, int[], int, org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList<org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectDoubleImmutablePair<org.mtr.mapping.holder.Box>>, boolean);
+    Code:
+       0: aload_0
+       1: getfield      #136                // Field modelProperties:Lorg/mtr/mod/resource/ModelProperties;
+       4: aload_0
+       5: aload_1
+       6: aload_2
+       7: iload_3
+       8: aload         4
+      10: iload         5
+      12: aload         6
+      14: iload         7
+      16: invokedynamic #220,  0            // InvokeDynamic #4:accept:(Lorg/mtr/mod/render/DynamicVehicleModel;Lorg/mtr/mod/render/StoredMatrixTransformations;Lorg/mtr/mod/data/VehicleExtension;I[IILorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;Z)Ljava/util/function/Consumer;
+      21: invokevirtual #149                // Method org/mtr/mod/resource/ModelProperties.iterateParts:(Ljava/util/function/Consumer;)V
+      24: return
+
+  public void writeFloorsAndDoorways(org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList<org.mtr.mapping.holder.Box>, org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList<org.mtr.mapping.holder.Box>, org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap<org.mtr.mod.resource.PartCondition, org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList<org.mtr.mod.resource.OptimizedModelWrapper$MaterialGroupWrapper>>, org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap<org.mtr.mod.resource.PartCondition, org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList<org.mtr.mod.resource.OptimizedModelWrapper$MaterialGroupWrapper>>, org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap<org.mtr.mod.resource.PartCondition, org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList<org.mtr.mod.resource.OptimizedModelWrapper$ObjModelWrapper>>, org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap<org.mtr.mod.resource.PartCondition, org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList<org.mtr.mod.resource.OptimizedModelWrapper$ObjModelWrapper>>);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: getfield      #63                 // Field floors:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet;
+       5: invokevirtual #237                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.addAll:(Ljava/util/Collection;)Z
+       8: pop
+       9: aload_2
+      10: aload_0
+      11: getfield      #65                 // Field doorways:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet;
+      14: invokevirtual #237                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.addAll:(Ljava/util/Collection;)Z
+      17: pop
+      18: aload_0
+      19: getfield      #70                 // Field materialGroupsForPartConditionAndRenderStage:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      22: aload_3
+      23: invokedynamic #249,  0            // InvokeDynamic #5:accept:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;)Ljava/util/function/BiConsumer;
+      28: invokevirtual #252                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.forEach:(Ljava/util/function/BiConsumer;)V
+      31: aload_0
+      32: getfield      #72                 // Field materialGroupsForPartConditionAndRenderStageDoorsClosed:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      35: aload         4
+      37: invokedynamic #257,  0            // InvokeDynamic #6:accept:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;)Ljava/util/function/BiConsumer;
+      42: invokevirtual #252                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.forEach:(Ljava/util/function/BiConsumer;)V
+      45: aload_0
+      46: getfield      #74                 // Field objModelsForPartConditionAndRenderStage:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      49: aload         5
+      51: invokedynamic #262,  0            // InvokeDynamic #7:accept:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;)Ljava/util/function/BiConsumer;
+      56: invokevirtual #252                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.forEach:(Ljava/util/function/BiConsumer;)V
+      59: aload_0
+      60: getfield      #76                 // Field objModelsForPartConditionAndRenderStageDoorsClosed:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      63: aload         6
+      65: invokedynamic #267,  0            // InvokeDynamic #8:accept:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;)Ljava/util/function/BiConsumer;
+      70: invokevirtual #252                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.forEach:(Ljava/util/function/BiConsumer;)V
+      73: aload_0
+      74: getfield      #70                 // Field materialGroupsForPartConditionAndRenderStage:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      77: invokevirtual #270                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.clear:()V
+      80: aload_0
+      81: getfield      #72                 // Field materialGroupsForPartConditionAndRenderStageDoorsClosed:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      84: invokevirtual #270                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.clear:()V
+      87: aload_0
+      88: getfield      #74                 // Field objModelsForPartConditionAndRenderStage:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      91: invokevirtual #270                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.clear:()V
+      94: aload_0
+      95: getfield      #76                 // Field objModelsForPartConditionAndRenderStageDoorsClosed:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      98: invokevirtual #270                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.clear:()V
+     101: return
+
+  private void testDoors(java.lang.String);
+    Code:
+       0: invokestatic  #279                // Method java/lang/System.nanoTime:()J
+       3: lstore_2
+       4: new           #102                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+       7: dup
+       8: invokespecial #280                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList."<init>":()V
+      11: astore        4
+      13: iconst_5
+      14: istore        5
+      16: iconst_0
+      17: istore        6
+      19: iload         6
+      21: iconst_5
+      22: if_icmpgt     73
+      25: new           #102                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+      28: dup
+      29: invokespecial #280                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList."<init>":()V
+      32: astore        7
+      34: iload         6
+      36: i2d
+      37: ldc2_w        #283                // double 5.0d
+      40: ddiv
+      41: dstore        8
+      43: aload_0
+      44: getfield      #136                // Field modelProperties:Lorg/mtr/mod/resource/ModelProperties;
+      47: aload         7
+      49: dload         8
+      51: invokedynamic #292,  0            // InvokeDynamic #9:accept:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;D)Ljava/util/function/Consumer;
+      56: invokevirtual #149                // Method org/mtr/mod/resource/ModelProperties.iterateParts:(Ljava/util/function/Consumer;)V
+      59: aload         4
+      61: aload         7
+      63: invokevirtual #296                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.add:(Ljava/lang/Object;)Z
+      66: pop
+      67: iinc          6, 1
+      70: goto          19
+      73: aload         4
+      75: iconst_0
+      76: invokevirtual #300                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+      79: checkcast     #102                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+      82: invokevirtual #303                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.size:()I
+      85: istore        6
+      87: iconst_0
+      88: istore        7
+      90: iload         7
+      92: iload         6
+      94: if_icmpge     232
+      97: iload         7
+      99: iconst_1
+     100: iadd
+     101: istore        8
+     103: iload         8
+     105: iload         6
+     107: if_icmpge     226
+     110: aload         4
+     112: iconst_0
+     113: invokevirtual #300                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+     116: checkcast     #102                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+     119: iload         7
+     121: invokevirtual #300                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+     124: checkcast     #305                // class org/mtr/mapping/holder/Box
+     127: aload         4
+     129: iconst_0
+     130: invokevirtual #300                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+     133: checkcast     #102                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+     136: iload         8
+     138: invokevirtual #300                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+     141: checkcast     #305                // class org/mtr/mapping/holder/Box
+     144: invokevirtual #309                // Method org/mtr/mapping/holder/Box.intersects:(Lorg/mtr/mapping/holder/Box;)Z
+     147: ifne          220
+     150: iconst_1
+     151: istore        9
+     153: iload         9
+     155: iconst_5
+     156: if_icmpgt     220
+     159: aload         4
+     161: iload         9
+     163: invokevirtual #300                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+     166: checkcast     #102                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+     169: iload         7
+     171: invokevirtual #300                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+     174: checkcast     #305                // class org/mtr/mapping/holder/Box
+     177: aload         4
+     179: iload         9
+     181: invokevirtual #300                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+     184: checkcast     #102                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+     187: iload         8
+     189: invokevirtual #300                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+     192: checkcast     #305                // class org/mtr/mapping/holder/Box
+     195: invokevirtual #309                // Method org/mtr/mapping/holder/Box.intersects:(Lorg/mtr/mapping/holder/Box;)Z
+     198: ifeq          214
+     201: getstatic     #315                // Field org/mtr/mod/Init.LOGGER:Lorg/apache/logging/log4j/Logger;
+     204: ldc_w         #317                // String Vehicle doors overlapping! Door X and Z multipliers were probably set incorrectly ({})
+     207: aload_1
+     208: invokeinterface #323,  3          // InterfaceMethod org/apache/logging/log4j/Logger.warn:(Ljava/lang/String;Ljava/lang/Object;)V
+     213: return
+     214: iinc          9, 1
+     217: goto          153
+     220: iinc          8, 1
+     223: goto          103
+     226: iinc          7, 1
+     229: goto          90
+     232: invokestatic  #279                // Method java/lang/System.nanoTime:()J
+     235: lload_2
+     236: lsub
+     237: invokestatic  #329                // Method org/mtr/mod/client/CustomResourceLoader.incrementTestDuration:(J)V
+     240: return
+
+  private static void iterateChildren(org.mtr.mod.resource.BlockbenchOutline, org.mtr.mod.resource.BlockbenchOutline, java.lang.String, org.mtr.mod.resource.GroupTransformations, java.util.function.BiConsumer<java.lang.String, org.mtr.mod.resource.GroupTransformations>);
+    Code:
+       0: aload_0
+       1: aload_3
+       2: aload_1
+       3: aload_2
+       4: invokevirtual #353                // Method org/mtr/mod/resource/BlockbenchOutline.add:(Lorg/mtr/mod/resource/GroupTransformations;Lorg/mtr/mod/resource/BlockbenchOutline;Ljava/lang/String;)Lorg/mtr/mod/resource/GroupTransformations;
+       7: astore        5
+       9: aload_0
+      10: getfield      #356                // Field org/mtr/mod/resource/BlockbenchOutline.childrenUuid:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+      13: aload         4
+      15: aload         5
+      17: invokedynamic #365,  0            // InvokeDynamic #10:accept:(Ljava/util/function/BiConsumer;Lorg/mtr/mod/resource/GroupTransformations;)Ljava/util/function/Consumer;
+      22: invokevirtual #106                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.forEach:(Ljava/util/function/Consumer;)V
+      25: aload_0
+      26: invokevirtual #368                // Method org/mtr/mod/resource/BlockbenchOutline.getChildren:()Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+      29: aload_0
+      30: aload_2
+      31: aload_3
+      32: aload         4
+      34: invokedynamic #376,  0            // InvokeDynamic #11:accept:(Lorg/mtr/mod/resource/BlockbenchOutline;Ljava/lang/String;Lorg/mtr/mod/resource/GroupTransformations;Ljava/util/function/BiConsumer;)Ljava/util/function/Consumer;
+      39: invokevirtual #106                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.forEach:(Ljava/util/function/Consumer;)V
+      42: return
+
+  private static <T> org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList<T> flattenCollection(org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectCollection<? extends org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectCollection<T>>);
+    Code:
+       0: new           #102                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+       3: dup
+       4: invokespecial #280                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList."<init>":()V
+       7: astore_1
+       8: aload_0
+       9: aload_1
+      10: dup
+      11: invokestatic  #391                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      14: pop
+      15: invokedynamic #400,  0            // InvokeDynamic #12:accept:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;)Ljava/util/function/Consumer;
+      20: invokeinterface #403,  2          // InterfaceMethod org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectCollection.forEach:(Ljava/util/function/Consumer;)V
+      25: aload_1
+      26: areturn
+
+  private static void lambda$iterateChildren$12(org.mtr.mod.resource.BlockbenchOutline, java.lang.String, org.mtr.mod.resource.GroupTransformations, java.util.function.BiConsumer, org.mtr.mod.resource.BlockbenchOutline);
+    Code:
+       0: aload         4
+       2: aload_0
+       3: aload_1
+       4: aload_2
+       5: aload_3
+       6: invokestatic  #410                // Method iterateChildren:(Lorg/mtr/mod/resource/BlockbenchOutline;Lorg/mtr/mod/resource/BlockbenchOutline;Ljava/lang/String;Lorg/mtr/mod/resource/GroupTransformations;Ljava/util/function/BiConsumer;)V
+       9: return
+
+  private static void lambda$iterateChildren$11(java.util.function.BiConsumer, org.mtr.mod.resource.GroupTransformations, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_2
+       2: aload_1
+       3: invokeinterface #415,  3          // InterfaceMethod java/util/function/BiConsumer.accept:(Ljava/lang/Object;Ljava/lang/Object;)V
+       8: return
+
+  private static void lambda$testDoors$10(org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList, double, org.mtr.mod.resource.ModelPropertiesPart);
+    Code:
+       0: aload_3
+       1: aload_0
+       2: dload_1
+       3: invokevirtual #422                // Method org/mtr/mod/resource/ModelPropertiesPart.getOpenDoorBounds:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;D)V
+       6: return
+
+  private static void lambda$writeFloorsAndDoorways$9(org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap, org.mtr.mod.resource.PartCondition, org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokevirtual #429                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.values:()Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectCollection;
+       6: invokestatic  #431                // Method flattenCollection:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectCollection;)Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+       9: invokedynamic #438,  0            // InvokeDynamic #13:get:()Ljava/util/function/Supplier;
+      14: invokestatic  #444                // Method org/mtr/core/data/Data.put:(Ljava/util/Map;Ljava/lang/Object;Ljava/util/Collection;Ljava/util/function/Supplier;)V
+      17: return
+
+  private static void lambda$writeFloorsAndDoorways$8(org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap, org.mtr.mod.resource.PartCondition, org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokevirtual #429                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.values:()Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectCollection;
+       6: invokestatic  #431                // Method flattenCollection:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectCollection;)Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+       9: invokedynamic #438,  0            // InvokeDynamic #13:get:()Ljava/util/function/Supplier;
+      14: invokestatic  #444                // Method org/mtr/core/data/Data.put:(Ljava/util/Map;Ljava/lang/Object;Ljava/util/Collection;Ljava/util/function/Supplier;)V
+      17: return
+
+  private static void lambda$writeFloorsAndDoorways$7(org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap, org.mtr.mod.resource.PartCondition, org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokevirtual #429                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.values:()Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectCollection;
+       6: invokedynamic #438,  0            // InvokeDynamic #13:get:()Ljava/util/function/Supplier;
+      11: invokestatic  #444                // Method org/mtr/core/data/Data.put:(Ljava/util/Map;Ljava/lang/Object;Ljava/util/Collection;Ljava/util/function/Supplier;)V
+      14: return
+
+  private static void lambda$writeFloorsAndDoorways$6(org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap, org.mtr.mod.resource.PartCondition, org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokevirtual #429                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.values:()Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectCollection;
+       6: invokedynamic #438,  0            // InvokeDynamic #13:get:()Ljava/util/function/Supplier;
+      11: invokestatic  #444                // Method org/mtr/core/data/Data.put:(Ljava/util/Map;Ljava/lang/Object;Ljava/util/Collection;Ljava/util/function/Supplier;)V
+      14: return
+
+  private void lambda$render$5(org.mtr.mod.render.StoredMatrixTransformations, org.mtr.mod.data.VehicleExtension, int, int[], int, org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList, boolean, org.mtr.mod.resource.ModelPropertiesPart);
+    Code:
+       0: aload         8
+       2: aload_0
+       3: getfield      #134                // Field texture:Lorg/mtr/mapping/holder/Identifier;
+       6: aload_1
+       7: aload_2
+       8: iload_3
+       9: aload         4
+      11: iload         5
+      13: aload         6
+      15: iload         7
+      17: invokevirtual #449                // Method org/mtr/mod/resource/ModelPropertiesPart.render:(Lorg/mtr/mapping/holder/Identifier;Lorg/mtr/mod/render/StoredMatrixTransformations;Lorg/mtr/mod/data/VehicleExtension;I[IILorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;Z)V
+      20: return
+
+  private void lambda$new$4(org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectAVLTreeMap, org.mtr.mod.resource.PositionDefinitions, org.mtr.mod.resource.ModelProperties, org.mtr.mod.resource.ModelPropertiesPart);
+    Code:
+       0: aload         4
+       2: aload_1
+       3: aload_2
+       4: aload_0
+       5: getfield      #74                 // Field objModelsForPartConditionAndRenderStage:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+       8: aload_0
+       9: getfield      #76                 // Field objModelsForPartConditionAndRenderStageDoorsClosed:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      12: aload_3
+      13: invokevirtual #453                // Method org/mtr/mod/resource/ModelProperties.getModelYOffset:()D
+      16: invokevirtual #457                // Method org/mtr/mod/resource/ModelPropertiesPart.writeCache:(Ljava/util/Map;Lorg/mtr/mod/resource/PositionDefinitions;Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;D)V
+      19: return
+
+  private void lambda$new$3(org.mtr.mapping.holder.Identifier, org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap, org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap, org.mtr.mod.resource.PositionDefinitions, org.mtr.mod.resource.ModelPropertiesPart);
+    Code:
+       0: aload         5
+       2: aload_1
+       3: aload_2
+       4: aload_3
+       5: aload         4
+       7: aload_0
+       8: getfield      #63                 // Field floors:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet;
+      11: aload_0
+      12: getfield      #65                 // Field doorways:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet;
+      15: aload_0
+      16: getfield      #70                 // Field materialGroupsForPartConditionAndRenderStage:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      19: aload_0
+      20: getfield      #72                 // Field materialGroupsForPartConditionAndRenderStageDoorsClosed:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;
+      23: invokevirtual #460                // Method org/mtr/mod/resource/ModelPropertiesPart.writeCache:(Lorg/mtr/mapping/holder/Identifier;Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;Lorg/mtr/mod/resource/PositionDefinitions;Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet;Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArraySet;Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;)V
+      26: return
+
+  private void lambda$new$2(java.lang.String, org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap, org.mtr.mod.resource.ModelProperties, org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap, org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap, org.mtr.mod.resource.BlockbenchOutline);
+    Code:
+       0: new           #462                // class org/mtr/mod/ObjectHolder
+       3: dup
+       4: aload_0
+       5: invokedynamic #471,  0            // InvokeDynamic #14:get:(Lorg/mtr/mod/render/DynamicVehicleModel;)Ljava/util/function/Supplier;
+      10: invokespecial #474                // Method org/mtr/mod/ObjectHolder."<init>":(Ljava/util/function/Supplier;)V
+      13: astore        7
+      15: new           #476                // class org/mtr/mod/MutableBox
+      18: dup
+      19: invokespecial #477                // Method org/mtr/mod/MutableBox."<init>":()V
+      22: astore        8
+      24: new           #102                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+      27: dup
+      28: invokespecial #280                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList."<init>":()V
+      31: astore        9
+      33: aload         6
+      35: aconst_null
+      36: aload_1
+      37: new           #479                // class org/mtr/mod/resource/GroupTransformations
+      40: dup
+      41: invokespecial #480                // Method org/mtr/mod/resource/GroupTransformations."<init>":()V
+      44: aload_2
+      45: aload         9
+      47: aload         8
+      49: aload         7
+      51: aload_3
+      52: invokedynamic #490,  0            // InvokeDynamic #15:accept:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap;Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;Lorg/mtr/mod/MutableBox;Lorg/mtr/mod/ObjectHolder;Lorg/mtr/mod/resource/ModelProperties;)Ljava/util/function/BiConsumer;
+      57: invokestatic  #410                // Method iterateChildren:(Lorg/mtr/mod/resource/BlockbenchOutline;Lorg/mtr/mod/resource/BlockbenchOutline;Ljava/lang/String;Lorg/mtr/mod/resource/GroupTransformations;Ljava/util/function/BiConsumer;)V
+      60: aload         7
+      62: invokevirtual #494                // Method org/mtr/mod/ObjectHolder.exists:()Z
+      65: ifeq          96
+      68: aload         4
+      70: aload         6
+      72: invokevirtual #498                // Method org/mtr/mod/resource/BlockbenchOutline.getName:()Ljava/lang/String;
+      75: new           #500                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectObjectImmutablePair
+      78: dup
+      79: aload         7
+      81: invokevirtual #503                // Method org/mtr/mod/ObjectHolder.createAndGet:()Ljava/lang/Object;
+      84: checkcast     #505                // class org/mtr/mapping/mapper/ModelPartExtension
+      87: aload         8
+      89: invokespecial #507                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectObjectImmutablePair."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
+      92: invokevirtual #510                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      95: pop
+      96: aload         9
+      98: invokevirtual #513                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.isEmpty:()Z
+     101: ifne          117
+     104: aload         5
+     106: aload         6
+     108: invokevirtual #498                // Method org/mtr/mod/resource/BlockbenchOutline.getName:()Ljava/lang/String;
+     111: aload         9
+     113: invokevirtual #510                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     116: pop
+     117: return
+
+  private static void lambda$new$1(org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap, org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList, org.mtr.mod.MutableBox, org.mtr.mod.ObjectHolder, org.mtr.mod.resource.ModelProperties, java.lang.String, org.mtr.mod.resource.GroupTransformations);
+    Code:
+       0: aload_0
+       1: aload         5
+       3: invokevirtual #523                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.remove:(Ljava/lang/Object;)Ljava/lang/Object;
+       6: checkcast     #525                // class org/mtr/mod/resource/BlockbenchElement
+       9: astore        7
+      11: aload         7
+      13: ifnull        61
+      16: new           #527                // class org/mtr/mod/resource/ModelDisplayPart
+      19: dup
+      20: invokespecial #528                // Method org/mtr/mod/resource/ModelDisplayPart."<init>":()V
+      23: astore        8
+      25: aload_1
+      26: aload         8
+      28: invokevirtual #296                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.add:(Ljava/lang/Object;)Z
+      31: pop
+      32: aload_2
+      33: aload         7
+      35: aload_3
+      36: invokevirtual #503                // Method org/mtr/mod/ObjectHolder.createAndGet:()Ljava/lang/Object;
+      39: checkcast     #505                // class org/mtr/mapping/mapper/ModelPartExtension
+      42: invokevirtual #531                // Method org/mtr/mapping/mapper/ModelPartExtension.addChild:()Lorg/mtr/mapping/mapper/ModelPartExtension;
+      45: aload         6
+      47: aload         8
+      49: aload         4
+      51: invokevirtual #453                // Method org/mtr/mod/resource/ModelProperties.getModelYOffset:()D
+      54: d2f
+      55: invokevirtual #535                // Method org/mtr/mod/resource/BlockbenchElement.setModelPart:(Lorg/mtr/mapping/mapper/ModelPartExtension;Lorg/mtr/mod/resource/GroupTransformations;Lorg/mtr/mod/resource/ModelDisplayPart;F)Lorg/mtr/mapping/holder/Box;
+      58: invokevirtual #538                // Method org/mtr/mod/MutableBox.add:(Lorg/mtr/mapping/holder/Box;)V
+      61: return
+
+  private static void lambda$new$0(org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap, org.mtr.mod.resource.BlockbenchElement);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #545                // Method org/mtr/mod/resource/BlockbenchElement.getUuid:()Ljava/lang/String;
+       5: aload_1
+       6: invokevirtual #510                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+       9: pop
+      10: return
+}

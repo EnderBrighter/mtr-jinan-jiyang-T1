@@ -1,0 +1,2291 @@
+Blender 3.0.0 (hash f1cca3055776 built 2021-12-03 00:44:02)
+Fra:1 Mem:80.48M (Peak 81.13M) | Time:00:01.81 | Syncing mc_interior
+Fra:1 Mem:115.87M (Peak 144.89M) | Time:00:05.42 | Syncing mc_shell
+Fra:1 Mem:117.15M (Peak 144.89M) | Time:00:05.42 | Syncing mc_glazing
+Fra:1 Mem:118.10M (Peak 144.89M) | Time:00:05.42 | Syncing mc_passenger_lcd
+Fra:1 Mem:118.11M (Peak 144.89M) | Time:00:05.42 | Syncing mc_door_l_0_a
+Fra:1 Mem:118.15M (Peak 144.89M) | Time:00:05.42 | Syncing mc_door_l_0_a_glass
+Fra:1 Mem:118.16M (Peak 144.89M) | Time:00:05.42 | Syncing mc_door_l_0_b
+Fra:1 Mem:118.41M (Peak 144.89M) | Time:00:05.42 | Syncing mc_door_l_0_b_glass
+Fra:1 Mem:118.42M (Peak 144.89M) | Time:00:05.42 | Syncing mc_door_l_1_a
+Fra:1 Mem:118.46M (Peak 144.89M) | Time:00:05.42 | Syncing mc_door_l_1_a_glass
+Fra:1 Mem:118.47M (Peak 144.89M) | Time:00:05.42 | Syncing mc_door_l_1_b
+Fra:1 Mem:118.50M (Peak 144.89M) | Time:00:05.42 | Syncing mc_door_l_1_b_glass
+Fra:1 Mem:118.52M (Peak 144.89M) | Time:00:05.42 | Syncing mc_seats
+Fra:1 Mem:119.05M (Peak 144.89M) | Time:00:05.42 | Syncing mc_lights
+Fra:1 Mem:119.07M (Peak 144.89M) | Time:00:05.42 | Syncing mc_door_r_0_a
+Fra:1 Mem:119.10M (Peak 144.89M) | Time:00:05.42 | Syncing mc_door_r_0_a_glass
+Fra:1 Mem:119.12M (Peak 144.89M) | Time:00:05.42 | Syncing mc_door_r_0_b
+Fra:1 Mem:119.15M (Peak 144.89M) | Time:00:05.42 | Syncing mc_door_r_0_b_glass
+Fra:1 Mem:119.16M (Peak 144.89M) | Time:00:05.42 | Syncing mc_door_r_1_a
+Fra:1 Mem:119.19M (Peak 144.89M) | Time:00:05.42 | Syncing mc_door_r_1_a_glass
+Fra:1 Mem:119.21M (Peak 144.89M) | Time:00:05.42 | Syncing mc_door_r_1_b
+Fra:1 Mem:119.24M (Peak 144.89M) | Time:00:05.42 | Syncing mc_door_r_1_b_glass
+Fra:1 Mem:119.25M (Peak 144.89M) | Time:00:05.42 | Syncing mc_headlights
+Fra:1 Mem:119.27M (Peak 144.89M) | Time:00:05.42 | Syncing mc_head_number
+Fra:1 Mem:119.29M (Peak 144.89M) | Time:00:05.42 | Syncing mc_cab_roof
+Fra:1 Mem:119.43M (Peak 144.89M) | Time:00:05.42 | Syncing mc_lcd
+Fra:1 Mem:119.44M (Peak 144.89M) | Time:00:05.42 | Syncing mc_cab_glass
+Fra:1 Mem:119.46M (Peak 144.89M) | Time:00:05.43 | Syncing mp_interior
+Fra:1 Mem:153.09M (Peak 183.48M) | Time:00:05.53 | Syncing mp_shell
+Fra:1 Mem:153.63M (Peak 183.48M) | Time:00:05.53 | Syncing mp_glazing
+Fra:1 Mem:153.66M (Peak 183.48M) | Time:00:05.53 | Syncing mp_passenger_lcd
+Fra:1 Mem:153.67M (Peak 183.48M) | Time:00:05.53 | Syncing mp_door_l_0_a
+Fra:1 Mem:153.70M (Peak 183.48M) | Time:00:05.53 | Syncing mp_door_l_0_a_glass
+Fra:1 Mem:153.72M (Peak 183.48M) | Time:00:05.53 | Syncing mp_door_l_0_b
+Fra:1 Mem:153.75M (Peak 183.48M) | Time:00:05.53 | Syncing mp_door_l_0_b_glass
+Fra:1 Mem:153.76M (Peak 183.48M) | Time:00:05.53 | Syncing mp_door_l_1_a
+Fra:1 Mem:153.79M (Peak 183.48M) | Time:00:05.53 | Syncing mp_door_l_1_a_glass
+Fra:1 Mem:153.81M (Peak 183.48M) | Time:00:05.53 | Syncing mp_door_l_1_b
+Fra:1 Mem:153.87M (Peak 183.48M) | Time:00:05.53 | Syncing mp_door_l_1_b_glass
+Fra:1 Mem:153.89M (Peak 183.48M) | Time:00:05.53 | Syncing mp_seats
+Fra:1 Mem:154.55M (Peak 183.48M) | Time:00:05.53 | Syncing mp_lights
+Fra:1 Mem:154.56M (Peak 183.48M) | Time:00:05.53 | Syncing mp_door_r_0_a
+Fra:1 Mem:154.59M (Peak 183.48M) | Time:00:05.53 | Syncing mp_door_r_0_a_glass
+Fra:1 Mem:154.61M (Peak 183.48M) | Time:00:05.53 | Syncing mp_door_r_0_b
+Fra:1 Mem:154.64M (Peak 183.48M) | Time:00:05.53 | Syncing mp_door_r_0_b_glass
+Fra:1 Mem:154.65M (Peak 183.48M) | Time:00:05.53 | Syncing mp_door_r_1_a
+Fra:1 Mem:154.68M (Peak 183.48M) | Time:00:05.53 | Syncing mp_door_r_1_a_glass
+Fra:1 Mem:154.70M (Peak 183.48M) | Time:00:05.53 | Syncing mp_door_r_1_b
+Fra:1 Mem:154.73M (Peak 183.48M) | Time:00:05.53 | Syncing mp_door_r_1_b_glass
+Fra:1 Mem:154.74M (Peak 183.48M) | Time:00:05.53 | Syncing mc_interior.001
+Fra:1 Mem:188.87M (Peak 218.76M) | Time:00:05.65 | Syncing mc_shell.001
+Fra:1 Mem:190.16M (Peak 218.76M) | Time:00:05.65 | Syncing mc_glazing.001
+Fra:1 Mem:191.10M (Peak 218.76M) | Time:00:05.65 | Syncing mc_passenger_lcd.001
+Fra:1 Mem:191.12M (Peak 218.76M) | Time:00:05.65 | Syncing mc_door_l_0_a.001
+Fra:1 Mem:191.15M (Peak 218.76M) | Time:00:05.65 | Syncing mc_door_l_0_a_glass.001
+Fra:1 Mem:191.16M (Peak 218.76M) | Time:00:05.65 | Syncing mc_door_l_0_b.001
+Fra:1 Mem:191.19M (Peak 218.76M) | Time:00:05.65 | Syncing mc_door_l_0_b_glass.001
+Fra:1 Mem:191.21M (Peak 218.76M) | Time:00:05.65 | Syncing mc_door_l_1_a.001
+Fra:1 Mem:191.24M (Peak 218.76M) | Time:00:05.65 | Syncing mc_door_l_1_a_glass.001
+Fra:1 Mem:191.25M (Peak 218.76M) | Time:00:05.65 | Syncing mc_door_l_1_b.001
+Fra:1 Mem:191.29M (Peak 218.76M) | Time:00:05.65 | Syncing mc_door_l_1_b_glass.001
+Fra:1 Mem:191.30M (Peak 218.76M) | Time:00:05.65 | Syncing mc_seats.001
+Fra:1 Mem:191.84M (Peak 218.76M) | Time:00:05.66 | Syncing mc_lights.001
+Fra:1 Mem:191.85M (Peak 218.76M) | Time:00:05.66 | Syncing mc_door_r_0_a.001
+Fra:1 Mem:191.89M (Peak 218.76M) | Time:00:05.66 | Syncing mc_door_r_0_a_glass.001
+Fra:1 Mem:191.90M (Peak 218.76M) | Time:00:05.66 | Syncing mc_door_r_0_b.001
+Fra:1 Mem:191.93M (Peak 218.76M) | Time:00:05.66 | Syncing mc_door_r_0_b_glass.001
+Fra:1 Mem:191.95M (Peak 218.76M) | Time:00:05.66 | Syncing mc_door_r_1_a.001
+Fra:1 Mem:191.98M (Peak 218.76M) | Time:00:05.66 | Syncing mc_door_r_1_a_glass.001
+Fra:1 Mem:192.02M (Peak 218.76M) | Time:00:05.66 | Syncing mc_door_r_1_b.001
+Fra:1 Mem:192.06M (Peak 218.76M) | Time:00:05.66 | Syncing mc_door_r_1_b_glass.001
+Fra:1 Mem:192.07M (Peak 218.76M) | Time:00:05.66 | Syncing mc_headlights.001
+Fra:1 Mem:192.09M (Peak 218.76M) | Time:00:05.66 | Syncing mc_head_number.001
+Fra:1 Mem:192.11M (Peak 218.76M) | Time:00:05.66 | Syncing mc_cab_roof.001
+Fra:1 Mem:192.25M (Peak 218.76M) | Time:00:05.66 | Syncing mc_lcd.001
+Fra:1 Mem:192.26M (Peak 218.76M) | Time:00:05.66 | Syncing mc_cab_glass.001
+Fra:1 Mem:192.28M (Peak 218.76M) | Time:00:05.66 | Syncing bogie_bogie
+Fra:1 Mem:192.35M (Peak 218.76M) | Time:00:05.66 | Syncing bogie_bogie.001
+Fra:1 Mem:192.43M (Peak 218.76M) | Time:00:05.66 | Syncing bogie_bogie.002
+Fra:1 Mem:192.51M (Peak 218.76M) | Time:00:05.66 | Syncing bogie_bogie.003
+Fra:1 Mem:192.59M (Peak 218.76M) | Time:00:05.66 | Syncing Native articulation preview, oute
+Fra:1 Mem:192.80M (Peak 218.76M) | Time:00:06.35 | Syncing Native articulation preview, oute
+Fra:1 Mem:192.80M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:192.81M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:192.82M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:192.82M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:192.83M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:192.83M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:192.84M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:192.84M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:192.84M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:192.85M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:192.85M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:192.89M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:192.90M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:192.90M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:192.91M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:192.91M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:192.91M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:192.92M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:192.92M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:192.93M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:192.93M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:192.94M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:192.94M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:192.95M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:192.95M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:192.96M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:192.96M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:192.97M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:192.97M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:192.98M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:192.98M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:192.99M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:192.99M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.00M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:193.00M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.01M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.01M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:193.02M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.02M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.03M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:193.03M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.04M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.04M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:193.05M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.05M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.06M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:193.06M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.07M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.07M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:193.08M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.08M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.09M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:193.09M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.10M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.10M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:193.11M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.11M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.12M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:193.12M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.13M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.13M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:193.14M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.14M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.15M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:193.15M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.15M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.16M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:193.16M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.17M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.17M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:193.18M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.18M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.19M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:193.19M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.20M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, oute
+Fra:1 Mem:193.20M (Peak 218.76M) | Time:00:06.36 | Syncing Native articulation preview, uppe
+Fra:1 Mem:193.21M (Peak 218.76M) | Time:00:06.36 | Syncing Studio
+Fra:1 Mem:193.21M (Peak 218.76M) | Time:00:06.36 | Syncing Area
+Fra:1 Mem:193.21M (Peak 218.76M) | Time:00:06.36 | Syncing Area.001
+Fra:1 Mem:193.21M (Peak 218.76M) | Time:00:06.36 | Syncing Area.002
+Fra:1 Mem:193.21M (Peak 218.76M) | Time:00:06.36 | Syncing Area.003
+Fra:1 Mem:193.21M (Peak 218.76M) | Time:00:06.36 | Syncing Camera
+Fra:1 Mem:188.41M (Peak 218.76M) | Time:00:06.36 | Rendering 1 / 64 samples
+Fra:1 Mem:180.49M (Peak 218.76M) | Time:00:07.81 | Rendering 26 / 64 samples
+Fra:1 Mem:180.49M (Peak 218.76M) | Time:00:07.95 | Rendering 51 / 64 samples
+Fra:1 Mem:180.49M (Peak 218.76M) | Time:00:08.03 | Rendering 64 / 64 samples
+Saved: 'E:\MC 1.20.1 联机用\.minecraft\versions\1.20.4-Fabric\resourcepacks\济南地铁-济阳线-6.1sol\preview\v8_exterior.png'
+ Time: 00:08.58 (Saving: 00:00.52)
+
+Fra:1 Mem:170.31M (Peak 170.49M) | Time:00:00.01 | Syncing mc_interior
+Fra:1 Mem:172.48M (Peak 172.57M) | Time:00:00.02 | Syncing mc_shell
+Fra:1 Mem:173.77M (Peak 173.82M) | Time:00:00.02 | Syncing mc_glazing
+Fra:1 Mem:174.72M (Peak 174.75M) | Time:00:00.02 | Syncing mc_passenger_lcd
+Fra:1 Mem:174.73M (Peak 174.75M) | Time:00:00.02 | Syncing mc_door_l_0_a
+Fra:1 Mem:174.76M (Peak 174.76M) | Time:00:00.02 | Syncing mc_door_l_0_a_glass
+Fra:1 Mem:174.77M (Peak 174.77M) | Time:00:00.02 | Syncing mc_door_l_0_b
+Fra:1 Mem:175.02M (Peak 175.02M) | Time:00:00.02 | Syncing mc_door_l_0_b_glass
+Fra:1 Mem:175.04M (Peak 175.04M) | Time:00:00.02 | Syncing mc_door_l_1_a
+Fra:1 Mem:175.07M (Peak 175.07M) | Time:00:00.02 | Syncing mc_door_l_1_a_glass
+Fra:1 Mem:175.08M (Peak 175.08M) | Time:00:00.02 | Syncing mc_door_l_1_b
+Fra:1 Mem:175.12M (Peak 175.12M) | Time:00:00.02 | Syncing mc_door_l_1_b_glass
+Fra:1 Mem:175.13M (Peak 175.13M) | Time:00:00.02 | Syncing mc_seats
+Fra:1 Mem:175.67M (Peak 175.69M) | Time:00:00.02 | Syncing mc_lights
+Fra:1 Mem:175.68M (Peak 175.69M) | Time:00:00.02 | Syncing mc_door_r_0_a
+Fra:1 Mem:175.72M (Peak 175.72M) | Time:00:00.02 | Syncing mc_door_r_0_a_glass
+Fra:1 Mem:175.73M (Peak 175.73M) | Time:00:00.02 | Syncing mc_door_r_0_b
+Fra:1 Mem:175.76M (Peak 175.76M) | Time:00:00.02 | Syncing mc_door_r_0_b_glass
+Fra:1 Mem:175.78M (Peak 175.78M) | Time:00:00.02 | Syncing mc_door_r_1_a
+Fra:1 Mem:175.81M (Peak 175.81M) | Time:00:00.02 | Syncing mc_door_r_1_a_glass
+Fra:1 Mem:175.82M (Peak 175.82M) | Time:00:00.02 | Syncing mc_door_r_1_b
+Fra:1 Mem:175.85M (Peak 175.85M) | Time:00:00.02 | Syncing mc_door_r_1_b_glass
+Fra:1 Mem:175.87M (Peak 175.87M) | Time:00:00.02 | Syncing mc_headlights
+Fra:1 Mem:175.89M (Peak 175.90M) | Time:00:00.02 | Syncing mc_head_number
+Fra:1 Mem:175.91M (Peak 175.91M) | Time:00:00.02 | Syncing mc_cab_roof
+Fra:1 Mem:176.05M (Peak 176.05M) | Time:00:00.02 | Syncing mc_lcd
+Fra:1 Mem:176.06M (Peak 176.06M) | Time:00:00.02 | Syncing mc_cab_glass
+Fra:1 Mem:176.07M (Peak 176.07M) | Time:00:00.02 | Syncing mp_interior
+Fra:1 Mem:177.70M (Peak 177.77M) | Time:00:00.02 | Syncing mp_shell
+Fra:1 Mem:178.23M (Peak 178.25M) | Time:00:00.03 | Syncing mp_glazing
+Fra:1 Mem:178.26M (Peak 178.27M) | Time:00:00.03 | Syncing mp_passenger_lcd
+Fra:1 Mem:178.28M (Peak 178.28M) | Time:00:00.03 | Syncing mp_door_l_0_a
+Fra:1 Mem:178.31M (Peak 178.31M) | Time:00:00.03 | Syncing mp_door_l_0_a_glass
+Fra:1 Mem:178.32M (Peak 178.32M) | Time:00:00.03 | Syncing mp_door_l_0_b
+Fra:1 Mem:178.35M (Peak 178.35M) | Time:00:00.03 | Syncing mp_door_l_0_b_glass
+Fra:1 Mem:178.37M (Peak 178.37M) | Time:00:00.03 | Syncing mp_door_l_1_a
+Fra:1 Mem:178.40M (Peak 178.40M) | Time:00:00.03 | Syncing mp_door_l_1_a_glass
+Fra:1 Mem:178.41M (Peak 178.41M) | Time:00:00.03 | Syncing mp_door_l_1_b
+Fra:1 Mem:178.48M (Peak 178.48M) | Time:00:00.03 | Syncing mp_door_l_1_b_glass
+Fra:1 Mem:178.49M (Peak 178.49M) | Time:00:00.03 | Syncing mp_seats
+Fra:1 Mem:179.15M (Peak 179.17M) | Time:00:00.03 | Syncing mp_lights
+Fra:1 Mem:179.17M (Peak 179.17M) | Time:00:00.03 | Syncing mp_door_r_0_a
+Fra:1 Mem:179.20M (Peak 179.20M) | Time:00:00.03 | Syncing mp_door_r_0_a_glass
+Fra:1 Mem:179.21M (Peak 179.21M) | Time:00:00.03 | Syncing mp_door_r_0_b
+Fra:1 Mem:179.24M (Peak 179.24M) | Time:00:00.03 | Syncing mp_door_r_0_b_glass
+Fra:1 Mem:179.26M (Peak 179.26M) | Time:00:00.03 | Syncing mp_door_r_1_a
+Fra:1 Mem:179.29M (Peak 179.29M) | Time:00:00.03 | Syncing mp_door_r_1_a_glass
+Fra:1 Mem:179.30M (Peak 179.30M) | Time:00:00.03 | Syncing mp_door_r_1_b
+Fra:1 Mem:179.33M (Peak 179.33M) | Time:00:00.03 | Syncing mp_door_r_1_b_glass
+Fra:1 Mem:179.35M (Peak 179.35M) | Time:00:00.03 | Syncing mc_interior.001
+Fra:1 Mem:181.47M (Peak 181.55M) | Time:00:00.03 | Syncing mc_shell.001
+Fra:1 Mem:182.75M (Peak 182.80M) | Time:00:00.03 | Syncing mc_glazing.001
+Fra:1 Mem:183.70M (Peak 183.73M) | Time:00:00.03 | Syncing mc_passenger_lcd.001
+Fra:1 Mem:183.71M (Peak 183.73M) | Time:00:00.03 | Syncing mc_door_l_0_a.001
+Fra:1 Mem:183.74M (Peak 183.74M) | Time:00:00.03 | Syncing mc_door_l_0_a_glass.001
+Fra:1 Mem:183.76M (Peak 183.76M) | Time:00:00.03 | Syncing mc_door_l_0_b.001
+Fra:1 Mem:183.79M (Peak 183.79M) | Time:00:00.03 | Syncing mc_door_l_0_b_glass.001
+Fra:1 Mem:183.80M (Peak 183.80M) | Time:00:00.03 | Syncing mc_door_l_1_a.001
+Fra:1 Mem:183.83M (Peak 183.83M) | Time:00:00.03 | Syncing mc_door_l_1_a_glass.001
+Fra:1 Mem:183.85M (Peak 183.85M) | Time:00:00.03 | Syncing mc_door_l_1_b.001
+Fra:1 Mem:183.88M (Peak 183.88M) | Time:00:00.03 | Syncing mc_door_l_1_b_glass.001
+Fra:1 Mem:183.89M (Peak 183.89M) | Time:00:00.03 | Syncing mc_seats.001
+Fra:1 Mem:184.43M (Peak 184.45M) | Time:00:00.03 | Syncing mc_lights.001
+Fra:1 Mem:184.45M (Peak 184.45M) | Time:00:00.03 | Syncing mc_door_r_0_a.001
+Fra:1 Mem:184.48M (Peak 184.48M) | Time:00:00.03 | Syncing mc_door_r_0_a_glass.001
+Fra:1 Mem:184.49M (Peak 184.49M) | Time:00:00.03 | Syncing mc_door_r_0_b.001
+Fra:1 Mem:184.53M (Peak 184.53M) | Time:00:00.03 | Syncing mc_door_r_0_b_glass.001
+Fra:1 Mem:184.54M (Peak 184.54M) | Time:00:00.03 | Syncing mc_door_r_1_a.001
+Fra:1 Mem:184.57M (Peak 184.57M) | Time:00:00.03 | Syncing mc_door_r_1_a_glass.001
+Fra:1 Mem:184.62M (Peak 184.62M) | Time:00:00.03 | Syncing mc_door_r_1_b.001
+Fra:1 Mem:184.65M (Peak 184.65M) | Time:00:00.03 | Syncing mc_door_r_1_b_glass.001
+Fra:1 Mem:184.66M (Peak 184.66M) | Time:00:00.03 | Syncing mc_headlights.001
+Fra:1 Mem:184.69M (Peak 184.69M) | Time:00:00.03 | Syncing mc_head_number.001
+Fra:1 Mem:184.70M (Peak 184.70M) | Time:00:00.03 | Syncing mc_cab_roof.001
+Fra:1 Mem:184.84M (Peak 184.84M) | Time:00:00.04 | Syncing mc_lcd.001
+Fra:1 Mem:184.86M (Peak 184.86M) | Time:00:00.04 | Syncing mc_cab_glass.001
+Fra:1 Mem:184.87M (Peak 184.87M) | Time:00:00.04 | Syncing bogie_bogie
+Fra:1 Mem:184.95M (Peak 184.95M) | Time:00:00.04 | Syncing bogie_bogie.001
+Fra:1 Mem:185.03M (Peak 185.03M) | Time:00:00.04 | Syncing bogie_bogie.002
+Fra:1 Mem:185.10M (Peak 185.10M) | Time:00:00.04 | Syncing bogie_bogie.003
+Fra:1 Mem:185.18M (Peak 185.18M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.19M (Peak 185.40M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.19M (Peak 185.40M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.20M (Peak 185.40M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.20M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.21M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.21M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.22M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.22M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.23M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.23M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.24M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.24M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.28M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.28M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.29M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.29M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.30M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.30M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.31M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.31M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.32M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.32M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.33M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.33M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.34M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.34M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.35M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.35M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.36M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.36M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.37M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.37M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.38M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.38M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.38M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.39M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.39M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.40M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.40M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.41M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.41M (Peak 185.41M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.42M (Peak 185.42M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.42M (Peak 185.42M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.43M (Peak 185.43M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.43M (Peak 185.43M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.44M (Peak 185.44M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.44M (Peak 185.44M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.45M (Peak 185.45M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.46M (Peak 185.46M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.46M (Peak 185.46M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.47M (Peak 185.47M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.47M (Peak 185.47M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.47M (Peak 185.47M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.48M (Peak 185.48M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.48M (Peak 185.48M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.49M (Peak 185.49M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.49M (Peak 185.49M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.50M (Peak 185.50M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.50M (Peak 185.50M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.51M (Peak 185.51M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.51M (Peak 185.51M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.52M (Peak 185.52M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.52M (Peak 185.52M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.53M (Peak 185.53M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.53M (Peak 185.53M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.54M (Peak 185.54M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.54M (Peak 185.54M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.55M (Peak 185.55M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.55M (Peak 185.55M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.56M (Peak 185.56M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.56M (Peak 185.56M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.57M (Peak 185.57M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.57M (Peak 185.57M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.58M (Peak 185.58M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.58M (Peak 185.58M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.59M (Peak 185.59M) | Time:00:00.04 | Syncing Native articulation preview, oute
+Fra:1 Mem:185.59M (Peak 185.59M) | Time:00:00.04 | Syncing Native articulation preview, uppe
+Fra:1 Mem:185.60M (Peak 185.60M) | Time:00:00.04 | Syncing Studio
+Fra:1 Mem:185.60M (Peak 185.81M) | Time:00:00.04 | Syncing Area
+Fra:1 Mem:185.60M (Peak 185.81M) | Time:00:00.04 | Syncing Area.001
+Fra:1 Mem:185.60M (Peak 185.81M) | Time:00:00.04 | Syncing Area.002
+Fra:1 Mem:185.60M (Peak 185.81M) | Time:00:00.04 | Syncing Area.003
+Fra:1 Mem:185.60M (Peak 185.81M) | Time:00:00.04 | Syncing Camera
+Fra:1 Mem:180.80M (Peak 185.81M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:172.86M (Peak 185.81M) | Time:00:00.21 | Rendering 26 / 64 samples
+Fra:1 Mem:172.86M (Peak 185.81M) | Time:00:00.33 | Rendering 51 / 64 samples
+Fra:1 Mem:172.86M (Peak 185.81M) | Time:00:00.39 | Rendering 64 / 64 samples
+Saved: 'E:\MC 1.20.1 联机用\.minecraft\versions\1.20.4-Fabric\resourcepacks\济南地铁-济阳线-6.1sol\preview\v8_side.png'
+ Time: 00:00.52 (Saving: 00:00.11)
+
+Fra:1 Mem:168.78M (Peak 168.96M) | Time:00:00.01 | Syncing mc_interior
+Fra:1 Mem:170.96M (Peak 171.05M) | Time:00:00.01 | Syncing mc_shell
+Fra:1 Mem:172.24M (Peak 172.29M) | Time:00:00.01 | Syncing mc_glazing
+Fra:1 Mem:173.19M (Peak 173.22M) | Time:00:00.02 | Syncing mc_passenger_lcd
+Fra:1 Mem:173.20M (Peak 173.22M) | Time:00:00.02 | Syncing mc_door_l_0_a
+Fra:1 Mem:173.23M (Peak 173.23M) | Time:00:00.02 | Syncing mc_door_l_0_a_glass
+Fra:1 Mem:173.25M (Peak 173.25M) | Time:00:00.02 | Syncing mc_door_l_0_b
+Fra:1 Mem:173.50M (Peak 173.50M) | Time:00:00.02 | Syncing mc_door_l_0_b_glass
+Fra:1 Mem:173.51M (Peak 173.51M) | Time:00:00.02 | Syncing mc_door_l_1_a
+Fra:1 Mem:173.54M (Peak 173.54M) | Time:00:00.02 | Syncing mc_door_l_1_a_glass
+Fra:1 Mem:173.56M (Peak 173.56M) | Time:00:00.02 | Syncing mc_door_l_1_b
+Fra:1 Mem:173.59M (Peak 173.59M) | Time:00:00.02 | Syncing mc_door_l_1_b_glass
+Fra:1 Mem:173.60M (Peak 173.60M) | Time:00:00.02 | Syncing mc_seats
+Fra:1 Mem:174.14M (Peak 174.16M) | Time:00:00.02 | Syncing mc_lights
+Fra:1 Mem:174.16M (Peak 174.16M) | Time:00:00.02 | Syncing mc_door_r_0_a
+Fra:1 Mem:174.19M (Peak 174.19M) | Time:00:00.02 | Syncing mc_door_r_0_a_glass
+Fra:1 Mem:174.20M (Peak 174.20M) | Time:00:00.02 | Syncing mc_door_r_0_b
+Fra:1 Mem:174.24M (Peak 174.24M) | Time:00:00.02 | Syncing mc_door_r_0_b_glass
+Fra:1 Mem:174.25M (Peak 174.25M) | Time:00:00.02 | Syncing mc_door_r_1_a
+Fra:1 Mem:174.28M (Peak 174.28M) | Time:00:00.02 | Syncing mc_door_r_1_a_glass
+Fra:1 Mem:174.30M (Peak 174.30M) | Time:00:00.02 | Syncing mc_door_r_1_b
+Fra:1 Mem:174.33M (Peak 174.33M) | Time:00:00.02 | Syncing mc_door_r_1_b_glass
+Fra:1 Mem:174.34M (Peak 174.34M) | Time:00:00.02 | Syncing mc_headlights
+Fra:1 Mem:174.36M (Peak 174.37M) | Time:00:00.02 | Syncing mc_head_number
+Fra:1 Mem:174.38M (Peak 174.38M) | Time:00:00.02 | Syncing mc_cab_roof
+Fra:1 Mem:174.52M (Peak 174.52M) | Time:00:00.02 | Syncing mc_lcd
+Fra:1 Mem:174.53M (Peak 174.53M) | Time:00:00.02 | Syncing mc_cab_glass
+Fra:1 Mem:174.55M (Peak 174.55M) | Time:00:00.02 | Syncing mp_interior
+Fra:1 Mem:176.17M (Peak 176.24M) | Time:00:00.02 | Syncing mp_shell
+Fra:1 Mem:176.71M (Peak 176.73M) | Time:00:00.02 | Syncing mp_glazing
+Fra:1 Mem:176.74M (Peak 176.74M) | Time:00:00.02 | Syncing mp_passenger_lcd
+Fra:1 Mem:176.75M (Peak 176.75M) | Time:00:00.02 | Syncing mp_door_l_0_a
+Fra:1 Mem:176.78M (Peak 176.78M) | Time:00:00.02 | Syncing mp_door_l_0_a_glass
+Fra:1 Mem:176.80M (Peak 176.80M) | Time:00:00.02 | Syncing mp_door_l_0_b
+Fra:1 Mem:176.83M (Peak 176.83M) | Time:00:00.02 | Syncing mp_door_l_0_b_glass
+Fra:1 Mem:176.84M (Peak 176.84M) | Time:00:00.02 | Syncing mp_door_l_1_a
+Fra:1 Mem:176.87M (Peak 176.87M) | Time:00:00.02 | Syncing mp_door_l_1_a_glass
+Fra:1 Mem:176.89M (Peak 176.89M) | Time:00:00.02 | Syncing mp_door_l_1_b
+Fra:1 Mem:176.95M (Peak 176.95M) | Time:00:00.02 | Syncing mp_door_l_1_b_glass
+Fra:1 Mem:176.96M (Peak 176.96M) | Time:00:00.02 | Syncing mp_seats
+Fra:1 Mem:177.62M (Peak 177.65M) | Time:00:00.02 | Syncing mp_lights
+Fra:1 Mem:177.64M (Peak 177.65M) | Time:00:00.02 | Syncing mp_door_r_0_a
+Fra:1 Mem:177.67M (Peak 177.67M) | Time:00:00.02 | Syncing mp_door_r_0_a_glass
+Fra:1 Mem:177.69M (Peak 177.69M) | Time:00:00.02 | Syncing mp_door_r_0_b
+Fra:1 Mem:177.72M (Peak 177.72M) | Time:00:00.02 | Syncing mp_door_r_0_b_glass
+Fra:1 Mem:177.73M (Peak 177.73M) | Time:00:00.02 | Syncing mp_door_r_1_a
+Fra:1 Mem:177.76M (Peak 177.76M) | Time:00:00.02 | Syncing mp_door_r_1_a_glass
+Fra:1 Mem:177.78M (Peak 177.78M) | Time:00:00.02 | Syncing mp_door_r_1_b
+Fra:1 Mem:177.81M (Peak 177.81M) | Time:00:00.02 | Syncing mp_door_r_1_b_glass
+Fra:1 Mem:177.82M (Peak 177.82M) | Time:00:00.02 | Syncing mc_interior.001
+Fra:1 Mem:179.94M (Peak 180.03M) | Time:00:00.02 | Syncing mc_shell.001
+Fra:1 Mem:181.23M (Peak 181.27M) | Time:00:00.02 | Syncing mc_glazing.001
+Fra:1 Mem:182.17M (Peak 182.20M) | Time:00:00.02 | Syncing mc_passenger_lcd.001
+Fra:1 Mem:182.19M (Peak 182.20M) | Time:00:00.02 | Syncing mc_door_l_0_a.001
+Fra:1 Mem:182.22M (Peak 182.22M) | Time:00:00.02 | Syncing mc_door_l_0_a_glass.001
+Fra:1 Mem:182.23M (Peak 182.23M) | Time:00:00.02 | Syncing mc_door_l_0_b.001
+Fra:1 Mem:182.26M (Peak 182.26M) | Time:00:00.02 | Syncing mc_door_l_0_b_glass.001
+Fra:1 Mem:182.28M (Peak 182.28M) | Time:00:00.02 | Syncing mc_door_l_1_a.001
+Fra:1 Mem:182.31M (Peak 182.31M) | Time:00:00.02 | Syncing mc_door_l_1_a_glass.001
+Fra:1 Mem:182.32M (Peak 182.32M) | Time:00:00.03 | Syncing mc_door_l_1_b.001
+Fra:1 Mem:182.35M (Peak 182.35M) | Time:00:00.03 | Syncing mc_door_l_1_b_glass.001
+Fra:1 Mem:182.37M (Peak 182.37M) | Time:00:00.03 | Syncing mc_seats.001
+Fra:1 Mem:182.91M (Peak 182.92M) | Time:00:00.03 | Syncing mc_lights.001
+Fra:1 Mem:182.92M (Peak 182.92M) | Time:00:00.03 | Syncing mc_door_r_0_a.001
+Fra:1 Mem:182.95M (Peak 182.95M) | Time:00:00.03 | Syncing mc_door_r_0_a_glass.001
+Fra:1 Mem:182.97M (Peak 182.97M) | Time:00:00.03 | Syncing mc_door_r_0_b.001
+Fra:1 Mem:183.00M (Peak 183.00M) | Time:00:00.03 | Syncing mc_door_r_0_b_glass.001
+Fra:1 Mem:183.01M (Peak 183.01M) | Time:00:00.03 | Syncing mc_door_r_1_a.001
+Fra:1 Mem:183.05M (Peak 183.05M) | Time:00:00.03 | Syncing mc_door_r_1_a_glass.001
+Fra:1 Mem:183.09M (Peak 183.09M) | Time:00:00.03 | Syncing mc_door_r_1_b.001
+Fra:1 Mem:183.12M (Peak 183.12M) | Time:00:00.03 | Syncing mc_door_r_1_b_glass.001
+Fra:1 Mem:183.14M (Peak 183.14M) | Time:00:00.03 | Syncing mc_headlights.001
+Fra:1 Mem:183.16M (Peak 183.17M) | Time:00:00.03 | Syncing mc_head_number.001
+Fra:1 Mem:183.18M (Peak 183.18M) | Time:00:00.03 | Syncing mc_cab_roof.001
+Fra:1 Mem:183.32M (Peak 183.32M) | Time:00:00.03 | Syncing mc_lcd.001
+Fra:1 Mem:183.33M (Peak 183.33M) | Time:00:00.03 | Syncing mc_cab_glass.001
+Fra:1 Mem:183.34M (Peak 183.34M) | Time:00:00.03 | Syncing bogie_bogie
+Fra:1 Mem:183.42M (Peak 183.42M) | Time:00:00.03 | Syncing bogie_bogie.001
+Fra:1 Mem:183.50M (Peak 183.50M) | Time:00:00.03 | Syncing bogie_bogie.002
+Fra:1 Mem:183.58M (Peak 183.58M) | Time:00:00.03 | Syncing bogie_bogie.003
+Fra:1 Mem:183.66M (Peak 183.66M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.66M (Peak 183.87M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.67M (Peak 183.87M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:183.67M (Peak 183.87M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.68M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.68M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:183.69M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.69M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.70M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:183.70M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.71M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.71M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:183.72M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.75M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.76M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:183.76M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.77M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.77M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:183.78M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.78M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.79M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:183.79M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.80M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.80M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:183.81M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.81M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.82M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:183.82M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.83M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.83M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:183.83M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.84M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.84M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:183.85M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.85M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.86M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:183.86M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.87M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.87M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:183.88M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.88M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.89M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:183.89M (Peak 183.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.90M (Peak 183.90M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.90M (Peak 183.90M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:183.91M (Peak 183.91M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.91M (Peak 183.91M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.92M (Peak 183.92M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:183.92M (Peak 183.92M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.93M (Peak 183.93M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.93M (Peak 183.93M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:183.94M (Peak 183.94M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.94M (Peak 183.94M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.95M (Peak 183.95M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:183.95M (Peak 183.95M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.96M (Peak 183.96M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.96M (Peak 183.96M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:183.97M (Peak 183.97M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.97M (Peak 183.97M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.98M (Peak 183.98M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:183.98M (Peak 183.98M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.99M (Peak 183.99M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:183.99M (Peak 183.99M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.00M (Peak 184.00M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.00M (Peak 184.00M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.01M (Peak 184.01M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.01M (Peak 184.01M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.02M (Peak 184.02M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.02M (Peak 184.02M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.03M (Peak 184.03M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.03M (Peak 184.03M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.04M (Peak 184.04M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.04M (Peak 184.04M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.05M (Peak 184.05M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.05M (Peak 184.05M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.06M (Peak 184.06M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.06M (Peak 184.06M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.07M (Peak 184.07M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.07M (Peak 184.07M) | Time:00:00.03 | Syncing Studio
+Fra:1 Mem:184.07M (Peak 184.29M) | Time:00:00.03 | Syncing Area
+Fra:1 Mem:184.07M (Peak 184.29M) | Time:00:00.03 | Syncing Area.001
+Fra:1 Mem:184.07M (Peak 184.29M) | Time:00:00.03 | Syncing Area.002
+Fra:1 Mem:184.07M (Peak 184.29M) | Time:00:00.03 | Syncing Area.003
+Fra:1 Mem:184.07M (Peak 184.29M) | Time:00:00.03 | Syncing Camera
+Fra:1 Mem:179.28M (Peak 184.29M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:171.33M (Peak 184.29M) | Time:00:00.17 | Rendering 26 / 64 samples
+Fra:1 Mem:171.33M (Peak 184.29M) | Time:00:00.28 | Rendering 51 / 64 samples
+Fra:1 Mem:171.33M (Peak 184.29M) | Time:00:00.33 | Rendering 64 / 64 samples
+Saved: 'E:\MC 1.20.1 联机用\.minecraft\versions\1.20.4-Fabric\resourcepacks\济南地铁-济阳线-6.1sol\preview\v8_front.png'
+ Time: 00:00.44 (Saving: 00:00.08)
+
+Fra:1 Mem:169.70M (Peak 169.88M) | Time:00:00.00 | Syncing mc_interior
+Fra:1 Mem:171.87M (Peak 171.96M) | Time:00:00.01 | Syncing mc_shell
+Fra:1 Mem:173.16M (Peak 173.21M) | Time:00:00.01 | Syncing mc_glazing
+Fra:1 Mem:174.11M (Peak 174.14M) | Time:00:00.01 | Syncing mc_passenger_lcd
+Fra:1 Mem:174.12M (Peak 174.14M) | Time:00:00.01 | Syncing mc_door_l_0_a
+Fra:1 Mem:174.15M (Peak 174.15M) | Time:00:00.01 | Syncing mc_door_l_0_a_glass
+Fra:1 Mem:174.16M (Peak 174.16M) | Time:00:00.01 | Syncing mc_door_l_0_b
+Fra:1 Mem:174.41M (Peak 174.41M) | Time:00:00.01 | Syncing mc_door_l_0_b_glass
+Fra:1 Mem:174.43M (Peak 174.43M) | Time:00:00.01 | Syncing mc_door_l_1_a
+Fra:1 Mem:174.46M (Peak 174.46M) | Time:00:00.01 | Syncing mc_door_l_1_a_glass
+Fra:1 Mem:174.47M (Peak 174.47M) | Time:00:00.01 | Syncing mc_door_l_1_b
+Fra:1 Mem:174.51M (Peak 174.51M) | Time:00:00.01 | Syncing mc_door_l_1_b_glass
+Fra:1 Mem:174.52M (Peak 174.52M) | Time:00:00.01 | Syncing mc_seats
+Fra:1 Mem:175.06M (Peak 175.08M) | Time:00:00.01 | Syncing mc_lights
+Fra:1 Mem:175.07M (Peak 175.08M) | Time:00:00.01 | Syncing mc_door_r_0_a
+Fra:1 Mem:175.11M (Peak 175.11M) | Time:00:00.01 | Syncing mc_door_r_0_a_glass
+Fra:1 Mem:175.12M (Peak 175.12M) | Time:00:00.01 | Syncing mc_door_r_0_b
+Fra:1 Mem:175.15M (Peak 175.15M) | Time:00:00.01 | Syncing mc_door_r_0_b_glass
+Fra:1 Mem:175.17M (Peak 175.17M) | Time:00:00.01 | Syncing mc_door_r_1_a
+Fra:1 Mem:175.20M (Peak 175.20M) | Time:00:00.01 | Syncing mc_door_r_1_a_glass
+Fra:1 Mem:175.21M (Peak 175.21M) | Time:00:00.01 | Syncing mc_door_r_1_b
+Fra:1 Mem:175.24M (Peak 175.24M) | Time:00:00.01 | Syncing mc_door_r_1_b_glass
+Fra:1 Mem:175.26M (Peak 175.26M) | Time:00:00.01 | Syncing mc_headlights
+Fra:1 Mem:175.28M (Peak 175.29M) | Time:00:00.01 | Syncing mc_head_number
+Fra:1 Mem:175.30M (Peak 175.30M) | Time:00:00.01 | Syncing mc_cab_roof
+Fra:1 Mem:175.44M (Peak 175.44M) | Time:00:00.01 | Syncing mc_lcd
+Fra:1 Mem:175.45M (Peak 175.45M) | Time:00:00.01 | Syncing mc_cab_glass
+Fra:1 Mem:175.46M (Peak 175.46M) | Time:00:00.01 | Syncing mp_interior
+Fra:1 Mem:177.09M (Peak 177.16M) | Time:00:00.01 | Syncing mp_shell
+Fra:1 Mem:177.62M (Peak 177.64M) | Time:00:00.01 | Syncing mp_glazing
+Fra:1 Mem:177.65M (Peak 177.66M) | Time:00:00.01 | Syncing mp_passenger_lcd
+Fra:1 Mem:177.67M (Peak 177.67M) | Time:00:00.01 | Syncing mp_door_l_0_a
+Fra:1 Mem:177.70M (Peak 177.70M) | Time:00:00.01 | Syncing mp_door_l_0_a_glass
+Fra:1 Mem:177.71M (Peak 177.71M) | Time:00:00.01 | Syncing mp_door_l_0_b
+Fra:1 Mem:177.74M (Peak 177.74M) | Time:00:00.01 | Syncing mp_door_l_0_b_glass
+Fra:1 Mem:177.76M (Peak 177.76M) | Time:00:00.01 | Syncing mp_door_l_1_a
+Fra:1 Mem:177.79M (Peak 177.79M) | Time:00:00.01 | Syncing mp_door_l_1_a_glass
+Fra:1 Mem:177.80M (Peak 177.80M) | Time:00:00.01 | Syncing mp_door_l_1_b
+Fra:1 Mem:177.87M (Peak 177.87M) | Time:00:00.01 | Syncing mp_door_l_1_b_glass
+Fra:1 Mem:177.88M (Peak 177.88M) | Time:00:00.01 | Syncing mp_seats
+Fra:1 Mem:178.54M (Peak 178.56M) | Time:00:00.02 | Syncing mp_lights
+Fra:1 Mem:178.56M (Peak 178.56M) | Time:00:00.02 | Syncing mp_door_r_0_a
+Fra:1 Mem:178.59M (Peak 178.59M) | Time:00:00.02 | Syncing mp_door_r_0_a_glass
+Fra:1 Mem:178.60M (Peak 178.60M) | Time:00:00.02 | Syncing mp_door_r_0_b
+Fra:1 Mem:178.63M (Peak 178.63M) | Time:00:00.02 | Syncing mp_door_r_0_b_glass
+Fra:1 Mem:178.65M (Peak 178.65M) | Time:00:00.02 | Syncing mp_door_r_1_a
+Fra:1 Mem:178.68M (Peak 178.68M) | Time:00:00.02 | Syncing mp_door_r_1_a_glass
+Fra:1 Mem:178.69M (Peak 178.69M) | Time:00:00.02 | Syncing mp_door_r_1_b
+Fra:1 Mem:178.72M (Peak 178.72M) | Time:00:00.02 | Syncing mp_door_r_1_b_glass
+Fra:1 Mem:178.74M (Peak 178.74M) | Time:00:00.02 | Syncing mc_interior.001
+Fra:1 Mem:180.85M (Peak 180.94M) | Time:00:00.02 | Syncing mc_shell.001
+Fra:1 Mem:182.14M (Peak 182.19M) | Time:00:00.02 | Syncing mc_glazing.001
+Fra:1 Mem:183.09M (Peak 183.12M) | Time:00:00.02 | Syncing mc_passenger_lcd.001
+Fra:1 Mem:183.10M (Peak 183.12M) | Time:00:00.02 | Syncing mc_door_l_0_a.001
+Fra:1 Mem:183.13M (Peak 183.13M) | Time:00:00.02 | Syncing mc_door_l_0_a_glass.001
+Fra:1 Mem:183.15M (Peak 183.15M) | Time:00:00.02 | Syncing mc_door_l_0_b.001
+Fra:1 Mem:183.18M (Peak 183.18M) | Time:00:00.02 | Syncing mc_door_l_0_b_glass.001
+Fra:1 Mem:183.19M (Peak 183.19M) | Time:00:00.02 | Syncing mc_door_l_1_a.001
+Fra:1 Mem:183.22M (Peak 183.22M) | Time:00:00.02 | Syncing mc_door_l_1_a_glass.001
+Fra:1 Mem:183.24M (Peak 183.24M) | Time:00:00.02 | Syncing mc_door_l_1_b.001
+Fra:1 Mem:183.27M (Peak 183.27M) | Time:00:00.02 | Syncing mc_door_l_1_b_glass.001
+Fra:1 Mem:183.28M (Peak 183.28M) | Time:00:00.02 | Syncing mc_seats.001
+Fra:1 Mem:183.82M (Peak 183.84M) | Time:00:00.02 | Syncing mc_lights.001
+Fra:1 Mem:183.84M (Peak 183.84M) | Time:00:00.02 | Syncing mc_door_r_0_a.001
+Fra:1 Mem:183.87M (Peak 183.87M) | Time:00:00.02 | Syncing mc_door_r_0_a_glass.001
+Fra:1 Mem:183.88M (Peak 183.88M) | Time:00:00.02 | Syncing mc_door_r_0_b.001
+Fra:1 Mem:183.92M (Peak 183.92M) | Time:00:00.02 | Syncing mc_door_r_0_b_glass.001
+Fra:1 Mem:183.93M (Peak 183.93M) | Time:00:00.02 | Syncing mc_door_r_1_a.001
+Fra:1 Mem:183.96M (Peak 183.96M) | Time:00:00.02 | Syncing mc_door_r_1_a_glass.001
+Fra:1 Mem:184.01M (Peak 184.01M) | Time:00:00.02 | Syncing mc_door_r_1_b.001
+Fra:1 Mem:184.04M (Peak 184.04M) | Time:00:00.02 | Syncing mc_door_r_1_b_glass.001
+Fra:1 Mem:184.05M (Peak 184.05M) | Time:00:00.02 | Syncing mc_headlights.001
+Fra:1 Mem:184.07M (Peak 184.08M) | Time:00:00.02 | Syncing mc_head_number.001
+Fra:1 Mem:184.09M (Peak 184.09M) | Time:00:00.02 | Syncing mc_cab_roof.001
+Fra:1 Mem:184.23M (Peak 184.23M) | Time:00:00.02 | Syncing mc_lcd.001
+Fra:1 Mem:184.25M (Peak 184.25M) | Time:00:00.02 | Syncing mc_cab_glass.001
+Fra:1 Mem:184.26M (Peak 184.26M) | Time:00:00.02 | Syncing bogie_bogie
+Fra:1 Mem:184.34M (Peak 184.34M) | Time:00:00.02 | Syncing bogie_bogie.001
+Fra:1 Mem:184.41M (Peak 184.42M) | Time:00:00.02 | Syncing bogie_bogie.002
+Fra:1 Mem:184.49M (Peak 184.49M) | Time:00:00.02 | Syncing bogie_bogie.003
+Fra:1 Mem:184.57M (Peak 184.57M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.58M (Peak 184.79M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.58M (Peak 184.79M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.59M (Peak 184.79M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.59M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.60M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.60M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.61M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.61M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.62M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.62M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.63M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.63M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.67M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.67M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.68M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.68M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.69M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.69M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.70M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.70M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.71M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.71M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.72M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.72M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.73M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.73M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.74M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.74M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.75M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.75M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.76M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.76M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.76M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.77M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.77M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.78M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.78M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.79M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.79M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.80M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.80M (Peak 184.80M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.81M (Peak 184.81M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.81M (Peak 184.81M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.82M (Peak 184.82M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.82M (Peak 184.82M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.83M (Peak 184.83M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.83M (Peak 184.83M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.84M (Peak 184.84M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.85M (Peak 184.85M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.85M (Peak 184.85M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.85M (Peak 184.85M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.86M (Peak 184.86M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.86M (Peak 184.86M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.87M (Peak 184.87M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.87M (Peak 184.87M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.88M (Peak 184.88M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.88M (Peak 184.88M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.89M (Peak 184.89M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.89M (Peak 184.89M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.90M (Peak 184.90M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.90M (Peak 184.90M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.91M (Peak 184.91M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.91M (Peak 184.91M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.92M (Peak 184.92M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.92M (Peak 184.92M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.93M (Peak 184.93M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.93M (Peak 184.93M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.94M (Peak 184.94M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.94M (Peak 184.94M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.95M (Peak 184.95M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.95M (Peak 184.95M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.96M (Peak 184.96M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.96M (Peak 184.96M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.97M (Peak 184.97M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.97M (Peak 184.97M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.98M (Peak 184.98M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:184.98M (Peak 184.98M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:184.99M (Peak 184.99M) | Time:00:00.02 | Syncing Studio
+Fra:1 Mem:184.99M (Peak 185.20M) | Time:00:00.02 | Syncing Area
+Fra:1 Mem:184.99M (Peak 185.20M) | Time:00:00.02 | Syncing Area.001
+Fra:1 Mem:184.99M (Peak 185.20M) | Time:00:00.02 | Syncing Area.002
+Fra:1 Mem:184.99M (Peak 185.20M) | Time:00:00.02 | Syncing Area.003
+Fra:1 Mem:184.99M (Peak 185.20M) | Time:00:00.02 | Syncing Camera
+Fra:1 Mem:180.19M (Peak 185.20M) | Time:00:00.02 | Rendering 1 / 64 samples
+Fra:1 Mem:172.25M (Peak 185.20M) | Time:00:00.16 | Rendering 26 / 64 samples
+Fra:1 Mem:172.25M (Peak 185.20M) | Time:00:00.30 | Rendering 51 / 64 samples
+Fra:1 Mem:172.25M (Peak 185.20M) | Time:00:00.36 | Rendering 64 / 64 samples
+Saved: 'E:\MC 1.20.1 联机用\.minecraft\versions\1.20.4-Fabric\resourcepacks\济南地铁-济阳线-6.1sol\preview\v8_cab_join.png'
+ Time: 00:00.47 (Saving: 00:00.09)
+
+Fra:1 Mem:172.63M (Peak 172.81M) | Time:00:00.01 | Syncing mc_interior
+Fra:1 Mem:174.81M (Peak 174.89M) | Time:00:00.01 | Syncing mc_shell
+Fra:1 Mem:176.09M (Peak 176.14M) | Time:00:00.01 | Syncing mc_glazing
+Fra:1 Mem:177.04M (Peak 177.07M) | Time:00:00.02 | Syncing mc_passenger_lcd
+Fra:1 Mem:177.05M (Peak 177.07M) | Time:00:00.02 | Syncing mc_door_l_0_a
+Fra:1 Mem:177.08M (Peak 177.08M) | Time:00:00.02 | Syncing mc_door_l_0_a_glass
+Fra:1 Mem:177.10M (Peak 177.10M) | Time:00:00.02 | Syncing mc_door_l_0_b
+Fra:1 Mem:177.35M (Peak 177.35M) | Time:00:00.02 | Syncing mc_door_l_0_b_glass
+Fra:1 Mem:177.36M (Peak 177.36M) | Time:00:00.02 | Syncing mc_door_l_1_a
+Fra:1 Mem:177.39M (Peak 177.39M) | Time:00:00.02 | Syncing mc_door_l_1_a_glass
+Fra:1 Mem:177.41M (Peak 177.41M) | Time:00:00.02 | Syncing mc_door_l_1_b
+Fra:1 Mem:177.44M (Peak 177.44M) | Time:00:00.02 | Syncing mc_door_l_1_b_glass
+Fra:1 Mem:177.45M (Peak 177.45M) | Time:00:00.02 | Syncing mc_seats
+Fra:1 Mem:177.99M (Peak 178.01M) | Time:00:00.02 | Syncing mc_lights
+Fra:1 Mem:178.01M (Peak 178.01M) | Time:00:00.02 | Syncing mc_door_r_0_a
+Fra:1 Mem:178.04M (Peak 178.04M) | Time:00:00.02 | Syncing mc_door_r_0_a_glass
+Fra:1 Mem:178.05M (Peak 178.05M) | Time:00:00.02 | Syncing mc_door_r_0_b
+Fra:1 Mem:178.08M (Peak 178.08M) | Time:00:00.02 | Syncing mc_door_r_0_b_glass
+Fra:1 Mem:178.10M (Peak 178.10M) | Time:00:00.02 | Syncing mc_door_r_1_a
+Fra:1 Mem:178.13M (Peak 178.13M) | Time:00:00.02 | Syncing mc_door_r_1_a_glass
+Fra:1 Mem:178.14M (Peak 178.14M) | Time:00:00.02 | Syncing mc_door_r_1_b
+Fra:1 Mem:178.18M (Peak 178.18M) | Time:00:00.02 | Syncing mc_door_r_1_b_glass
+Fra:1 Mem:178.19M (Peak 178.19M) | Time:00:00.02 | Syncing mc_headlights
+Fra:1 Mem:178.21M (Peak 178.22M) | Time:00:00.02 | Syncing mc_head_number
+Fra:1 Mem:178.23M (Peak 178.23M) | Time:00:00.02 | Syncing mc_cab_roof
+Fra:1 Mem:178.37M (Peak 178.37M) | Time:00:00.02 | Syncing mc_lcd
+Fra:1 Mem:178.38M (Peak 178.38M) | Time:00:00.02 | Syncing mc_cab_glass
+Fra:1 Mem:178.40M (Peak 178.40M) | Time:00:00.02 | Syncing mp_interior
+Fra:1 Mem:180.02M (Peak 180.09M) | Time:00:00.02 | Syncing mp_shell
+Fra:1 Mem:180.56M (Peak 180.58M) | Time:00:00.02 | Syncing mp_glazing
+Fra:1 Mem:180.58M (Peak 180.59M) | Time:00:00.02 | Syncing mp_passenger_lcd
+Fra:1 Mem:180.60M (Peak 180.60M) | Time:00:00.02 | Syncing mp_door_l_0_a
+Fra:1 Mem:180.63M (Peak 180.63M) | Time:00:00.02 | Syncing mp_door_l_0_a_glass
+Fra:1 Mem:180.64M (Peak 180.64M) | Time:00:00.02 | Syncing mp_door_l_0_b
+Fra:1 Mem:180.68M (Peak 180.68M) | Time:00:00.02 | Syncing mp_door_l_0_b_glass
+Fra:1 Mem:180.69M (Peak 180.69M) | Time:00:00.02 | Syncing mp_door_l_1_a
+Fra:1 Mem:180.72M (Peak 180.72M) | Time:00:00.02 | Syncing mp_door_l_1_a_glass
+Fra:1 Mem:180.74M (Peak 180.74M) | Time:00:00.02 | Syncing mp_door_l_1_b
+Fra:1 Mem:180.80M (Peak 180.80M) | Time:00:00.02 | Syncing mp_door_l_1_b_glass
+Fra:1 Mem:180.81M (Peak 180.81M) | Time:00:00.02 | Syncing mp_seats
+Fra:1 Mem:181.47M (Peak 181.50M) | Time:00:00.02 | Syncing mp_lights
+Fra:1 Mem:181.49M (Peak 181.50M) | Time:00:00.02 | Syncing mp_door_r_0_a
+Fra:1 Mem:181.52M (Peak 181.52M) | Time:00:00.02 | Syncing mp_door_r_0_a_glass
+Fra:1 Mem:181.53M (Peak 181.53M) | Time:00:00.02 | Syncing mp_door_r_0_b
+Fra:1 Mem:181.57M (Peak 181.57M) | Time:00:00.02 | Syncing mp_door_r_0_b_glass
+Fra:1 Mem:181.58M (Peak 181.58M) | Time:00:00.02 | Syncing mp_door_r_1_a
+Fra:1 Mem:181.61M (Peak 181.61M) | Time:00:00.02 | Syncing mp_door_r_1_a_glass
+Fra:1 Mem:181.63M (Peak 181.63M) | Time:00:00.02 | Syncing mp_door_r_1_b
+Fra:1 Mem:181.66M (Peak 181.66M) | Time:00:00.02 | Syncing mp_door_r_1_b_glass
+Fra:1 Mem:181.67M (Peak 181.67M) | Time:00:00.02 | Syncing mc_interior.001
+Fra:1 Mem:183.79M (Peak 183.88M) | Time:00:00.02 | Syncing mc_shell.001
+Fra:1 Mem:185.07M (Peak 185.12M) | Time:00:00.03 | Syncing mc_glazing.001
+Fra:1 Mem:186.02M (Peak 186.05M) | Time:00:00.03 | Syncing mc_passenger_lcd.001
+Fra:1 Mem:186.03M (Peak 186.05M) | Time:00:00.03 | Syncing mc_door_l_0_a.001
+Fra:1 Mem:186.06M (Peak 186.06M) | Time:00:00.03 | Syncing mc_door_l_0_a_glass.001
+Fra:1 Mem:186.08M (Peak 186.08M) | Time:00:00.03 | Syncing mc_door_l_0_b.001
+Fra:1 Mem:186.11M (Peak 186.11M) | Time:00:00.03 | Syncing mc_door_l_0_b_glass.001
+Fra:1 Mem:186.12M (Peak 186.12M) | Time:00:00.03 | Syncing mc_door_l_1_a.001
+Fra:1 Mem:186.16M (Peak 186.16M) | Time:00:00.03 | Syncing mc_door_l_1_a_glass.001
+Fra:1 Mem:186.17M (Peak 186.17M) | Time:00:00.03 | Syncing mc_door_l_1_b.001
+Fra:1 Mem:186.20M (Peak 186.20M) | Time:00:00.03 | Syncing mc_door_l_1_b_glass.001
+Fra:1 Mem:186.22M (Peak 186.22M) | Time:00:00.03 | Syncing mc_seats.001
+Fra:1 Mem:186.75M (Peak 186.77M) | Time:00:00.03 | Syncing mc_lights.001
+Fra:1 Mem:186.77M (Peak 186.77M) | Time:00:00.03 | Syncing mc_door_r_0_a.001
+Fra:1 Mem:186.80M (Peak 186.80M) | Time:00:00.03 | Syncing mc_door_r_0_a_glass.001
+Fra:1 Mem:186.82M (Peak 186.82M) | Time:00:00.03 | Syncing mc_door_r_0_b.001
+Fra:1 Mem:186.85M (Peak 186.85M) | Time:00:00.03 | Syncing mc_door_r_0_b_glass.001
+Fra:1 Mem:186.86M (Peak 186.86M) | Time:00:00.03 | Syncing mc_door_r_1_a.001
+Fra:1 Mem:186.89M (Peak 186.89M) | Time:00:00.03 | Syncing mc_door_r_1_a_glass.001
+Fra:1 Mem:186.94M (Peak 186.94M) | Time:00:00.03 | Syncing mc_door_r_1_b.001
+Fra:1 Mem:186.97M (Peak 186.97M) | Time:00:00.03 | Syncing mc_door_r_1_b_glass.001
+Fra:1 Mem:186.99M (Peak 186.99M) | Time:00:00.03 | Syncing mc_headlights.001
+Fra:1 Mem:187.01M (Peak 187.02M) | Time:00:00.03 | Syncing mc_head_number.001
+Fra:1 Mem:187.02M (Peak 187.02M) | Time:00:00.03 | Syncing mc_cab_roof.001
+Fra:1 Mem:187.16M (Peak 187.17M) | Time:00:00.03 | Syncing mc_lcd.001
+Fra:1 Mem:187.18M (Peak 187.18M) | Time:00:00.03 | Syncing mc_cab_glass.001
+Fra:1 Mem:187.19M (Peak 187.19M) | Time:00:00.03 | Syncing bogie_bogie
+Fra:1 Mem:187.27M (Peak 187.27M) | Time:00:00.03 | Syncing bogie_bogie.001
+Fra:1 Mem:187.35M (Peak 187.35M) | Time:00:00.03 | Syncing bogie_bogie.002
+Fra:1 Mem:187.43M (Peak 187.43M) | Time:00:00.03 | Syncing bogie_bogie.003
+Fra:1 Mem:187.50M (Peak 187.50M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.51M (Peak 187.72M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.51M (Peak 187.72M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.52M (Peak 187.72M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.53M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.53M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.54M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.54M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.55M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.55M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.56M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.56M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.56M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.60M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.61M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.61M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.62M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.62M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.63M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.63M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.63M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.64M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.64M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.65M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.65M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.66M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.66M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.67M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.67M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.68M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.68M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.69M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.69M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.70M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.70M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.71M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.71M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.72M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.72M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.73M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.73M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.74M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.74M (Peak 187.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.75M (Peak 187.75M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.75M (Peak 187.75M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.76M (Peak 187.76M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.76M (Peak 187.76M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.77M (Peak 187.77M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.77M (Peak 187.77M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.78M (Peak 187.78M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.78M (Peak 187.78M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.79M (Peak 187.79M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.79M (Peak 187.79M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.80M (Peak 187.80M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.80M (Peak 187.80M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.81M (Peak 187.81M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.81M (Peak 187.81M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.82M (Peak 187.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.82M (Peak 187.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.83M (Peak 187.83M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.83M (Peak 187.83M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.84M (Peak 187.84M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.84M (Peak 187.84M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.85M (Peak 187.85M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.85M (Peak 187.85M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.86M (Peak 187.86M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.86M (Peak 187.86M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.87M (Peak 187.87M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.87M (Peak 187.87M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.87M (Peak 187.87M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.88M (Peak 187.88M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.88M (Peak 187.88M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.89M (Peak 187.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.89M (Peak 187.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.90M (Peak 187.90M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.90M (Peak 187.90M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.91M (Peak 187.91M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.91M (Peak 187.91M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.92M (Peak 187.92M) | Time:00:00.03 | Syncing Studio
+Fra:1 Mem:187.92M (Peak 188.13M) | Time:00:00.03 | Syncing Area
+Fra:1 Mem:187.92M (Peak 188.13M) | Time:00:00.03 | Syncing Area.001
+Fra:1 Mem:187.92M (Peak 188.13M) | Time:00:00.03 | Syncing Area.002
+Fra:1 Mem:187.92M (Peak 188.13M) | Time:00:00.03 | Syncing Area.003
+Fra:1 Mem:187.92M (Peak 188.13M) | Time:00:00.03 | Syncing Camera
+Fra:1 Mem:187.92M (Peak 188.13M) | Time:00:00.03 | Syncing Area.004
+Fra:1 Mem:187.92M (Peak 188.13M) | Time:00:00.03 | Syncing Area.005
+Fra:1 Mem:187.92M (Peak 188.13M) | Time:00:00.03 | Syncing Area.006
+Fra:1 Mem:187.92M (Peak 188.13M) | Time:00:00.03 | Syncing Area.007
+Fra:1 Mem:187.92M (Peak 188.13M) | Time:00:00.03 | Syncing Area.008
+Fra:1 Mem:183.12M (Peak 188.13M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:175.18M (Peak 188.13M) | Time:00:00.25 | Rendering 26 / 64 samples
+Fra:1 Mem:175.18M (Peak 188.13M) | Time:00:00.45 | Rendering 51 / 64 samples
+Fra:1 Mem:175.18M (Peak 188.13M) | Time:00:00.54 | Rendering 64 / 64 samples
+Saved: 'E:\MC 1.20.1 联机用\.minecraft\versions\1.20.4-Fabric\resourcepacks\济南地铁-济阳线-6.1sol\preview\v8_interior.png'
+ Time: 00:00.71 (Saving: 00:00.14)
+
+Fra:1 Mem:174.16M (Peak 174.34M) | Time:00:00.01 | Syncing mc_interior
+Fra:1 Mem:176.33M (Peak 176.42M) | Time:00:00.01 | Syncing mc_shell
+Fra:1 Mem:177.62M (Peak 177.66M) | Time:00:00.01 | Syncing mc_glazing
+Fra:1 Mem:178.56M (Peak 178.60M) | Time:00:00.02 | Syncing mc_passenger_lcd
+Fra:1 Mem:178.58M (Peak 178.60M) | Time:00:00.02 | Syncing mc_door_l_0_a
+Fra:1 Mem:178.61M (Peak 178.61M) | Time:00:00.02 | Syncing mc_door_l_0_a_glass
+Fra:1 Mem:178.62M (Peak 178.62M) | Time:00:00.02 | Syncing mc_door_l_0_b
+Fra:1 Mem:178.87M (Peak 178.87M) | Time:00:00.02 | Syncing mc_door_l_0_b_glass
+Fra:1 Mem:178.89M (Peak 178.89M) | Time:00:00.02 | Syncing mc_door_l_1_a
+Fra:1 Mem:178.92M (Peak 178.92M) | Time:00:00.02 | Syncing mc_door_l_1_a_glass
+Fra:1 Mem:178.93M (Peak 178.93M) | Time:00:00.02 | Syncing mc_door_l_1_b
+Fra:1 Mem:178.96M (Peak 178.96M) | Time:00:00.02 | Syncing mc_door_l_1_b_glass
+Fra:1 Mem:178.98M (Peak 178.98M) | Time:00:00.02 | Syncing mc_seats
+Fra:1 Mem:179.52M (Peak 179.54M) | Time:00:00.02 | Syncing mc_lights
+Fra:1 Mem:179.53M (Peak 179.54M) | Time:00:00.02 | Syncing mc_door_r_0_a
+Fra:1 Mem:179.56M (Peak 179.56M) | Time:00:00.02 | Syncing mc_door_r_0_a_glass
+Fra:1 Mem:179.58M (Peak 179.58M) | Time:00:00.02 | Syncing mc_door_r_0_b
+Fra:1 Mem:179.61M (Peak 179.61M) | Time:00:00.02 | Syncing mc_door_r_0_b_glass
+Fra:1 Mem:179.62M (Peak 179.62M) | Time:00:00.02 | Syncing mc_door_r_1_a
+Fra:1 Mem:179.66M (Peak 179.66M) | Time:00:00.02 | Syncing mc_door_r_1_a_glass
+Fra:1 Mem:179.67M (Peak 179.67M) | Time:00:00.02 | Syncing mc_door_r_1_b
+Fra:1 Mem:179.70M (Peak 179.70M) | Time:00:00.02 | Syncing mc_door_r_1_b_glass
+Fra:1 Mem:179.72M (Peak 179.72M) | Time:00:00.02 | Syncing mc_headlights
+Fra:1 Mem:179.74M (Peak 179.75M) | Time:00:00.02 | Syncing mc_head_number
+Fra:1 Mem:179.75M (Peak 179.75M) | Time:00:00.02 | Syncing mc_cab_roof
+Fra:1 Mem:179.89M (Peak 179.89M) | Time:00:00.02 | Syncing mc_lcd
+Fra:1 Mem:179.91M (Peak 179.91M) | Time:00:00.02 | Syncing mc_cab_glass
+Fra:1 Mem:179.92M (Peak 179.92M) | Time:00:00.02 | Syncing mp_interior
+Fra:1 Mem:181.55M (Peak 181.61M) | Time:00:00.02 | Syncing mp_shell
+Fra:1 Mem:182.08M (Peak 182.10M) | Time:00:00.02 | Syncing mp_glazing
+Fra:1 Mem:182.11M (Peak 182.11M) | Time:00:00.02 | Syncing mp_passenger_lcd
+Fra:1 Mem:182.12M (Peak 182.12M) | Time:00:00.02 | Syncing mp_door_l_0_a
+Fra:1 Mem:182.16M (Peak 182.16M) | Time:00:00.02 | Syncing mp_door_l_0_a_glass
+Fra:1 Mem:182.17M (Peak 182.17M) | Time:00:00.02 | Syncing mp_door_l_0_b
+Fra:1 Mem:182.20M (Peak 182.20M) | Time:00:00.02 | Syncing mp_door_l_0_b_glass
+Fra:1 Mem:182.22M (Peak 182.22M) | Time:00:00.02 | Syncing mp_door_l_1_a
+Fra:1 Mem:182.25M (Peak 182.25M) | Time:00:00.02 | Syncing mp_door_l_1_a_glass
+Fra:1 Mem:182.26M (Peak 182.26M) | Time:00:00.02 | Syncing mp_door_l_1_b
+Fra:1 Mem:182.32M (Peak 182.32M) | Time:00:00.02 | Syncing mp_door_l_1_b_glass
+Fra:1 Mem:182.34M (Peak 182.34M) | Time:00:00.02 | Syncing mp_seats
+Fra:1 Mem:183.00M (Peak 183.02M) | Time:00:00.02 | Syncing mp_lights
+Fra:1 Mem:183.01M (Peak 183.02M) | Time:00:00.02 | Syncing mp_door_r_0_a
+Fra:1 Mem:183.05M (Peak 183.05M) | Time:00:00.02 | Syncing mp_door_r_0_a_glass
+Fra:1 Mem:183.06M (Peak 183.06M) | Time:00:00.02 | Syncing mp_door_r_0_b
+Fra:1 Mem:183.09M (Peak 183.09M) | Time:00:00.02 | Syncing mp_door_r_0_b_glass
+Fra:1 Mem:183.11M (Peak 183.11M) | Time:00:00.02 | Syncing mp_door_r_1_a
+Fra:1 Mem:183.14M (Peak 183.14M) | Time:00:00.02 | Syncing mp_door_r_1_a_glass
+Fra:1 Mem:183.15M (Peak 183.15M) | Time:00:00.02 | Syncing mp_door_r_1_b
+Fra:1 Mem:183.18M (Peak 183.18M) | Time:00:00.02 | Syncing mp_door_r_1_b_glass
+Fra:1 Mem:183.20M (Peak 183.20M) | Time:00:00.02 | Syncing mc_interior.001
+Fra:1 Mem:185.31M (Peak 185.40M) | Time:00:00.02 | Syncing mc_shell.001
+Fra:1 Mem:186.60M (Peak 186.65M) | Time:00:00.02 | Syncing mc_glazing.001
+Fra:1 Mem:187.55M (Peak 187.58M) | Time:00:00.02 | Syncing mc_passenger_lcd.001
+Fra:1 Mem:187.56M (Peak 187.58M) | Time:00:00.02 | Syncing mc_door_l_0_a.001
+Fra:1 Mem:187.59M (Peak 187.59M) | Time:00:00.02 | Syncing mc_door_l_0_a_glass.001
+Fra:1 Mem:187.60M (Peak 187.60M) | Time:00:00.02 | Syncing mc_door_l_0_b.001
+Fra:1 Mem:187.64M (Peak 187.64M) | Time:00:00.02 | Syncing mc_door_l_0_b_glass.001
+Fra:1 Mem:187.65M (Peak 187.65M) | Time:00:00.02 | Syncing mc_door_l_1_a.001
+Fra:1 Mem:187.68M (Peak 187.68M) | Time:00:00.02 | Syncing mc_door_l_1_a_glass.001
+Fra:1 Mem:187.70M (Peak 187.70M) | Time:00:00.02 | Syncing mc_door_l_1_b.001
+Fra:1 Mem:187.73M (Peak 187.73M) | Time:00:00.02 | Syncing mc_door_l_1_b_glass.001
+Fra:1 Mem:187.74M (Peak 187.74M) | Time:00:00.02 | Syncing mc_seats.001
+Fra:1 Mem:188.28M (Peak 188.31M) | Time:00:00.02 | Syncing mc_lights.001
+Fra:1 Mem:188.30M (Peak 188.31M) | Time:00:00.02 | Syncing mc_door_r_0_a.001
+Fra:1 Mem:188.33M (Peak 188.33M) | Time:00:00.02 | Syncing mc_door_r_0_a_glass.001
+Fra:1 Mem:188.34M (Peak 188.34M) | Time:00:00.02 | Syncing mc_door_r_0_b.001
+Fra:1 Mem:188.37M (Peak 188.37M) | Time:00:00.02 | Syncing mc_door_r_0_b_glass.001
+Fra:1 Mem:188.39M (Peak 188.39M) | Time:00:00.02 | Syncing mc_door_r_1_a.001
+Fra:1 Mem:188.42M (Peak 188.42M) | Time:00:00.02 | Syncing mc_door_r_1_a_glass.001
+Fra:1 Mem:188.47M (Peak 188.47M) | Time:00:00.02 | Syncing mc_door_r_1_b.001
+Fra:1 Mem:188.50M (Peak 188.50M) | Time:00:00.02 | Syncing mc_door_r_1_b_glass.001
+Fra:1 Mem:188.51M (Peak 188.51M) | Time:00:00.02 | Syncing mc_headlights.001
+Fra:1 Mem:188.53M (Peak 188.54M) | Time:00:00.02 | Syncing mc_head_number.001
+Fra:1 Mem:188.55M (Peak 188.55M) | Time:00:00.02 | Syncing mc_cab_roof.001
+Fra:1 Mem:188.69M (Peak 188.69M) | Time:00:00.02 | Syncing mc_lcd.001
+Fra:1 Mem:188.70M (Peak 188.70M) | Time:00:00.02 | Syncing mc_cab_glass.001
+Fra:1 Mem:188.72M (Peak 188.72M) | Time:00:00.02 | Syncing bogie_bogie
+Fra:1 Mem:188.80M (Peak 188.80M) | Time:00:00.02 | Syncing bogie_bogie.001
+Fra:1 Mem:188.87M (Peak 188.87M) | Time:00:00.02 | Syncing bogie_bogie.002
+Fra:1 Mem:188.95M (Peak 188.95M) | Time:00:00.02 | Syncing bogie_bogie.003
+Fra:1 Mem:189.03M (Peak 189.03M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.04M (Peak 189.25M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.04M (Peak 189.25M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.05M (Peak 189.25M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.05M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.06M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.06M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.07M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.07M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.08M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.08M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.09M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.09M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.13M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.13M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.14M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.14M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.15M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.15M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.16M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.16M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.17M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.17M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.18M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.18M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.18M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.19M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.19M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.20M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.20M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.21M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.21M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.22M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.22M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.23M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.23M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.24M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.24M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.25M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.25M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.26M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.26M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.27M (Peak 189.27M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.27M (Peak 189.27M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.28M (Peak 189.28M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.28M (Peak 189.28M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.29M (Peak 189.29M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.29M (Peak 189.29M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.30M (Peak 189.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.30M (Peak 189.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.31M (Peak 189.31M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.31M (Peak 189.31M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.32M (Peak 189.32M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.32M (Peak 189.32M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.33M (Peak 189.33M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.33M (Peak 189.33M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.34M (Peak 189.34M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.34M (Peak 189.34M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.35M (Peak 189.35M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.35M (Peak 189.35M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.36M (Peak 189.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.36M (Peak 189.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.37M (Peak 189.37M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.37M (Peak 189.37M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.38M (Peak 189.38M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.38M (Peak 189.38M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.39M (Peak 189.39M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.39M (Peak 189.39M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.40M (Peak 189.40M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.40M (Peak 189.40M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.41M (Peak 189.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.41M (Peak 189.41M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.42M (Peak 189.42M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.42M (Peak 189.42M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.42M (Peak 189.42M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.43M (Peak 189.43M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.43M (Peak 189.43M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.44M (Peak 189.44M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.44M (Peak 189.44M) | Time:00:00.03 | Syncing Studio
+Fra:1 Mem:189.45M (Peak 189.66M) | Time:00:00.03 | Syncing Area
+Fra:1 Mem:189.45M (Peak 189.66M) | Time:00:00.03 | Syncing Area.001
+Fra:1 Mem:189.45M (Peak 189.66M) | Time:00:00.03 | Syncing Area.002
+Fra:1 Mem:189.45M (Peak 189.66M) | Time:00:00.03 | Syncing Area.003
+Fra:1 Mem:189.45M (Peak 189.66M) | Time:00:00.03 | Syncing Camera
+Fra:1 Mem:189.45M (Peak 189.66M) | Time:00:00.03 | Syncing Area.004
+Fra:1 Mem:189.45M (Peak 189.66M) | Time:00:00.03 | Syncing Area.005
+Fra:1 Mem:189.45M (Peak 189.66M) | Time:00:00.03 | Syncing Area.006
+Fra:1 Mem:189.45M (Peak 189.66M) | Time:00:00.03 | Syncing Area.007
+Fra:1 Mem:189.45M (Peak 189.66M) | Time:00:00.03 | Syncing Area.008
+Fra:1 Mem:184.65M (Peak 189.66M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:176.70M (Peak 189.66M) | Time:00:00.22 | Rendering 26 / 64 samples
+Fra:1 Mem:176.70M (Peak 189.66M) | Time:00:00.39 | Rendering 51 / 64 samples
+Fra:1 Mem:176.70M (Peak 189.66M) | Time:00:00.47 | Rendering 64 / 64 samples
+Saved: 'E:\MC 1.20.1 联机用\.minecraft\versions\1.20.4-Fabric\resourcepacks\济南地铁-济阳线-6.1sol\preview\v8_gangway.png'
+ Time: 00:00.62 (Saving: 00:00.12)
+
+Fra:1 Mem:171.72M (Peak 171.89M) | Time:00:00.01 | Syncing mc_interior
+Fra:1 Mem:173.89M (Peak 173.98M) | Time:00:00.02 | Syncing mc_shell
+Fra:1 Mem:175.18M (Peak 175.22M) | Time:00:00.02 | Syncing mc_glazing
+Fra:1 Mem:176.12M (Peak 176.16M) | Time:00:00.02 | Syncing mc_passenger_lcd
+Fra:1 Mem:176.14M (Peak 176.16M) | Time:00:00.02 | Syncing mc_door_l_0_a
+Fra:1 Mem:176.17M (Peak 176.17M) | Time:00:00.02 | Syncing mc_door_l_0_a_glass
+Fra:1 Mem:176.18M (Peak 176.18M) | Time:00:00.02 | Syncing mc_door_l_0_b
+Fra:1 Mem:176.43M (Peak 176.43M) | Time:00:00.02 | Syncing mc_door_l_0_b_glass
+Fra:1 Mem:176.45M (Peak 176.45M) | Time:00:00.02 | Syncing mc_door_l_1_a
+Fra:1 Mem:176.48M (Peak 176.48M) | Time:00:00.02 | Syncing mc_door_l_1_a_glass
+Fra:1 Mem:176.49M (Peak 176.49M) | Time:00:00.02 | Syncing mc_door_l_1_b
+Fra:1 Mem:176.52M (Peak 176.52M) | Time:00:00.02 | Syncing mc_door_l_1_b_glass
+Fra:1 Mem:176.54M (Peak 176.54M) | Time:00:00.02 | Syncing mc_seats
+Fra:1 Mem:177.08M (Peak 177.09M) | Time:00:00.02 | Syncing mc_lights
+Fra:1 Mem:177.09M (Peak 177.09M) | Time:00:00.02 | Syncing mc_door_r_0_a
+Fra:1 Mem:177.12M (Peak 177.12M) | Time:00:00.02 | Syncing mc_door_r_0_a_glass
+Fra:1 Mem:177.14M (Peak 177.14M) | Time:00:00.02 | Syncing mc_door_r_0_b
+Fra:1 Mem:177.17M (Peak 177.17M) | Time:00:00.02 | Syncing mc_door_r_0_b_glass
+Fra:1 Mem:177.18M (Peak 177.18M) | Time:00:00.02 | Syncing mc_door_r_1_a
+Fra:1 Mem:177.21M (Peak 177.21M) | Time:00:00.02 | Syncing mc_door_r_1_a_glass
+Fra:1 Mem:177.23M (Peak 177.23M) | Time:00:00.02 | Syncing mc_door_r_1_b
+Fra:1 Mem:177.26M (Peak 177.26M) | Time:00:00.02 | Syncing mc_door_r_1_b_glass
+Fra:1 Mem:177.27M (Peak 177.27M) | Time:00:00.02 | Syncing mc_headlights
+Fra:1 Mem:177.30M (Peak 177.30M) | Time:00:00.02 | Syncing mc_head_number
+Fra:1 Mem:177.31M (Peak 177.31M) | Time:00:00.02 | Syncing mc_cab_roof
+Fra:1 Mem:177.45M (Peak 177.46M) | Time:00:00.02 | Syncing mc_lcd
+Fra:1 Mem:177.47M (Peak 177.47M) | Time:00:00.02 | Syncing mc_cab_glass
+Fra:1 Mem:177.48M (Peak 177.48M) | Time:00:00.02 | Syncing mp_interior
+Fra:1 Mem:179.11M (Peak 179.17M) | Time:00:00.03 | Syncing mp_shell
+Fra:1 Mem:179.64M (Peak 179.66M) | Time:00:00.03 | Syncing mp_glazing
+Fra:1 Mem:179.67M (Peak 179.67M) | Time:00:00.03 | Syncing mp_passenger_lcd
+Fra:1 Mem:179.68M (Peak 179.68M) | Time:00:00.03 | Syncing mp_door_l_0_a
+Fra:1 Mem:179.71M (Peak 179.71M) | Time:00:00.03 | Syncing mp_door_l_0_a_glass
+Fra:1 Mem:179.73M (Peak 179.73M) | Time:00:00.03 | Syncing mp_door_l_0_b
+Fra:1 Mem:179.76M (Peak 179.76M) | Time:00:00.03 | Syncing mp_door_l_0_b_glass
+Fra:1 Mem:179.77M (Peak 179.77M) | Time:00:00.03 | Syncing mp_door_l_1_a
+Fra:1 Mem:179.81M (Peak 179.81M) | Time:00:00.03 | Syncing mp_door_l_1_a_glass
+Fra:1 Mem:179.82M (Peak 179.82M) | Time:00:00.03 | Syncing mp_door_l_1_b
+Fra:1 Mem:179.88M (Peak 179.88M) | Time:00:00.03 | Syncing mp_door_l_1_b_glass
+Fra:1 Mem:179.90M (Peak 179.90M) | Time:00:00.03 | Syncing mp_seats
+Fra:1 Mem:180.56M (Peak 180.58M) | Time:00:00.03 | Syncing mp_lights
+Fra:1 Mem:180.57M (Peak 180.58M) | Time:00:00.03 | Syncing mp_door_r_0_a
+Fra:1 Mem:180.60M (Peak 180.60M) | Time:00:00.03 | Syncing mp_door_r_0_a_glass
+Fra:1 Mem:180.62M (Peak 180.62M) | Time:00:00.03 | Syncing mp_door_r_0_b
+Fra:1 Mem:180.65M (Peak 180.65M) | Time:00:00.03 | Syncing mp_door_r_0_b_glass
+Fra:1 Mem:180.66M (Peak 180.66M) | Time:00:00.03 | Syncing mp_door_r_1_a
+Fra:1 Mem:180.70M (Peak 180.70M) | Time:00:00.03 | Syncing mp_door_r_1_a_glass
+Fra:1 Mem:180.71M (Peak 180.71M) | Time:00:00.03 | Syncing mp_door_r_1_b
+Fra:1 Mem:180.74M (Peak 180.74M) | Time:00:00.03 | Syncing mp_door_r_1_b_glass
+Fra:1 Mem:180.76M (Peak 180.76M) | Time:00:00.03 | Syncing mc_interior.001
+Fra:1 Mem:182.87M (Peak 182.96M) | Time:00:00.03 | Syncing mc_shell.001
+Fra:1 Mem:184.16M (Peak 184.20M) | Time:00:00.03 | Syncing mc_glazing.001
+Fra:1 Mem:185.10M (Peak 185.14M) | Time:00:00.03 | Syncing mc_passenger_lcd.001
+Fra:1 Mem:185.12M (Peak 185.14M) | Time:00:00.03 | Syncing mc_door_l_0_a.001
+Fra:1 Mem:185.15M (Peak 185.15M) | Time:00:00.03 | Syncing mc_door_l_0_a_glass.001
+Fra:1 Mem:185.16M (Peak 185.16M) | Time:00:00.03 | Syncing mc_door_l_0_b.001
+Fra:1 Mem:185.19M (Peak 185.19M) | Time:00:00.03 | Syncing mc_door_l_0_b_glass.001
+Fra:1 Mem:185.21M (Peak 185.21M) | Time:00:00.03 | Syncing mc_door_l_1_a.001
+Fra:1 Mem:185.24M (Peak 185.24M) | Time:00:00.03 | Syncing mc_door_l_1_a_glass.001
+Fra:1 Mem:185.25M (Peak 185.25M) | Time:00:00.03 | Syncing mc_door_l_1_b.001
+Fra:1 Mem:185.29M (Peak 185.29M) | Time:00:00.03 | Syncing mc_door_l_1_b_glass.001
+Fra:1 Mem:185.30M (Peak 185.30M) | Time:00:00.03 | Syncing mc_seats.001
+Fra:1 Mem:185.84M (Peak 185.87M) | Time:00:00.03 | Syncing mc_lights.001
+Fra:1 Mem:185.85M (Peak 185.87M) | Time:00:00.03 | Syncing mc_door_r_0_a.001
+Fra:1 Mem:185.89M (Peak 185.89M) | Time:00:00.03 | Syncing mc_door_r_0_a_glass.001
+Fra:1 Mem:185.90M (Peak 185.90M) | Time:00:00.03 | Syncing mc_door_r_0_b.001
+Fra:1 Mem:185.93M (Peak 185.93M) | Time:00:00.03 | Syncing mc_door_r_0_b_glass.001
+Fra:1 Mem:185.95M (Peak 185.95M) | Time:00:00.03 | Syncing mc_door_r_1_a.001
+Fra:1 Mem:185.98M (Peak 185.98M) | Time:00:00.03 | Syncing mc_door_r_1_a_glass.001
+Fra:1 Mem:186.02M (Peak 186.02M) | Time:00:00.03 | Syncing mc_door_r_1_b.001
+Fra:1 Mem:186.06M (Peak 186.06M) | Time:00:00.03 | Syncing mc_door_r_1_b_glass.001
+Fra:1 Mem:186.07M (Peak 186.07M) | Time:00:00.03 | Syncing mc_headlights.001
+Fra:1 Mem:186.09M (Peak 186.10M) | Time:00:00.03 | Syncing mc_head_number.001
+Fra:1 Mem:186.11M (Peak 186.11M) | Time:00:00.03 | Syncing mc_cab_roof.001
+Fra:1 Mem:186.25M (Peak 186.25M) | Time:00:00.03 | Syncing mc_lcd.001
+Fra:1 Mem:186.26M (Peak 186.26M) | Time:00:00.03 | Syncing mc_cab_glass.001
+Fra:1 Mem:186.28M (Peak 186.28M) | Time:00:00.03 | Syncing bogie_bogie
+Fra:1 Mem:186.35M (Peak 186.35M) | Time:00:00.03 | Syncing bogie_bogie.001
+Fra:1 Mem:186.43M (Peak 186.43M) | Time:00:00.03 | Syncing bogie_bogie.002
+Fra:1 Mem:186.51M (Peak 186.51M) | Time:00:00.03 | Syncing bogie_bogie.003
+Fra:1 Mem:186.59M (Peak 186.59M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.59M (Peak 186.80M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.60M (Peak 186.80M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.60M (Peak 186.80M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.61M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.62M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.62M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.63M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.63M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.63M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.64M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.64M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.65M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.69M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.69M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.70M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.70M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.70M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.71M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.71M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.72M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.72M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.73M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.73M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.74M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.74M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.75M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.75M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.76M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.76M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.77M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.77M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.78M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.78M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.79M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.79M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.80M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.80M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.81M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.81M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.82M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.82M (Peak 186.82M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.83M (Peak 186.83M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.83M (Peak 186.83M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.84M (Peak 186.84M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.84M (Peak 186.84M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.84M (Peak 186.84M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.85M (Peak 186.85M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.85M (Peak 186.85M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.86M (Peak 186.86M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.87M (Peak 186.87M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.87M (Peak 186.87M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.88M (Peak 186.88M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.88M (Peak 186.88M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.89M (Peak 186.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.89M (Peak 186.89M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.90M (Peak 186.90M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.90M (Peak 186.90M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.91M (Peak 186.91M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.91M (Peak 186.91M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.92M (Peak 186.92M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.92M (Peak 186.92M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.93M (Peak 186.93M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.93M (Peak 186.93M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.93M (Peak 186.93M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.94M (Peak 186.94M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.94M (Peak 186.94M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.95M (Peak 186.95M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.95M (Peak 186.95M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.96M (Peak 186.96M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.96M (Peak 186.96M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.97M (Peak 186.97M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.97M (Peak 186.97M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.98M (Peak 186.98M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.98M (Peak 186.98M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.99M (Peak 186.99M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.99M (Peak 186.99M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:187.00M (Peak 187.00M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:187.00M (Peak 187.00M) | Time:00:00.03 | Syncing Studio
+Fra:1 Mem:187.01M (Peak 187.22M) | Time:00:00.03 | Syncing Area
+Fra:1 Mem:187.01M (Peak 187.22M) | Time:00:00.03 | Syncing Area.001
+Fra:1 Mem:187.01M (Peak 187.22M) | Time:00:00.03 | Syncing Area.002
+Fra:1 Mem:187.01M (Peak 187.22M) | Time:00:00.03 | Syncing Area.003
+Fra:1 Mem:187.01M (Peak 187.22M) | Time:00:00.03 | Syncing Camera
+Fra:1 Mem:187.01M (Peak 187.22M) | Time:00:00.03 | Syncing Area.004
+Fra:1 Mem:187.01M (Peak 187.22M) | Time:00:00.03 | Syncing Area.005
+Fra:1 Mem:187.01M (Peak 187.22M) | Time:00:00.03 | Syncing Area.006
+Fra:1 Mem:187.01M (Peak 187.22M) | Time:00:00.03 | Syncing Area.007
+Fra:1 Mem:187.01M (Peak 187.22M) | Time:00:00.03 | Syncing Area.008
+Fra:1 Mem:182.21M (Peak 187.22M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:174.26M (Peak 187.22M) | Time:00:00.21 | Rendering 26 / 64 samples
+Fra:1 Mem:174.26M (Peak 187.22M) | Time:00:00.35 | Rendering 51 / 64 samples
+Fra:1 Mem:174.26M (Peak 187.22M) | Time:00:00.41 | Rendering 64 / 64 samples
+Saved: 'E:\MC 1.20.1 联机用\.minecraft\versions\1.20.4-Fabric\resourcepacks\济南地铁-济阳线-6.1sol\preview\v8_door_and_seats.png'
+ Time: 00:00.54 (Saving: 00:00.11)
+
+Fra:1 Mem:171.26M (Peak 171.44M) | Time:00:00.01 | Syncing mc_interior
+Fra:1 Mem:173.43M (Peak 173.52M) | Time:00:00.01 | Syncing mc_shell
+Fra:1 Mem:174.72M (Peak 174.76M) | Time:00:00.01 | Syncing mc_glazing
+Fra:1 Mem:175.66M (Peak 175.70M) | Time:00:00.02 | Syncing mc_passenger_lcd
+Fra:1 Mem:175.68M (Peak 175.70M) | Time:00:00.02 | Syncing mc_door_l_0_a
+Fra:1 Mem:175.71M (Peak 175.71M) | Time:00:00.02 | Syncing mc_door_l_0_a_glass
+Fra:1 Mem:175.72M (Peak 175.72M) | Time:00:00.02 | Syncing mc_door_l_0_b
+Fra:1 Mem:175.97M (Peak 175.97M) | Time:00:00.02 | Syncing mc_door_l_0_b_glass
+Fra:1 Mem:175.99M (Peak 175.99M) | Time:00:00.02 | Syncing mc_door_l_1_a
+Fra:1 Mem:176.02M (Peak 176.02M) | Time:00:00.02 | Syncing mc_door_l_1_a_glass
+Fra:1 Mem:176.03M (Peak 176.03M) | Time:00:00.02 | Syncing mc_door_l_1_b
+Fra:1 Mem:176.07M (Peak 176.07M) | Time:00:00.02 | Syncing mc_door_l_1_b_glass
+Fra:1 Mem:176.08M (Peak 176.08M) | Time:00:00.02 | Syncing mc_seats
+Fra:1 Mem:176.62M (Peak 176.64M) | Time:00:00.02 | Syncing mc_lights
+Fra:1 Mem:176.63M (Peak 176.64M) | Time:00:00.02 | Syncing mc_door_r_0_a
+Fra:1 Mem:176.67M (Peak 176.67M) | Time:00:00.02 | Syncing mc_door_r_0_a_glass
+Fra:1 Mem:176.68M (Peak 176.68M) | Time:00:00.02 | Syncing mc_door_r_0_b
+Fra:1 Mem:176.71M (Peak 176.71M) | Time:00:00.02 | Syncing mc_door_r_0_b_glass
+Fra:1 Mem:176.73M (Peak 176.73M) | Time:00:00.02 | Syncing mc_door_r_1_a
+Fra:1 Mem:176.76M (Peak 176.76M) | Time:00:00.02 | Syncing mc_door_r_1_a_glass
+Fra:1 Mem:176.77M (Peak 176.77M) | Time:00:00.02 | Syncing mc_door_r_1_b
+Fra:1 Mem:176.80M (Peak 176.80M) | Time:00:00.02 | Syncing mc_door_r_1_b_glass
+Fra:1 Mem:176.82M (Peak 176.82M) | Time:00:00.02 | Syncing mc_headlights
+Fra:1 Mem:176.84M (Peak 176.85M) | Time:00:00.02 | Syncing mc_head_number
+Fra:1 Mem:176.86M (Peak 176.86M) | Time:00:00.02 | Syncing mc_cab_roof
+Fra:1 Mem:177.00M (Peak 177.00M) | Time:00:00.02 | Syncing mc_lcd
+Fra:1 Mem:177.01M (Peak 177.01M) | Time:00:00.02 | Syncing mc_cab_glass
+Fra:1 Mem:177.02M (Peak 177.02M) | Time:00:00.02 | Syncing mp_interior
+Fra:1 Mem:178.65M (Peak 178.72M) | Time:00:00.02 | Syncing mp_shell
+Fra:1 Mem:179.18M (Peak 179.31M) | Time:00:00.02 | Syncing mp_glazing
+Fra:1 Mem:179.21M (Peak 179.31M) | Time:00:00.02 | Syncing mp_passenger_lcd
+Fra:1 Mem:179.22M (Peak 179.31M) | Time:00:00.02 | Syncing mp_door_l_0_a
+Fra:1 Mem:179.26M (Peak 179.31M) | Time:00:00.02 | Syncing mp_door_l_0_a_glass
+Fra:1 Mem:179.27M (Peak 179.31M) | Time:00:00.02 | Syncing mp_door_l_0_b
+Fra:1 Mem:179.30M (Peak 179.31M) | Time:00:00.02 | Syncing mp_door_l_0_b_glass
+Fra:1 Mem:179.32M (Peak 179.32M) | Time:00:00.02 | Syncing mp_door_l_1_a
+Fra:1 Mem:179.35M (Peak 179.35M) | Time:00:00.02 | Syncing mp_door_l_1_a_glass
+Fra:1 Mem:179.36M (Peak 179.36M) | Time:00:00.02 | Syncing mp_door_l_1_b
+Fra:1 Mem:179.43M (Peak 179.43M) | Time:00:00.02 | Syncing mp_door_l_1_b_glass
+Fra:1 Mem:179.44M (Peak 179.44M) | Time:00:00.02 | Syncing mp_seats
+Fra:1 Mem:180.10M (Peak 180.12M) | Time:00:00.02 | Syncing mp_lights
+Fra:1 Mem:180.12M (Peak 180.12M) | Time:00:00.02 | Syncing mp_door_r_0_a
+Fra:1 Mem:180.15M (Peak 180.15M) | Time:00:00.02 | Syncing mp_door_r_0_a_glass
+Fra:1 Mem:180.16M (Peak 180.16M) | Time:00:00.02 | Syncing mp_door_r_0_b
+Fra:1 Mem:180.19M (Peak 180.19M) | Time:00:00.02 | Syncing mp_door_r_0_b_glass
+Fra:1 Mem:180.21M (Peak 180.21M) | Time:00:00.02 | Syncing mp_door_r_1_a
+Fra:1 Mem:180.24M (Peak 180.24M) | Time:00:00.02 | Syncing mp_door_r_1_a_glass
+Fra:1 Mem:180.25M (Peak 180.25M) | Time:00:00.02 | Syncing mp_door_r_1_b
+Fra:1 Mem:180.28M (Peak 180.28M) | Time:00:00.02 | Syncing mp_door_r_1_b_glass
+Fra:1 Mem:180.30M (Peak 180.30M) | Time:00:00.02 | Syncing mc_interior.001
+Fra:1 Mem:182.41M (Peak 182.50M) | Time:00:00.02 | Syncing mc_shell.001
+Fra:1 Mem:183.70M (Peak 183.75M) | Time:00:00.03 | Syncing mc_glazing.001
+Fra:1 Mem:184.65M (Peak 184.68M) | Time:00:00.03 | Syncing mc_passenger_lcd.001
+Fra:1 Mem:184.66M (Peak 184.68M) | Time:00:00.03 | Syncing mc_door_l_0_a.001
+Fra:1 Mem:184.69M (Peak 184.69M) | Time:00:00.03 | Syncing mc_door_l_0_a_glass.001
+Fra:1 Mem:184.71M (Peak 184.71M) | Time:00:00.03 | Syncing mc_door_l_0_b.001
+Fra:1 Mem:184.74M (Peak 184.74M) | Time:00:00.03 | Syncing mc_door_l_0_b_glass.001
+Fra:1 Mem:184.75M (Peak 184.75M) | Time:00:00.03 | Syncing mc_door_l_1_a.001
+Fra:1 Mem:184.78M (Peak 184.78M) | Time:00:00.03 | Syncing mc_door_l_1_a_glass.001
+Fra:1 Mem:184.80M (Peak 184.80M) | Time:00:00.03 | Syncing mc_door_l_1_b.001
+Fra:1 Mem:184.83M (Peak 184.83M) | Time:00:00.03 | Syncing mc_door_l_1_b_glass.001
+Fra:1 Mem:184.84M (Peak 184.84M) | Time:00:00.03 | Syncing mc_seats.001
+Fra:1 Mem:185.38M (Peak 185.40M) | Time:00:00.03 | Syncing mc_lights.001
+Fra:1 Mem:185.40M (Peak 185.40M) | Time:00:00.03 | Syncing mc_door_r_0_a.001
+Fra:1 Mem:185.43M (Peak 185.43M) | Time:00:00.03 | Syncing mc_door_r_0_a_glass.001
+Fra:1 Mem:185.44M (Peak 185.44M) | Time:00:00.03 | Syncing mc_door_r_0_b.001
+Fra:1 Mem:185.48M (Peak 185.48M) | Time:00:00.03 | Syncing mc_door_r_0_b_glass.001
+Fra:1 Mem:185.49M (Peak 185.49M) | Time:00:00.03 | Syncing mc_door_r_1_a.001
+Fra:1 Mem:185.52M (Peak 185.52M) | Time:00:00.03 | Syncing mc_door_r_1_a_glass.001
+Fra:1 Mem:185.57M (Peak 185.57M) | Time:00:00.03 | Syncing mc_door_r_1_b.001
+Fra:1 Mem:185.60M (Peak 185.60M) | Time:00:00.03 | Syncing mc_door_r_1_b_glass.001
+Fra:1 Mem:185.61M (Peak 185.61M) | Time:00:00.03 | Syncing mc_headlights.001
+Fra:1 Mem:185.63M (Peak 185.64M) | Time:00:00.03 | Syncing mc_head_number.001
+Fra:1 Mem:185.65M (Peak 185.65M) | Time:00:00.03 | Syncing mc_cab_roof.001
+Fra:1 Mem:185.79M (Peak 185.79M) | Time:00:00.03 | Syncing mc_lcd.001
+Fra:1 Mem:185.81M (Peak 185.81M) | Time:00:00.03 | Syncing mc_cab_glass.001
+Fra:1 Mem:185.82M (Peak 185.82M) | Time:00:00.03 | Syncing bogie_bogie
+Fra:1 Mem:185.90M (Peak 185.90M) | Time:00:00.03 | Syncing bogie_bogie.001
+Fra:1 Mem:185.97M (Peak 185.97M) | Time:00:00.03 | Syncing bogie_bogie.002
+Fra:1 Mem:186.05M (Peak 186.05M) | Time:00:00.03 | Syncing bogie_bogie.003
+Fra:1 Mem:186.13M (Peak 186.13M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.14M (Peak 186.35M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.14M (Peak 186.35M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.15M (Peak 186.35M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.15M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.16M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.16M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.17M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.17M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.18M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.18M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.19M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.19M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.23M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.23M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.24M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.24M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.25M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.25M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.26M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.26M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.27M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.27M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.28M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.28M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.29M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.29M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.30M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.30M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.30M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.31M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.31M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.32M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.32M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.33M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.33M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.34M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.34M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.35M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.35M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.36M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.36M (Peak 186.36M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.37M (Peak 186.37M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.37M (Peak 186.37M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.38M (Peak 186.38M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.38M (Peak 186.38M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.39M (Peak 186.39M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.39M (Peak 186.39M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.40M (Peak 186.40M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.40M (Peak 186.40M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.41M (Peak 186.41M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.41M (Peak 186.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.42M (Peak 186.42M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.42M (Peak 186.42M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.43M (Peak 186.43M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.43M (Peak 186.43M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.44M (Peak 186.44M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.44M (Peak 186.44M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.45M (Peak 186.45M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.45M (Peak 186.45M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.46M (Peak 186.46M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.46M (Peak 186.46M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.47M (Peak 186.47M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.47M (Peak 186.47M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.48M (Peak 186.48M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.48M (Peak 186.48M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.49M (Peak 186.49M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.49M (Peak 186.49M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.50M (Peak 186.50M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.50M (Peak 186.50M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.51M (Peak 186.51M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.51M (Peak 186.51M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.52M (Peak 186.52M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.52M (Peak 186.52M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.53M (Peak 186.53M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.53M (Peak 186.53M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.54M (Peak 186.54M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:186.54M (Peak 186.54M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:186.54M (Peak 186.54M) | Time:00:00.03 | Syncing Studio
+Fra:1 Mem:186.55M (Peak 186.76M) | Time:00:00.03 | Syncing Area
+Fra:1 Mem:186.55M (Peak 186.76M) | Time:00:00.03 | Syncing Area.001
+Fra:1 Mem:186.55M (Peak 186.76M) | Time:00:00.03 | Syncing Area.002
+Fra:1 Mem:186.55M (Peak 186.76M) | Time:00:00.03 | Syncing Area.003
+Fra:1 Mem:186.55M (Peak 186.76M) | Time:00:00.03 | Syncing Camera
+Fra:1 Mem:186.55M (Peak 186.76M) | Time:00:00.03 | Syncing Area.004
+Fra:1 Mem:186.55M (Peak 186.76M) | Time:00:00.03 | Syncing Area.005
+Fra:1 Mem:186.55M (Peak 186.76M) | Time:00:00.03 | Syncing Area.006
+Fra:1 Mem:186.55M (Peak 186.76M) | Time:00:00.03 | Syncing Area.007
+Fra:1 Mem:186.55M (Peak 186.76M) | Time:00:00.03 | Syncing Area.008
+Fra:1 Mem:181.75M (Peak 186.76M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:173.81M (Peak 186.76M) | Time:00:00.23 | Rendering 26 / 64 samples
+Fra:1 Mem:173.81M (Peak 186.76M) | Time:00:00.40 | Rendering 51 / 64 samples
+Fra:1 Mem:173.81M (Peak 186.76M) | Time:00:00.49 | Rendering 64 / 64 samples
+Saved: 'E:\MC 1.20.1 联机用\.minecraft\versions\1.20.4-Fabric\resourcepacks\济南地铁-济阳线-6.1sol\preview\v8_middle_seats.png'
+ Time: 00:00.62 (Saving: 00:00.11)
+
+Fra:1 Mem:173.55M (Peak 173.73M) | Time:00:00.01 | Syncing mc_interior
+Fra:1 Mem:175.72M (Peak 175.81M) | Time:00:00.01 | Syncing mc_shell
+Fra:1 Mem:177.01M (Peak 177.05M) | Time:00:00.02 | Syncing mc_glazing
+Fra:1 Mem:177.95M (Peak 177.95M) | Time:00:00.02 | Syncing mc_passenger_lcd
+Fra:1 Mem:177.97M (Peak 177.97M) | Time:00:00.02 | Syncing mc_door_l_0_a
+Fra:1 Mem:178.00M (Peak 178.00M) | Time:00:00.02 | Syncing mc_door_l_0_a_glass
+Fra:1 Mem:178.01M (Peak 178.01M) | Time:00:00.02 | Syncing mc_door_l_0_b
+Fra:1 Mem:178.26M (Peak 178.26M) | Time:00:00.02 | Syncing mc_door_l_0_b_glass
+Fra:1 Mem:178.28M (Peak 178.28M) | Time:00:00.02 | Syncing mc_door_l_1_a
+Fra:1 Mem:178.31M (Peak 178.31M) | Time:00:00.02 | Syncing mc_door_l_1_a_glass
+Fra:1 Mem:178.32M (Peak 178.32M) | Time:00:00.02 | Syncing mc_door_l_1_b
+Fra:1 Mem:178.35M (Peak 178.35M) | Time:00:00.02 | Syncing mc_door_l_1_b_glass
+Fra:1 Mem:178.37M (Peak 178.37M) | Time:00:00.02 | Syncing mc_seats
+Fra:1 Mem:178.91M (Peak 178.92M) | Time:00:00.02 | Syncing mc_lights
+Fra:1 Mem:178.92M (Peak 178.92M) | Time:00:00.02 | Syncing mc_door_r_0_a
+Fra:1 Mem:178.95M (Peak 178.95M) | Time:00:00.02 | Syncing mc_door_r_0_a_glass
+Fra:1 Mem:178.97M (Peak 178.97M) | Time:00:00.02 | Syncing mc_door_r_0_b
+Fra:1 Mem:179.00M (Peak 179.00M) | Time:00:00.02 | Syncing mc_door_r_0_b_glass
+Fra:1 Mem:179.01M (Peak 179.01M) | Time:00:00.02 | Syncing mc_door_r_1_a
+Fra:1 Mem:179.05M (Peak 179.05M) | Time:00:00.02 | Syncing mc_door_r_1_a_glass
+Fra:1 Mem:179.06M (Peak 179.06M) | Time:00:00.02 | Syncing mc_door_r_1_b
+Fra:1 Mem:179.09M (Peak 179.09M) | Time:00:00.02 | Syncing mc_door_r_1_b_glass
+Fra:1 Mem:179.11M (Peak 179.11M) | Time:00:00.02 | Syncing mc_headlights
+Fra:1 Mem:179.13M (Peak 179.14M) | Time:00:00.02 | Syncing mc_head_number
+Fra:1 Mem:179.14M (Peak 179.14M) | Time:00:00.02 | Syncing mc_cab_roof
+Fra:1 Mem:179.28M (Peak 179.29M) | Time:00:00.02 | Syncing mc_lcd
+Fra:1 Mem:179.30M (Peak 179.30M) | Time:00:00.02 | Syncing mc_cab_glass
+Fra:1 Mem:179.31M (Peak 179.31M) | Time:00:00.02 | Syncing mp_interior
+Fra:1 Mem:180.94M (Peak 181.00M) | Time:00:00.02 | Syncing mp_shell
+Fra:1 Mem:181.47M (Peak 181.49M) | Time:00:00.02 | Syncing mp_glazing
+Fra:1 Mem:181.50M (Peak 181.50M) | Time:00:00.02 | Syncing mp_passenger_lcd
+Fra:1 Mem:181.51M (Peak 181.51M) | Time:00:00.02 | Syncing mp_door_l_0_a
+Fra:1 Mem:181.55M (Peak 181.55M) | Time:00:00.02 | Syncing mp_door_l_0_a_glass
+Fra:1 Mem:181.56M (Peak 181.56M) | Time:00:00.02 | Syncing mp_door_l_0_b
+Fra:1 Mem:181.59M (Peak 181.59M) | Time:00:00.02 | Syncing mp_door_l_0_b_glass
+Fra:1 Mem:181.61M (Peak 181.61M) | Time:00:00.02 | Syncing mp_door_l_1_a
+Fra:1 Mem:181.64M (Peak 181.64M) | Time:00:00.02 | Syncing mp_door_l_1_a_glass
+Fra:1 Mem:181.65M (Peak 181.65M) | Time:00:00.02 | Syncing mp_door_l_1_b
+Fra:1 Mem:181.71M (Peak 181.71M) | Time:00:00.02 | Syncing mp_door_l_1_b_glass
+Fra:1 Mem:181.73M (Peak 181.73M) | Time:00:00.02 | Syncing mp_seats
+Fra:1 Mem:182.39M (Peak 182.41M) | Time:00:00.02 | Syncing mp_lights
+Fra:1 Mem:182.40M (Peak 182.41M) | Time:00:00.02 | Syncing mp_door_r_0_a
+Fra:1 Mem:182.44M (Peak 182.44M) | Time:00:00.02 | Syncing mp_door_r_0_a_glass
+Fra:1 Mem:182.45M (Peak 182.45M) | Time:00:00.02 | Syncing mp_door_r_0_b
+Fra:1 Mem:182.48M (Peak 182.48M) | Time:00:00.02 | Syncing mp_door_r_0_b_glass
+Fra:1 Mem:182.50M (Peak 182.50M) | Time:00:00.02 | Syncing mp_door_r_1_a
+Fra:1 Mem:182.53M (Peak 182.53M) | Time:00:00.02 | Syncing mp_door_r_1_a_glass
+Fra:1 Mem:182.54M (Peak 182.54M) | Time:00:00.02 | Syncing mp_door_r_1_b
+Fra:1 Mem:182.57M (Peak 182.57M) | Time:00:00.02 | Syncing mp_door_r_1_b_glass
+Fra:1 Mem:182.59M (Peak 182.59M) | Time:00:00.02 | Syncing mc_interior.001
+Fra:1 Mem:184.70M (Peak 184.79M) | Time:00:00.02 | Syncing mc_shell.001
+Fra:1 Mem:185.99M (Peak 186.04M) | Time:00:00.03 | Syncing mc_glazing.001
+Fra:1 Mem:186.94M (Peak 186.97M) | Time:00:00.03 | Syncing mc_passenger_lcd.001
+Fra:1 Mem:186.95M (Peak 186.97M) | Time:00:00.03 | Syncing mc_door_l_0_a.001
+Fra:1 Mem:186.98M (Peak 186.98M) | Time:00:00.03 | Syncing mc_door_l_0_a_glass.001
+Fra:1 Mem:186.99M (Peak 186.99M) | Time:00:00.03 | Syncing mc_door_l_0_b.001
+Fra:1 Mem:187.03M (Peak 187.03M) | Time:00:00.03 | Syncing mc_door_l_0_b_glass.001
+Fra:1 Mem:187.04M (Peak 187.04M) | Time:00:00.03 | Syncing mc_door_l_1_a.001
+Fra:1 Mem:187.07M (Peak 187.07M) | Time:00:00.03 | Syncing mc_door_l_1_a_glass.001
+Fra:1 Mem:187.09M (Peak 187.09M) | Time:00:00.03 | Syncing mc_door_l_1_b.001
+Fra:1 Mem:187.12M (Peak 187.12M) | Time:00:00.03 | Syncing mc_door_l_1_b_glass.001
+Fra:1 Mem:187.13M (Peak 187.13M) | Time:00:00.03 | Syncing mc_seats.001
+Fra:1 Mem:187.67M (Peak 187.70M) | Time:00:00.03 | Syncing mc_lights.001
+Fra:1 Mem:187.69M (Peak 187.70M) | Time:00:00.03 | Syncing mc_door_r_0_a.001
+Fra:1 Mem:187.72M (Peak 187.72M) | Time:00:00.03 | Syncing mc_door_r_0_a_glass.001
+Fra:1 Mem:187.73M (Peak 187.73M) | Time:00:00.03 | Syncing mc_door_r_0_b.001
+Fra:1 Mem:187.76M (Peak 187.76M) | Time:00:00.03 | Syncing mc_door_r_0_b_glass.001
+Fra:1 Mem:187.78M (Peak 187.78M) | Time:00:00.03 | Syncing mc_door_r_1_a.001
+Fra:1 Mem:187.81M (Peak 187.81M) | Time:00:00.03 | Syncing mc_door_r_1_a_glass.001
+Fra:1 Mem:187.86M (Peak 187.86M) | Time:00:00.03 | Syncing mc_door_r_1_b.001
+Fra:1 Mem:187.89M (Peak 187.89M) | Time:00:00.03 | Syncing mc_door_r_1_b_glass.001
+Fra:1 Mem:187.90M (Peak 187.90M) | Time:00:00.03 | Syncing mc_headlights.001
+Fra:1 Mem:187.92M (Peak 187.93M) | Time:00:00.03 | Syncing mc_head_number.001
+Fra:1 Mem:187.94M (Peak 187.94M) | Time:00:00.03 | Syncing mc_cab_roof.001
+Fra:1 Mem:188.08M (Peak 188.08M) | Time:00:00.03 | Syncing mc_lcd.001
+Fra:1 Mem:188.09M (Peak 188.09M) | Time:00:00.03 | Syncing mc_cab_glass.001
+Fra:1 Mem:188.11M (Peak 188.11M) | Time:00:00.03 | Syncing bogie_bogie
+Fra:1 Mem:188.19M (Peak 188.19M) | Time:00:00.03 | Syncing bogie_bogie.001
+Fra:1 Mem:188.26M (Peak 188.26M) | Time:00:00.03 | Syncing bogie_bogie.002
+Fra:1 Mem:188.34M (Peak 188.34M) | Time:00:00.03 | Syncing bogie_bogie.003
+Fra:1 Mem:188.42M (Peak 188.42M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.43M (Peak 188.63M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.43M (Peak 188.63M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.44M (Peak 188.63M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.44M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.45M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.45M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.46M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.46M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.47M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.47M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.48M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.48M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.52M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.52M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.53M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.53M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.54M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.54M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.55M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.55M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.56M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.56M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.56M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.57M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.57M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.58M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.58M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.59M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.59M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.60M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.60M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.61M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.61M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.62M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.62M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.63M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.63M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.64M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.64M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.65M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.65M (Peak 188.65M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.66M (Peak 188.66M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.66M (Peak 188.66M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.67M (Peak 188.67M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.67M (Peak 188.67M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.68M (Peak 188.68M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.68M (Peak 188.68M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.69M (Peak 188.69M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.69M (Peak 188.69M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.70M (Peak 188.70M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.70M (Peak 188.70M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.71M (Peak 188.71M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.71M (Peak 188.71M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.72M (Peak 188.72M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.72M (Peak 188.72M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.73M (Peak 188.73M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.73M (Peak 188.73M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.74M (Peak 188.74M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.74M (Peak 188.74M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.75M (Peak 188.75M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.75M (Peak 188.75M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.76M (Peak 188.76M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.76M (Peak 188.76M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.77M (Peak 188.77M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.77M (Peak 188.77M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.78M (Peak 188.78M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.78M (Peak 188.78M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.79M (Peak 188.79M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.79M (Peak 188.79M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.80M (Peak 188.80M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.80M (Peak 188.80M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.80M (Peak 188.80M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.81M (Peak 188.81M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.81M (Peak 188.81M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.82M (Peak 188.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.82M (Peak 188.82M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.83M (Peak 188.83M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.83M (Peak 188.83M) | Time:00:00.03 | Syncing Studio
+Fra:1 Mem:188.84M (Peak 189.05M) | Time:00:00.03 | Syncing Area
+Fra:1 Mem:188.84M (Peak 189.05M) | Time:00:00.03 | Syncing Area.001
+Fra:1 Mem:188.84M (Peak 189.05M) | Time:00:00.03 | Syncing Area.002
+Fra:1 Mem:188.84M (Peak 189.05M) | Time:00:00.03 | Syncing Area.003
+Fra:1 Mem:188.84M (Peak 189.05M) | Time:00:00.03 | Syncing Camera
+Fra:1 Mem:188.84M (Peak 189.05M) | Time:00:00.03 | Syncing Area.004
+Fra:1 Mem:188.84M (Peak 189.05M) | Time:00:00.03 | Syncing Area.005
+Fra:1 Mem:188.84M (Peak 189.05M) | Time:00:00.03 | Syncing Area.006
+Fra:1 Mem:188.84M (Peak 189.05M) | Time:00:00.03 | Syncing Area.007
+Fra:1 Mem:188.84M (Peak 189.05M) | Time:00:00.03 | Syncing Area.008
+Fra:1 Mem:184.04M (Peak 189.05M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:176.09M (Peak 189.05M) | Time:00:00.23 | Rendering 26 / 64 samples
+Fra:1 Mem:176.09M (Peak 189.05M) | Time:00:00.38 | Rendering 51 / 64 samples
+Fra:1 Mem:176.09M (Peak 189.05M) | Time:00:00.47 | Rendering 64 / 64 samples
+Saved: 'E:\MC 1.20.1 联机用\.minecraft\versions\1.20.4-Fabric\resourcepacks\济南地铁-济阳线-6.1sol\preview\v8_seat_plinth.png'
+ Time: 00:00.62 (Saving: 00:00.13)
+
+Fra:1 Mem:173.55M (Peak 173.73M) | Time:00:00.00 | Syncing mc_interior
+Fra:1 Mem:175.72M (Peak 175.81M) | Time:00:00.01 | Syncing mc_shell
+Fra:1 Mem:177.01M (Peak 177.05M) | Time:00:00.01 | Syncing mc_glazing
+Fra:1 Mem:177.95M (Peak 177.99M) | Time:00:00.01 | Syncing mc_passenger_lcd
+Fra:1 Mem:177.97M (Peak 177.99M) | Time:00:00.01 | Syncing mc_door_l_0_a
+Fra:1 Mem:178.00M (Peak 178.00M) | Time:00:00.01 | Syncing mc_door_l_0_a_glass
+Fra:1 Mem:178.01M (Peak 178.01M) | Time:00:00.01 | Syncing mc_door_l_0_b
+Fra:1 Mem:178.26M (Peak 178.26M) | Time:00:00.01 | Syncing mc_door_l_0_b_glass
+Fra:1 Mem:178.28M (Peak 178.28M) | Time:00:00.01 | Syncing mc_door_l_1_a
+Fra:1 Mem:178.31M (Peak 178.31M) | Time:00:00.01 | Syncing mc_door_l_1_a_glass
+Fra:1 Mem:178.32M (Peak 178.32M) | Time:00:00.01 | Syncing mc_door_l_1_b
+Fra:1 Mem:178.35M (Peak 178.35M) | Time:00:00.01 | Syncing mc_door_l_1_b_glass
+Fra:1 Mem:178.37M (Peak 178.37M) | Time:00:00.01 | Syncing mc_seats
+Fra:1 Mem:178.91M (Peak 178.93M) | Time:00:00.01 | Syncing mc_lights
+Fra:1 Mem:178.92M (Peak 178.93M) | Time:00:00.01 | Syncing mc_door_r_0_a
+Fra:1 Mem:178.95M (Peak 178.95M) | Time:00:00.01 | Syncing mc_door_r_0_a_glass
+Fra:1 Mem:178.97M (Peak 178.97M) | Time:00:00.01 | Syncing mc_door_r_0_b
+Fra:1 Mem:179.00M (Peak 179.00M) | Time:00:00.01 | Syncing mc_door_r_0_b_glass
+Fra:1 Mem:179.01M (Peak 179.01M) | Time:00:00.01 | Syncing mc_door_r_1_a
+Fra:1 Mem:179.05M (Peak 179.05M) | Time:00:00.01 | Syncing mc_door_r_1_a_glass
+Fra:1 Mem:179.06M (Peak 179.06M) | Time:00:00.01 | Syncing mc_door_r_1_b
+Fra:1 Mem:179.09M (Peak 179.09M) | Time:00:00.01 | Syncing mc_door_r_1_b_glass
+Fra:1 Mem:179.11M (Peak 179.11M) | Time:00:00.01 | Syncing mc_headlights
+Fra:1 Mem:179.13M (Peak 179.14M) | Time:00:00.01 | Syncing mc_head_number
+Fra:1 Mem:179.14M (Peak 179.14M) | Time:00:00.01 | Syncing mc_cab_roof
+Fra:1 Mem:179.28M (Peak 179.29M) | Time:00:00.01 | Syncing mc_lcd
+Fra:1 Mem:179.30M (Peak 179.30M) | Time:00:00.01 | Syncing mc_cab_glass
+Fra:1 Mem:179.31M (Peak 179.31M) | Time:00:00.01 | Syncing mp_interior
+Fra:1 Mem:180.94M (Peak 181.00M) | Time:00:00.01 | Syncing mp_shell
+Fra:1 Mem:181.47M (Peak 181.49M) | Time:00:00.01 | Syncing mp_glazing
+Fra:1 Mem:181.50M (Peak 181.50M) | Time:00:00.01 | Syncing mp_passenger_lcd
+Fra:1 Mem:181.51M (Peak 181.51M) | Time:00:00.01 | Syncing mp_door_l_0_a
+Fra:1 Mem:181.55M (Peak 181.55M) | Time:00:00.01 | Syncing mp_door_l_0_a_glass
+Fra:1 Mem:181.56M (Peak 181.56M) | Time:00:00.01 | Syncing mp_door_l_0_b
+Fra:1 Mem:181.59M (Peak 181.59M) | Time:00:00.01 | Syncing mp_door_l_0_b_glass
+Fra:1 Mem:181.61M (Peak 181.61M) | Time:00:00.01 | Syncing mp_door_l_1_a
+Fra:1 Mem:181.64M (Peak 181.64M) | Time:00:00.01 | Syncing mp_door_l_1_a_glass
+Fra:1 Mem:181.65M (Peak 181.65M) | Time:00:00.02 | Syncing mp_door_l_1_b
+Fra:1 Mem:181.71M (Peak 181.71M) | Time:00:00.02 | Syncing mp_door_l_1_b_glass
+Fra:1 Mem:181.73M (Peak 181.73M) | Time:00:00.02 | Syncing mp_seats
+Fra:1 Mem:182.39M (Peak 182.41M) | Time:00:00.02 | Syncing mp_lights
+Fra:1 Mem:182.40M (Peak 182.41M) | Time:00:00.02 | Syncing mp_door_r_0_a
+Fra:1 Mem:182.44M (Peak 182.44M) | Time:00:00.02 | Syncing mp_door_r_0_a_glass
+Fra:1 Mem:182.45M (Peak 182.45M) | Time:00:00.02 | Syncing mp_door_r_0_b
+Fra:1 Mem:182.48M (Peak 182.48M) | Time:00:00.02 | Syncing mp_door_r_0_b_glass
+Fra:1 Mem:182.50M (Peak 182.50M) | Time:00:00.02 | Syncing mp_door_r_1_a
+Fra:1 Mem:182.53M (Peak 182.53M) | Time:00:00.02 | Syncing mp_door_r_1_a_glass
+Fra:1 Mem:182.54M (Peak 182.54M) | Time:00:00.02 | Syncing mp_door_r_1_b
+Fra:1 Mem:182.57M (Peak 182.57M) | Time:00:00.02 | Syncing mp_door_r_1_b_glass
+Fra:1 Mem:182.59M (Peak 182.59M) | Time:00:00.02 | Syncing mc_interior.001
+Fra:1 Mem:184.70M (Peak 184.79M) | Time:00:00.02 | Syncing mc_shell.001
+Fra:1 Mem:185.99M (Peak 186.04M) | Time:00:00.02 | Syncing mc_glazing.001
+Fra:1 Mem:186.94M (Peak 186.97M) | Time:00:00.02 | Syncing mc_passenger_lcd.001
+Fra:1 Mem:186.95M (Peak 186.97M) | Time:00:00.02 | Syncing mc_door_l_0_a.001
+Fra:1 Mem:186.98M (Peak 186.98M) | Time:00:00.02 | Syncing mc_door_l_0_a_glass.001
+Fra:1 Mem:186.99M (Peak 186.99M) | Time:00:00.02 | Syncing mc_door_l_0_b.001
+Fra:1 Mem:187.03M (Peak 187.03M) | Time:00:00.02 | Syncing mc_door_l_0_b_glass.001
+Fra:1 Mem:187.04M (Peak 187.04M) | Time:00:00.02 | Syncing mc_door_l_1_a.001
+Fra:1 Mem:187.07M (Peak 187.07M) | Time:00:00.02 | Syncing mc_door_l_1_a_glass.001
+Fra:1 Mem:187.09M (Peak 187.09M) | Time:00:00.02 | Syncing mc_door_l_1_b.001
+Fra:1 Mem:187.12M (Peak 187.12M) | Time:00:00.02 | Syncing mc_door_l_1_b_glass.001
+Fra:1 Mem:187.13M (Peak 187.13M) | Time:00:00.02 | Syncing mc_seats.001
+Fra:1 Mem:187.67M (Peak 187.69M) | Time:00:00.02 | Syncing mc_lights.001
+Fra:1 Mem:187.69M (Peak 187.69M) | Time:00:00.02 | Syncing mc_door_r_0_a.001
+Fra:1 Mem:187.72M (Peak 187.72M) | Time:00:00.02 | Syncing mc_door_r_0_a_glass.001
+Fra:1 Mem:187.73M (Peak 187.73M) | Time:00:00.02 | Syncing mc_door_r_0_b.001
+Fra:1 Mem:187.76M (Peak 187.76M) | Time:00:00.02 | Syncing mc_door_r_0_b_glass.001
+Fra:1 Mem:187.78M (Peak 187.78M) | Time:00:00.02 | Syncing mc_door_r_1_a.001
+Fra:1 Mem:187.81M (Peak 187.81M) | Time:00:00.02 | Syncing mc_door_r_1_a_glass.001
+Fra:1 Mem:187.86M (Peak 187.86M) | Time:00:00.02 | Syncing mc_door_r_1_b.001
+Fra:1 Mem:187.89M (Peak 187.89M) | Time:00:00.02 | Syncing mc_door_r_1_b_glass.001
+Fra:1 Mem:187.90M (Peak 187.90M) | Time:00:00.02 | Syncing mc_headlights.001
+Fra:1 Mem:187.92M (Peak 187.93M) | Time:00:00.02 | Syncing mc_head_number.001
+Fra:1 Mem:187.94M (Peak 187.94M) | Time:00:00.02 | Syncing mc_cab_roof.001
+Fra:1 Mem:188.08M (Peak 188.08M) | Time:00:00.02 | Syncing mc_lcd.001
+Fra:1 Mem:188.09M (Peak 188.09M) | Time:00:00.02 | Syncing mc_cab_glass.001
+Fra:1 Mem:188.11M (Peak 188.11M) | Time:00:00.02 | Syncing bogie_bogie
+Fra:1 Mem:188.19M (Peak 188.19M) | Time:00:00.02 | Syncing bogie_bogie.001
+Fra:1 Mem:188.26M (Peak 188.26M) | Time:00:00.02 | Syncing bogie_bogie.002
+Fra:1 Mem:188.34M (Peak 188.34M) | Time:00:00.02 | Syncing bogie_bogie.003
+Fra:1 Mem:188.42M (Peak 188.42M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.43M (Peak 188.63M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.43M (Peak 188.63M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.44M (Peak 188.63M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.44M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.45M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.45M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.46M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.46M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.47M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.47M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.48M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.48M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.52M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.52M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.53M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.53M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.54M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.54M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.55M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.55M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.56M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.56M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.56M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.57M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.57M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.58M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.58M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.59M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.59M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.60M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.60M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.61M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.61M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.62M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.62M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.63M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.63M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.64M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.64M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.65M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.65M (Peak 188.65M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.66M (Peak 188.66M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.66M (Peak 188.66M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.67M (Peak 188.67M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.67M (Peak 188.67M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.68M (Peak 188.68M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.68M (Peak 188.68M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.69M (Peak 188.69M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.69M (Peak 188.69M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.70M (Peak 188.70M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.70M (Peak 188.70M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.71M (Peak 188.71M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.71M (Peak 188.71M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.72M (Peak 188.72M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.72M (Peak 188.72M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.73M (Peak 188.73M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.73M (Peak 188.73M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.74M (Peak 188.74M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.74M (Peak 188.74M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.75M (Peak 188.75M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.75M (Peak 188.75M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.76M (Peak 188.76M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.76M (Peak 188.76M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.77M (Peak 188.77M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.77M (Peak 188.77M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.78M (Peak 188.78M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.78M (Peak 188.78M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.79M (Peak 188.79M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.79M (Peak 188.79M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.80M (Peak 188.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.80M (Peak 188.80M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.80M (Peak 188.80M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.81M (Peak 188.81M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.81M (Peak 188.81M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.82M (Peak 188.82M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.82M (Peak 188.82M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:188.83M (Peak 188.83M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:188.83M (Peak 188.83M) | Time:00:00.02 | Syncing Studio
+Fra:1 Mem:188.84M (Peak 189.05M) | Time:00:00.02 | Syncing Area
+Fra:1 Mem:188.84M (Peak 189.05M) | Time:00:00.02 | Syncing Area.001
+Fra:1 Mem:188.84M (Peak 189.05M) | Time:00:00.02 | Syncing Area.002
+Fra:1 Mem:188.84M (Peak 189.05M) | Time:00:00.02 | Syncing Area.003
+Fra:1 Mem:188.84M (Peak 189.05M) | Time:00:00.02 | Syncing Camera
+Fra:1 Mem:188.84M (Peak 189.05M) | Time:00:00.02 | Syncing Area.004
+Fra:1 Mem:188.84M (Peak 189.05M) | Time:00:00.02 | Syncing Area.005
+Fra:1 Mem:188.84M (Peak 189.05M) | Time:00:00.02 | Syncing Area.006
+Fra:1 Mem:188.84M (Peak 189.05M) | Time:00:00.02 | Syncing Area.007
+Fra:1 Mem:188.84M (Peak 189.05M) | Time:00:00.02 | Syncing Area.008
+Fra:1 Mem:184.04M (Peak 189.05M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:176.09M (Peak 189.05M) | Time:00:00.19 | Rendering 26 / 64 samples
+Fra:1 Mem:176.09M (Peak 189.05M) | Time:00:00.31 | Rendering 51 / 64 samples
+Fra:1 Mem:176.09M (Peak 189.05M) | Time:00:00.37 | Rendering 64 / 64 samples
+Saved: 'E:\MC 1.20.1 联机用\.minecraft\versions\1.20.4-Fabric\resourcepacks\济南地铁-济阳线-6.1sol\preview\v8_driver.png'
+ Time: 00:00.51 (Saving: 00:00.12)
+
+Fra:1 Mem:174.16M (Peak 174.34M) | Time:00:00.01 | Syncing mc_interior
+Fra:1 Mem:176.33M (Peak 176.42M) | Time:00:00.01 | Syncing mc_shell
+Fra:1 Mem:177.62M (Peak 177.66M) | Time:00:00.01 | Syncing mc_glazing
+Fra:1 Mem:178.56M (Peak 178.60M) | Time:00:00.01 | Syncing mc_passenger_lcd
+Fra:1 Mem:178.58M (Peak 178.60M) | Time:00:00.01 | Syncing mc_door_l_0_a
+Fra:1 Mem:178.61M (Peak 178.61M) | Time:00:00.01 | Syncing mc_door_l_0_a_glass
+Fra:1 Mem:178.62M (Peak 178.62M) | Time:00:00.01 | Syncing mc_door_l_0_b
+Fra:1 Mem:178.87M (Peak 178.87M) | Time:00:00.01 | Syncing mc_door_l_0_b_glass
+Fra:1 Mem:178.89M (Peak 178.89M) | Time:00:00.01 | Syncing mc_door_l_1_a
+Fra:1 Mem:178.92M (Peak 178.92M) | Time:00:00.01 | Syncing mc_door_l_1_a_glass
+Fra:1 Mem:178.93M (Peak 178.93M) | Time:00:00.01 | Syncing mc_door_l_1_b
+Fra:1 Mem:178.96M (Peak 178.96M) | Time:00:00.01 | Syncing mc_door_l_1_b_glass
+Fra:1 Mem:178.98M (Peak 178.98M) | Time:00:00.01 | Syncing mc_seats
+Fra:1 Mem:179.52M (Peak 179.54M) | Time:00:00.01 | Syncing mc_lights
+Fra:1 Mem:179.53M (Peak 179.54M) | Time:00:00.01 | Syncing mc_door_r_0_a
+Fra:1 Mem:179.56M (Peak 179.56M) | Time:00:00.01 | Syncing mc_door_r_0_a_glass
+Fra:1 Mem:179.58M (Peak 179.58M) | Time:00:00.01 | Syncing mc_door_r_0_b
+Fra:1 Mem:179.61M (Peak 179.61M) | Time:00:00.01 | Syncing mc_door_r_0_b_glass
+Fra:1 Mem:179.62M (Peak 179.62M) | Time:00:00.01 | Syncing mc_door_r_1_a
+Fra:1 Mem:179.66M (Peak 179.66M) | Time:00:00.01 | Syncing mc_door_r_1_a_glass
+Fra:1 Mem:179.67M (Peak 179.67M) | Time:00:00.01 | Syncing mc_door_r_1_b
+Fra:1 Mem:179.70M (Peak 179.70M) | Time:00:00.01 | Syncing mc_door_r_1_b_glass
+Fra:1 Mem:179.72M (Peak 179.72M) | Time:00:00.01 | Syncing mc_headlights
+Fra:1 Mem:179.74M (Peak 179.75M) | Time:00:00.01 | Syncing mc_head_number
+Fra:1 Mem:179.75M (Peak 179.75M) | Time:00:00.01 | Syncing mc_cab_roof
+Fra:1 Mem:179.89M (Peak 179.90M) | Time:00:00.01 | Syncing mc_lcd
+Fra:1 Mem:179.91M (Peak 179.91M) | Time:00:00.01 | Syncing mc_cab_glass
+Fra:1 Mem:179.92M (Peak 179.92M) | Time:00:00.01 | Syncing mp_interior
+Fra:1 Mem:181.55M (Peak 181.61M) | Time:00:00.02 | Syncing mp_shell
+Fra:1 Mem:182.08M (Peak 182.10M) | Time:00:00.02 | Syncing mp_glazing
+Fra:1 Mem:182.11M (Peak 182.11M) | Time:00:00.02 | Syncing mp_passenger_lcd
+Fra:1 Mem:182.12M (Peak 182.12M) | Time:00:00.02 | Syncing mp_door_l_0_a
+Fra:1 Mem:182.16M (Peak 182.16M) | Time:00:00.02 | Syncing mp_door_l_0_a_glass
+Fra:1 Mem:182.17M (Peak 182.17M) | Time:00:00.02 | Syncing mp_door_l_0_b
+Fra:1 Mem:182.20M (Peak 182.20M) | Time:00:00.02 | Syncing mp_door_l_0_b_glass
+Fra:1 Mem:182.22M (Peak 182.22M) | Time:00:00.02 | Syncing mp_door_l_1_a
+Fra:1 Mem:182.25M (Peak 182.25M) | Time:00:00.02 | Syncing mp_door_l_1_a_glass
+Fra:1 Mem:182.26M (Peak 182.26M) | Time:00:00.02 | Syncing mp_door_l_1_b
+Fra:1 Mem:182.32M (Peak 182.32M) | Time:00:00.02 | Syncing mp_door_l_1_b_glass
+Fra:1 Mem:182.34M (Peak 182.34M) | Time:00:00.02 | Syncing mp_seats
+Fra:1 Mem:183.00M (Peak 183.02M) | Time:00:00.02 | Syncing mp_lights
+Fra:1 Mem:183.01M (Peak 183.02M) | Time:00:00.02 | Syncing mp_door_r_0_a
+Fra:1 Mem:183.05M (Peak 183.05M) | Time:00:00.02 | Syncing mp_door_r_0_a_glass
+Fra:1 Mem:183.06M (Peak 183.06M) | Time:00:00.02 | Syncing mp_door_r_0_b
+Fra:1 Mem:183.09M (Peak 183.09M) | Time:00:00.02 | Syncing mp_door_r_0_b_glass
+Fra:1 Mem:183.11M (Peak 183.11M) | Time:00:00.02 | Syncing mp_door_r_1_a
+Fra:1 Mem:183.14M (Peak 183.14M) | Time:00:00.02 | Syncing mp_door_r_1_a_glass
+Fra:1 Mem:183.15M (Peak 183.15M) | Time:00:00.02 | Syncing mp_door_r_1_b
+Fra:1 Mem:183.18M (Peak 183.18M) | Time:00:00.02 | Syncing mp_door_r_1_b_glass
+Fra:1 Mem:183.20M (Peak 183.20M) | Time:00:00.02 | Syncing mc_interior.001
+Fra:1 Mem:185.31M (Peak 185.40M) | Time:00:00.02 | Syncing mc_shell.001
+Fra:1 Mem:186.60M (Peak 186.65M) | Time:00:00.02 | Syncing mc_glazing.001
+Fra:1 Mem:187.55M (Peak 187.58M) | Time:00:00.02 | Syncing mc_passenger_lcd.001
+Fra:1 Mem:187.56M (Peak 187.58M) | Time:00:00.02 | Syncing mc_door_l_0_a.001
+Fra:1 Mem:187.59M (Peak 187.59M) | Time:00:00.02 | Syncing mc_door_l_0_a_glass.001
+Fra:1 Mem:187.60M (Peak 187.60M) | Time:00:00.02 | Syncing mc_door_l_0_b.001
+Fra:1 Mem:187.64M (Peak 187.64M) | Time:00:00.02 | Syncing mc_door_l_0_b_glass.001
+Fra:1 Mem:187.65M (Peak 187.65M) | Time:00:00.02 | Syncing mc_door_l_1_a.001
+Fra:1 Mem:187.68M (Peak 187.68M) | Time:00:00.02 | Syncing mc_door_l_1_a_glass.001
+Fra:1 Mem:187.70M (Peak 187.70M) | Time:00:00.02 | Syncing mc_door_l_1_b.001
+Fra:1 Mem:187.73M (Peak 187.73M) | Time:00:00.02 | Syncing mc_door_l_1_b_glass.001
+Fra:1 Mem:187.74M (Peak 187.74M) | Time:00:00.02 | Syncing mc_seats.001
+Fra:1 Mem:188.28M (Peak 188.30M) | Time:00:00.02 | Syncing mc_lights.001
+Fra:1 Mem:188.30M (Peak 188.30M) | Time:00:00.02 | Syncing mc_door_r_0_a.001
+Fra:1 Mem:188.33M (Peak 188.33M) | Time:00:00.02 | Syncing mc_door_r_0_a_glass.001
+Fra:1 Mem:188.34M (Peak 188.34M) | Time:00:00.02 | Syncing mc_door_r_0_b.001
+Fra:1 Mem:188.37M (Peak 188.37M) | Time:00:00.02 | Syncing mc_door_r_0_b_glass.001
+Fra:1 Mem:188.39M (Peak 188.39M) | Time:00:00.02 | Syncing mc_door_r_1_a.001
+Fra:1 Mem:188.42M (Peak 188.42M) | Time:00:00.02 | Syncing mc_door_r_1_a_glass.001
+Fra:1 Mem:188.47M (Peak 188.47M) | Time:00:00.02 | Syncing mc_door_r_1_b.001
+Fra:1 Mem:188.50M (Peak 188.50M) | Time:00:00.02 | Syncing mc_door_r_1_b_glass.001
+Fra:1 Mem:188.51M (Peak 188.51M) | Time:00:00.02 | Syncing mc_headlights.001
+Fra:1 Mem:188.53M (Peak 188.54M) | Time:00:00.02 | Syncing mc_head_number.001
+Fra:1 Mem:188.55M (Peak 188.55M) | Time:00:00.02 | Syncing mc_cab_roof.001
+Fra:1 Mem:188.69M (Peak 188.69M) | Time:00:00.02 | Syncing mc_lcd.001
+Fra:1 Mem:188.70M (Peak 188.70M) | Time:00:00.02 | Syncing mc_cab_glass.001
+Fra:1 Mem:188.72M (Peak 188.72M) | Time:00:00.02 | Syncing bogie_bogie
+Fra:1 Mem:188.80M (Peak 188.80M) | Time:00:00.02 | Syncing bogie_bogie.001
+Fra:1 Mem:188.87M (Peak 188.87M) | Time:00:00.02 | Syncing bogie_bogie.002
+Fra:1 Mem:188.95M (Peak 188.95M) | Time:00:00.02 | Syncing bogie_bogie.003
+Fra:1 Mem:189.03M (Peak 189.03M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.04M (Peak 189.25M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.04M (Peak 189.25M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.05M (Peak 189.25M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.05M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.06M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.06M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.07M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.07M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.08M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.08M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.09M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.09M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.13M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.13M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.14M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.14M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.15M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.15M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.16M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.16M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.17M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.17M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.18M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.18M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.18M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.19M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.19M (Peak 189.26M) | Time:00:00.02 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.20M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.20M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.21M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.21M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.22M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.22M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.23M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.23M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.24M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.24M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.25M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.25M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.26M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.26M (Peak 189.26M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.27M (Peak 189.27M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.27M (Peak 189.27M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.28M (Peak 189.28M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.28M (Peak 189.28M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.29M (Peak 189.29M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.29M (Peak 189.29M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.30M (Peak 189.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.30M (Peak 189.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.31M (Peak 189.31M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.31M (Peak 189.31M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.32M (Peak 189.32M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.32M (Peak 189.32M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.33M (Peak 189.33M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.33M (Peak 189.33M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.34M (Peak 189.34M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.34M (Peak 189.34M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.35M (Peak 189.35M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.35M (Peak 189.35M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.36M (Peak 189.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.36M (Peak 189.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.37M (Peak 189.37M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.37M (Peak 189.37M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.38M (Peak 189.38M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.38M (Peak 189.38M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.39M (Peak 189.39M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.39M (Peak 189.39M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.40M (Peak 189.40M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.40M (Peak 189.40M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.41M (Peak 189.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.41M (Peak 189.41M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.42M (Peak 189.42M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.42M (Peak 189.42M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.42M (Peak 189.42M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.43M (Peak 189.43M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.43M (Peak 189.43M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:189.44M (Peak 189.44M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:189.44M (Peak 189.44M) | Time:00:00.03 | Syncing Studio
+Fra:1 Mem:189.45M (Peak 189.66M) | Time:00:00.03 | Syncing Area
+Fra:1 Mem:189.45M (Peak 189.66M) | Time:00:00.03 | Syncing Area.001
+Fra:1 Mem:189.45M (Peak 189.66M) | Time:00:00.03 | Syncing Area.002
+Fra:1 Mem:189.45M (Peak 189.66M) | Time:00:00.03 | Syncing Area.003
+Fra:1 Mem:189.45M (Peak 189.66M) | Time:00:00.03 | Syncing Camera
+Fra:1 Mem:189.45M (Peak 189.66M) | Time:00:00.03 | Syncing Area.004
+Fra:1 Mem:189.45M (Peak 189.66M) | Time:00:00.03 | Syncing Area.005
+Fra:1 Mem:189.45M (Peak 189.66M) | Time:00:00.03 | Syncing Area.006
+Fra:1 Mem:189.45M (Peak 189.66M) | Time:00:00.03 | Syncing Area.007
+Fra:1 Mem:189.45M (Peak 189.66M) | Time:00:00.03 | Syncing Area.008
+Fra:1 Mem:184.65M (Peak 189.66M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:176.70M (Peak 189.66M) | Time:00:00.20 | Rendering 26 / 64 samples
+Fra:1 Mem:176.70M (Peak 189.66M) | Time:00:00.33 | Rendering 51 / 64 samples
+Fra:1 Mem:176.70M (Peak 189.66M) | Time:00:00.41 | Rendering 64 / 64 samples
+Saved: 'E:\MC 1.20.1 联机用\.minecraft\versions\1.20.4-Fabric\resourcepacks\济南地铁-济阳线-6.1sol\preview\v8_cab_partition.png'
+ Time: 00:00.55 (Saving: 00:00.12)
+
+Fra:1 Mem:165.31M (Peak 165.49M) | Time:00:00.01 | Syncing mc_interior
+Fra:1 Mem:167.48M (Peak 167.57M) | Time:00:00.01 | Syncing mc_shell
+Fra:1 Mem:168.77M (Peak 168.81M) | Time:00:00.01 | Syncing mc_glazing
+Fra:1 Mem:169.71M (Peak 169.75M) | Time:00:00.01 | Syncing mc_passenger_lcd
+Fra:1 Mem:169.73M (Peak 169.75M) | Time:00:00.01 | Syncing mc_door_l_0_a
+Fra:1 Mem:169.76M (Peak 169.76M) | Time:00:00.01 | Syncing mc_door_l_0_a_glass
+Fra:1 Mem:169.77M (Peak 169.77M) | Time:00:00.01 | Syncing mc_door_l_0_b
+Fra:1 Mem:170.02M (Peak 170.02M) | Time:00:00.01 | Syncing mc_door_l_0_b_glass
+Fra:1 Mem:170.04M (Peak 170.04M) | Time:00:00.01 | Syncing mc_door_l_1_a
+Fra:1 Mem:170.07M (Peak 170.07M) | Time:00:00.01 | Syncing mc_door_l_1_a_glass
+Fra:1 Mem:170.08M (Peak 170.08M) | Time:00:00.01 | Syncing mc_door_l_1_b
+Fra:1 Mem:170.11M (Peak 170.11M) | Time:00:00.01 | Syncing mc_door_l_1_b_glass
+Fra:1 Mem:170.13M (Peak 170.13M) | Time:00:00.01 | Syncing mc_seats
+Fra:1 Mem:170.67M (Peak 170.69M) | Time:00:00.01 | Syncing mc_lights
+Fra:1 Mem:170.68M (Peak 170.69M) | Time:00:00.02 | Syncing mc_door_r_0_a
+Fra:1 Mem:170.71M (Peak 170.71M) | Time:00:00.02 | Syncing mc_door_r_0_a_glass
+Fra:1 Mem:170.73M (Peak 170.73M) | Time:00:00.02 | Syncing mc_door_r_0_b
+Fra:1 Mem:170.76M (Peak 170.76M) | Time:00:00.02 | Syncing mc_door_r_0_b_glass
+Fra:1 Mem:170.77M (Peak 170.77M) | Time:00:00.02 | Syncing mc_door_r_1_a
+Fra:1 Mem:170.81M (Peak 170.81M) | Time:00:00.02 | Syncing mc_door_r_1_a_glass
+Fra:1 Mem:170.82M (Peak 170.82M) | Time:00:00.02 | Syncing mc_door_r_1_b
+Fra:1 Mem:170.85M (Peak 170.85M) | Time:00:00.02 | Syncing mc_door_r_1_b_glass
+Fra:1 Mem:170.87M (Peak 170.87M) | Time:00:00.02 | Syncing mc_headlights
+Fra:1 Mem:170.89M (Peak 170.90M) | Time:00:00.02 | Syncing mc_head_number
+Fra:1 Mem:170.90M (Peak 170.90M) | Time:00:00.02 | Syncing mc_cab_roof
+Fra:1 Mem:171.04M (Peak 171.05M) | Time:00:00.02 | Syncing mc_lcd
+Fra:1 Mem:171.06M (Peak 171.06M) | Time:00:00.02 | Syncing mc_cab_glass
+Fra:1 Mem:171.07M (Peak 171.07M) | Time:00:00.02 | Syncing mp_interior
+Fra:1 Mem:172.70M (Peak 172.76M) | Time:00:00.02 | Syncing mp_shell
+Fra:1 Mem:173.23M (Peak 173.25M) | Time:00:00.02 | Syncing mp_glazing
+Fra:1 Mem:173.26M (Peak 173.26M) | Time:00:00.02 | Syncing mp_passenger_lcd
+Fra:1 Mem:173.27M (Peak 173.27M) | Time:00:00.02 | Syncing mp_door_l_0_a
+Fra:1 Mem:173.31M (Peak 173.31M) | Time:00:00.02 | Syncing mp_door_l_0_a_glass
+Fra:1 Mem:173.32M (Peak 173.32M) | Time:00:00.02 | Syncing mp_door_l_0_b
+Fra:1 Mem:173.35M (Peak 173.35M) | Time:00:00.02 | Syncing mp_door_l_0_b_glass
+Fra:1 Mem:173.37M (Peak 173.37M) | Time:00:00.02 | Syncing mp_door_l_1_a
+Fra:1 Mem:173.40M (Peak 173.40M) | Time:00:00.02 | Syncing mp_door_l_1_a_glass
+Fra:1 Mem:173.41M (Peak 173.41M) | Time:00:00.02 | Syncing mp_door_l_1_b
+Fra:1 Mem:173.47M (Peak 173.47M) | Time:00:00.02 | Syncing mp_door_l_1_b_glass
+Fra:1 Mem:173.49M (Peak 173.49M) | Time:00:00.02 | Syncing mp_seats
+Fra:1 Mem:174.15M (Peak 174.17M) | Time:00:00.02 | Syncing mp_lights
+Fra:1 Mem:174.16M (Peak 174.17M) | Time:00:00.02 | Syncing mp_door_r_0_a
+Fra:1 Mem:174.20M (Peak 174.20M) | Time:00:00.02 | Syncing mp_door_r_0_a_glass
+Fra:1 Mem:174.21M (Peak 174.21M) | Time:00:00.02 | Syncing mp_door_r_0_b
+Fra:1 Mem:174.24M (Peak 174.24M) | Time:00:00.02 | Syncing mp_door_r_0_b_glass
+Fra:1 Mem:174.26M (Peak 174.26M) | Time:00:00.02 | Syncing mp_door_r_1_a
+Fra:1 Mem:174.29M (Peak 174.29M) | Time:00:00.02 | Syncing mp_door_r_1_a_glass
+Fra:1 Mem:174.30M (Peak 174.30M) | Time:00:00.02 | Syncing mp_door_r_1_b
+Fra:1 Mem:174.33M (Peak 174.33M) | Time:00:00.02 | Syncing mp_door_r_1_b_glass
+Fra:1 Mem:174.35M (Peak 174.35M) | Time:00:00.02 | Syncing mc_interior.001
+Fra:1 Mem:176.46M (Peak 176.55M) | Time:00:00.02 | Syncing mc_shell.001
+Fra:1 Mem:177.75M (Peak 177.80M) | Time:00:00.02 | Syncing mc_glazing.001
+Fra:1 Mem:178.70M (Peak 178.73M) | Time:00:00.02 | Syncing mc_passenger_lcd.001
+Fra:1 Mem:178.71M (Peak 178.73M) | Time:00:00.02 | Syncing mc_door_l_0_a.001
+Fra:1 Mem:178.74M (Peak 178.74M) | Time:00:00.02 | Syncing mc_door_l_0_a_glass.001
+Fra:1 Mem:178.75M (Peak 178.75M) | Time:00:00.02 | Syncing mc_door_l_0_b.001
+Fra:1 Mem:178.79M (Peak 178.79M) | Time:00:00.02 | Syncing mc_door_l_0_b_glass.001
+Fra:1 Mem:178.80M (Peak 178.80M) | Time:00:00.02 | Syncing mc_door_l_1_a.001
+Fra:1 Mem:178.83M (Peak 178.83M) | Time:00:00.02 | Syncing mc_door_l_1_a_glass.001
+Fra:1 Mem:178.85M (Peak 178.85M) | Time:00:00.02 | Syncing mc_door_l_1_b.001
+Fra:1 Mem:178.88M (Peak 178.88M) | Time:00:00.02 | Syncing mc_door_l_1_b_glass.001
+Fra:1 Mem:178.89M (Peak 178.89M) | Time:00:00.02 | Syncing mc_seats.001
+Fra:1 Mem:179.43M (Peak 179.45M) | Time:00:00.03 | Syncing mc_lights.001
+Fra:1 Mem:179.45M (Peak 179.45M) | Time:00:00.03 | Syncing mc_door_r_0_a.001
+Fra:1 Mem:179.48M (Peak 179.48M) | Time:00:00.03 | Syncing mc_door_r_0_a_glass.001
+Fra:1 Mem:179.49M (Peak 179.49M) | Time:00:00.03 | Syncing mc_door_r_0_b.001
+Fra:1 Mem:179.52M (Peak 179.52M) | Time:00:00.03 | Syncing mc_door_r_0_b_glass.001
+Fra:1 Mem:179.54M (Peak 179.54M) | Time:00:00.03 | Syncing mc_door_r_1_a.001
+Fra:1 Mem:179.57M (Peak 179.57M) | Time:00:00.03 | Syncing mc_door_r_1_a_glass.001
+Fra:1 Mem:179.62M (Peak 179.62M) | Time:00:00.03 | Syncing mc_door_r_1_b.001
+Fra:1 Mem:179.65M (Peak 179.65M) | Time:00:00.03 | Syncing mc_door_r_1_b_glass.001
+Fra:1 Mem:179.66M (Peak 179.66M) | Time:00:00.03 | Syncing mc_headlights.001
+Fra:1 Mem:179.68M (Peak 179.69M) | Time:00:00.03 | Syncing mc_head_number.001
+Fra:1 Mem:179.70M (Peak 179.70M) | Time:00:00.03 | Syncing mc_cab_roof.001
+Fra:1 Mem:179.84M (Peak 179.84M) | Time:00:00.03 | Syncing mc_lcd.001
+Fra:1 Mem:179.85M (Peak 179.85M) | Time:00:00.03 | Syncing mc_cab_glass.001
+Fra:1 Mem:179.87M (Peak 179.87M) | Time:00:00.03 | Syncing bogie_bogie
+Fra:1 Mem:179.95M (Peak 179.95M) | Time:00:00.03 | Syncing bogie_bogie.001
+Fra:1 Mem:180.02M (Peak 180.02M) | Time:00:00.03 | Syncing bogie_bogie.002
+Fra:1 Mem:180.10M (Peak 180.10M) | Time:00:00.03 | Syncing bogie_bogie.003
+Fra:1 Mem:180.18M (Peak 180.18M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.19M (Peak 180.39M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.19M (Peak 180.39M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.20M (Peak 180.39M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.20M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.21M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.21M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.22M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.22M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.23M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.23M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.24M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.24M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.28M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.28M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.29M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.29M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.30M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.30M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.31M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.31M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.32M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.32M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.33M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.33M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.33M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.34M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.34M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.35M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.35M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.36M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.36M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.37M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.37M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.38M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.38M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.39M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.39M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.40M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.40M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.41M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.41M (Peak 180.41M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.42M (Peak 180.42M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.42M (Peak 180.42M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.43M (Peak 180.43M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.43M (Peak 180.43M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.44M (Peak 180.44M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.44M (Peak 180.44M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.45M (Peak 180.45M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.45M (Peak 180.45M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.46M (Peak 180.46M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.46M (Peak 180.46M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.47M (Peak 180.47M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.47M (Peak 180.47M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.48M (Peak 180.48M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.48M (Peak 180.48M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.49M (Peak 180.49M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.49M (Peak 180.49M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.50M (Peak 180.50M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.50M (Peak 180.50M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.51M (Peak 180.51M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.51M (Peak 180.51M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.52M (Peak 180.52M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.52M (Peak 180.52M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.53M (Peak 180.53M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.53M (Peak 180.53M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.54M (Peak 180.54M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.54M (Peak 180.54M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.55M (Peak 180.55M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.55M (Peak 180.55M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.56M (Peak 180.56M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.56M (Peak 180.56M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.56M (Peak 180.56M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.57M (Peak 180.57M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.57M (Peak 180.57M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.58M (Peak 180.58M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.58M (Peak 180.58M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:180.59M (Peak 180.59M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:180.59M (Peak 180.59M) | Time:00:00.03 | Syncing Studio
+Fra:1 Mem:180.60M (Peak 180.81M) | Time:00:00.03 | Syncing Area
+Fra:1 Mem:180.60M (Peak 180.81M) | Time:00:00.03 | Syncing Area.001
+Fra:1 Mem:180.60M (Peak 180.81M) | Time:00:00.03 | Syncing Area.002
+Fra:1 Mem:180.60M (Peak 180.81M) | Time:00:00.03 | Syncing Area.003
+Fra:1 Mem:180.60M (Peak 180.81M) | Time:00:00.03 | Syncing Camera
+Fra:1 Mem:180.60M (Peak 180.81M) | Time:00:00.03 | Syncing Area.004
+Fra:1 Mem:180.60M (Peak 180.81M) | Time:00:00.03 | Syncing Area.005
+Fra:1 Mem:180.60M (Peak 180.81M) | Time:00:00.03 | Syncing Area.006
+Fra:1 Mem:180.60M (Peak 180.81M) | Time:00:00.03 | Syncing Area.007
+Fra:1 Mem:180.60M (Peak 180.81M) | Time:00:00.03 | Syncing Area.008
+Fra:1 Mem:175.80M (Peak 180.81M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:167.85M (Peak 180.81M) | Time:00:00.17 | Rendering 26 / 64 samples
+Fra:1 Mem:167.85M (Peak 180.81M) | Time:00:00.31 | Rendering 51 / 64 samples
+Fra:1 Mem:167.85M (Peak 180.81M) | Time:00:00.37 | Rendering 64 / 64 samples
+Saved: 'E:\MC 1.20.1 联机用\.minecraft\versions\1.20.4-Fabric\resourcepacks\济南地铁-济阳线-6.1sol\preview\v8_signs.png'
+ Time: 00:00.46 (Saving: 00:00.07)
+
+Info: Total files 3 | Changed 3 | Failed 0
+Info: Saved "jiyang_sfy08_v8.blend"
+Fra:1 Mem:179.20M (Peak 179.38M) | Time:00:00.01 | Syncing mc_interior
+Fra:1 Mem:181.37M (Peak 181.46M) | Time:00:00.02 | Syncing mc_shell
+Fra:1 Mem:182.66M (Peak 182.71M) | Time:00:00.02 | Syncing mc_glazing
+Fra:1 Mem:183.61M (Peak 183.64M) | Time:00:00.02 | Syncing mc_passenger_lcd
+Fra:1 Mem:183.62M (Peak 183.64M) | Time:00:00.02 | Syncing mc_door_l_0_a
+Fra:1 Mem:183.65M (Peak 183.65M) | Time:00:00.02 | Syncing mc_door_l_0_a_glass
+Fra:1 Mem:183.67M (Peak 183.67M) | Time:00:00.02 | Syncing mc_door_l_0_b
+Fra:1 Mem:183.92M (Peak 183.92M) | Time:00:00.02 | Syncing mc_door_l_0_b_glass
+Fra:1 Mem:183.93M (Peak 183.93M) | Time:00:00.02 | Syncing mc_door_l_1_a
+Fra:1 Mem:183.96M (Peak 183.96M) | Time:00:00.02 | Syncing mc_door_l_1_a_glass
+Fra:1 Mem:183.98M (Peak 183.98M) | Time:00:00.02 | Syncing mc_door_l_1_b
+Fra:1 Mem:184.01M (Peak 184.01M) | Time:00:00.02 | Syncing mc_door_l_1_b_glass
+Fra:1 Mem:184.02M (Peak 184.02M) | Time:00:00.02 | Syncing mc_seats
+Fra:1 Mem:184.56M (Peak 184.58M) | Time:00:00.02 | Syncing mc_lights
+Fra:1 Mem:184.58M (Peak 184.58M) | Time:00:00.02 | Syncing mc_door_r_0_a
+Fra:1 Mem:184.61M (Peak 184.61M) | Time:00:00.02 | Syncing mc_door_r_0_a_glass
+Fra:1 Mem:184.62M (Peak 184.62M) | Time:00:00.02 | Syncing mc_door_r_0_b
+Fra:1 Mem:184.65M (Peak 184.65M) | Time:00:00.02 | Syncing mc_door_r_0_b_glass
+Fra:1 Mem:184.67M (Peak 184.67M) | Time:00:00.02 | Syncing mc_door_r_1_a
+Fra:1 Mem:184.70M (Peak 184.70M) | Time:00:00.02 | Syncing mc_door_r_1_a_glass
+Fra:1 Mem:184.71M (Peak 184.71M) | Time:00:00.02 | Syncing mc_door_r_1_b
+Fra:1 Mem:184.74M (Peak 184.74M) | Time:00:00.02 | Syncing mc_door_r_1_b_glass
+Fra:1 Mem:184.76M (Peak 184.76M) | Time:00:00.02 | Syncing mc_headlights
+Fra:1 Mem:184.78M (Peak 184.79M) | Time:00:00.02 | Syncing mc_head_number
+Fra:1 Mem:184.80M (Peak 184.80M) | Time:00:00.02 | Syncing mc_cab_roof
+Fra:1 Mem:184.94M (Peak 184.94M) | Time:00:00.02 | Syncing mc_lcd
+Fra:1 Mem:184.95M (Peak 184.95M) | Time:00:00.02 | Syncing mc_cab_glass
+Fra:1 Mem:184.96M (Peak 184.96M) | Time:00:00.02 | Syncing mp_interior
+Fra:1 Mem:186.59M (Peak 186.66M) | Time:00:00.02 | Syncing mp_shell
+Fra:1 Mem:187.13M (Peak 187.14M) | Time:00:00.02 | Syncing mp_glazing
+Fra:1 Mem:187.15M (Peak 187.16M) | Time:00:00.02 | Syncing mp_passenger_lcd
+Fra:1 Mem:187.17M (Peak 187.17M) | Time:00:00.02 | Syncing mp_door_l_0_a
+Fra:1 Mem:187.20M (Peak 187.20M) | Time:00:00.02 | Syncing mp_door_l_0_a_glass
+Fra:1 Mem:187.21M (Peak 187.21M) | Time:00:00.02 | Syncing mp_door_l_0_b
+Fra:1 Mem:187.24M (Peak 187.24M) | Time:00:00.02 | Syncing mp_door_l_0_b_glass
+Fra:1 Mem:187.26M (Peak 187.26M) | Time:00:00.02 | Syncing mp_door_l_1_a
+Fra:1 Mem:187.29M (Peak 187.29M) | Time:00:00.02 | Syncing mp_door_l_1_a_glass
+Fra:1 Mem:187.30M (Peak 187.30M) | Time:00:00.02 | Syncing mp_door_l_1_b
+Fra:1 Mem:187.37M (Peak 187.37M) | Time:00:00.02 | Syncing mp_door_l_1_b_glass
+Fra:1 Mem:187.38M (Peak 187.38M) | Time:00:00.02 | Syncing mp_seats
+Fra:1 Mem:188.04M (Peak 188.06M) | Time:00:00.02 | Syncing mp_lights
+Fra:1 Mem:188.06M (Peak 188.06M) | Time:00:00.02 | Syncing mp_door_r_0_a
+Fra:1 Mem:188.09M (Peak 188.09M) | Time:00:00.02 | Syncing mp_door_r_0_a_glass
+Fra:1 Mem:188.10M (Peak 188.10M) | Time:00:00.02 | Syncing mp_door_r_0_b
+Fra:1 Mem:188.13M (Peak 188.13M) | Time:00:00.02 | Syncing mp_door_r_0_b_glass
+Fra:1 Mem:188.15M (Peak 188.15M) | Time:00:00.02 | Syncing mp_door_r_1_a
+Fra:1 Mem:188.18M (Peak 188.18M) | Time:00:00.02 | Syncing mp_door_r_1_a_glass
+Fra:1 Mem:188.19M (Peak 188.19M) | Time:00:00.02 | Syncing mp_door_r_1_b
+Fra:1 Mem:188.23M (Peak 188.23M) | Time:00:00.02 | Syncing mp_door_r_1_b_glass
+Fra:1 Mem:188.24M (Peak 188.24M) | Time:00:00.02 | Syncing mc_interior.001
+Fra:1 Mem:190.36M (Peak 190.45M) | Time:00:00.02 | Syncing mc_shell.001
+Fra:1 Mem:191.64M (Peak 191.69M) | Time:00:00.02 | Syncing mc_glazing.001
+Fra:1 Mem:192.59M (Peak 192.62M) | Time:00:00.03 | Syncing mc_passenger_lcd.001
+Fra:1 Mem:192.60M (Peak 192.62M) | Time:00:00.03 | Syncing mc_door_l_0_a.001
+Fra:1 Mem:192.63M (Peak 192.63M) | Time:00:00.03 | Syncing mc_door_l_0_a_glass.001
+Fra:1 Mem:192.65M (Peak 192.65M) | Time:00:00.03 | Syncing mc_door_l_0_b.001
+Fra:1 Mem:192.68M (Peak 192.68M) | Time:00:00.03 | Syncing mc_door_l_0_b_glass.001
+Fra:1 Mem:192.69M (Peak 192.69M) | Time:00:00.03 | Syncing mc_door_l_1_a.001
+Fra:1 Mem:192.72M (Peak 192.72M) | Time:00:00.03 | Syncing mc_door_l_1_a_glass.001
+Fra:1 Mem:192.74M (Peak 192.74M) | Time:00:00.03 | Syncing mc_door_l_1_b.001
+Fra:1 Mem:192.77M (Peak 192.77M) | Time:00:00.03 | Syncing mc_door_l_1_b_glass.001
+Fra:1 Mem:192.78M (Peak 192.78M) | Time:00:00.03 | Syncing mc_seats.001
+Fra:1 Mem:193.32M (Peak 193.34M) | Time:00:00.03 | Syncing mc_lights.001
+Fra:1 Mem:193.34M (Peak 193.34M) | Time:00:00.03 | Syncing mc_door_r_0_a.001
+Fra:1 Mem:193.37M (Peak 193.37M) | Time:00:00.03 | Syncing mc_door_r_0_a_glass.001
+Fra:1 Mem:193.39M (Peak 193.39M) | Time:00:00.03 | Syncing mc_door_r_0_b.001
+Fra:1 Mem:193.42M (Peak 193.42M) | Time:00:00.03 | Syncing mc_door_r_0_b_glass.001
+Fra:1 Mem:193.43M (Peak 193.43M) | Time:00:00.03 | Syncing mc_door_r_1_a.001
+Fra:1 Mem:193.46M (Peak 193.46M) | Time:00:00.03 | Syncing mc_door_r_1_a_glass.001
+Fra:1 Mem:193.51M (Peak 193.51M) | Time:00:00.03 | Syncing mc_door_r_1_b.001
+Fra:1 Mem:193.54M (Peak 193.54M) | Time:00:00.03 | Syncing mc_door_r_1_b_glass.001
+Fra:1 Mem:193.55M (Peak 193.55M) | Time:00:00.03 | Syncing mc_headlights.001
+Fra:1 Mem:193.58M (Peak 193.58M) | Time:00:00.03 | Syncing mc_head_number.001
+Fra:1 Mem:193.59M (Peak 193.59M) | Time:00:00.03 | Syncing mc_cab_roof.001
+Fra:1 Mem:193.73M (Peak 193.74M) | Time:00:00.03 | Syncing mc_lcd.001
+Fra:1 Mem:193.75M (Peak 193.75M) | Time:00:00.03 | Syncing mc_cab_glass.001
+Fra:1 Mem:193.76M (Peak 193.76M) | Time:00:00.03 | Syncing bogie_bogie
+Fra:1 Mem:193.84M (Peak 193.84M) | Time:00:00.03 | Syncing bogie_bogie.001
+Fra:1 Mem:193.92M (Peak 193.92M) | Time:00:00.03 | Syncing bogie_bogie.002
+Fra:1 Mem:193.99M (Peak 194.00M) | Time:00:00.03 | Syncing bogie_bogie.003
+Fra:1 Mem:194.07M (Peak 194.07M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.08M (Peak 194.29M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.08M (Peak 194.29M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.09M (Peak 194.29M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.10M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.10M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.10M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.11M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.11M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.12M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.12M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.13M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.13M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.17M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.17M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.18M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.18M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.19M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.19M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.20M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.20M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.21M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.21M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.22M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.22M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.23M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.23M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.24M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.24M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.25M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.25M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.26M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.26M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.27M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.27M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.28M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.28M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.29M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.29M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.30M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.30M (Peak 194.30M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.31M (Peak 194.31M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.31M (Peak 194.31M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.31M (Peak 194.31M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.32M (Peak 194.32M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.32M (Peak 194.32M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.33M (Peak 194.33M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.33M (Peak 194.33M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.34M (Peak 194.34M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.35M (Peak 194.35M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.35M (Peak 194.35M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.36M (Peak 194.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.36M (Peak 194.36M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.37M (Peak 194.37M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.37M (Peak 194.37M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.38M (Peak 194.38M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.38M (Peak 194.38M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.39M (Peak 194.39M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.39M (Peak 194.39M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.40M (Peak 194.40M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.40M (Peak 194.40M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.40M (Peak 194.40M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.41M (Peak 194.41M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.41M (Peak 194.41M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.42M (Peak 194.42M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.42M (Peak 194.42M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.43M (Peak 194.43M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.43M (Peak 194.43M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.44M (Peak 194.44M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.44M (Peak 194.44M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.45M (Peak 194.45M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.45M (Peak 194.45M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.46M (Peak 194.46M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.46M (Peak 194.46M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.47M (Peak 194.47M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.47M (Peak 194.47M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.48M (Peak 194.48M) | Time:00:00.03 | Syncing Native articulation preview, oute
+Fra:1 Mem:194.48M (Peak 194.48M) | Time:00:00.03 | Syncing Native articulation preview, uppe
+Fra:1 Mem:194.49M (Peak 194.49M) | Time:00:00.03 | Syncing Studio
+Fra:1 Mem:194.49M (Peak 194.70M) | Time:00:00.03 | Syncing Area
+Fra:1 Mem:194.49M (Peak 194.70M) | Time:00:00.03 | Syncing Area.001
+Fra:1 Mem:194.49M (Peak 194.70M) | Time:00:00.03 | Syncing Area.002
+Fra:1 Mem:194.49M (Peak 194.70M) | Time:00:00.03 | Syncing Area.003
+Fra:1 Mem:194.49M (Peak 194.70M) | Time:00:00.03 | Syncing Camera
+Fra:1 Mem:194.49M (Peak 194.70M) | Time:00:00.03 | Syncing Area.004
+Fra:1 Mem:194.49M (Peak 194.70M) | Time:00:00.03 | Syncing Area.005
+Fra:1 Mem:194.49M (Peak 194.70M) | Time:00:00.03 | Syncing Area.006
+Fra:1 Mem:194.49M (Peak 194.70M) | Time:00:00.03 | Syncing Area.007
+Fra:1 Mem:194.49M (Peak 194.70M) | Time:00:00.03 | Syncing Area.008
+Fra:1 Mem:194.49M (Peak 194.70M) | Time:00:00.03 | Syncing Native boarding boundary
+Fra:1 Mem:194.50M (Peak 194.71M) | Time:00:00.03 | Syncing Native boarding boundary.001
+Fra:1 Mem:194.50M (Peak 194.71M) | Time:00:00.03 | Syncing Native boarding boundary.002
+Fra:1 Mem:194.50M (Peak 194.71M) | Time:00:00.03 | Syncing Native boarding boundary.003
+Fra:1 Mem:194.51M (Peak 194.71M) | Time:00:00.03 | Syncing Cube
+Fra:1 Mem:194.52M (Peak 194.72M) | Time:00:00.03 | Syncing Cube.001
+Fra:1 Mem:194.52M (Peak 194.73M) | Time:00:00.03 | Syncing Cube.002
+Fra:1 Mem:194.53M (Peak 194.73M) | Time:00:00.03 | Syncing Cube.003
+Fra:1 Mem:194.53M (Peak 194.73M) | Time:00:00.03 | Syncing Cube.004
+Fra:1 Mem:194.54M (Peak 194.73M) | Time:00:00.03 | Syncing Cube.005
+Fra:1 Mem:194.54M (Peak 194.73M) | Time:00:00.03 | Syncing Cube.006
+Fra:1 Mem:194.55M (Peak 194.73M) | Time:00:00.03 | Syncing Cube.007
+Fra:1 Mem:194.55M (Peak 194.73M) | Time:00:00.03 | Syncing Cube.008
+Fra:1 Mem:194.56M (Peak 194.73M) | Time:00:00.03 | Syncing Cube.009
+Fra:1 Mem:194.56M (Peak 194.73M) | Time:00:00.03 | Syncing Cube.010
+Fra:1 Mem:194.57M (Peak 194.73M) | Time:00:00.03 | Syncing Cube.011
+Fra:1 Mem:194.57M (Peak 194.73M) | Time:00:00.03 | Syncing Cube.012
+Fra:1 Mem:189.78M (Peak 194.73M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:181.82M (Peak 194.73M) | Time:00:00.25 | Rendering 26 / 64 samples
+Fra:1 Mem:181.82M (Peak 194.73M) | Time:00:00.44 | Rendering 51 / 64 samples
+Fra:1 Mem:181.82M (Peak 194.73M) | Time:00:00.53 | Rendering 64 / 64 samples
+Saved: 'E:\MC 1.20.1 联机用\.minecraft\versions\1.20.4-Fabric\resourcepacks\济南地铁-济阳线-6.1sol\preview\v8_doorway_alignment.png'
+ Time: 00:00.69 (Saving: 00:00.14)
+
+Info: Saved "jiyang_sfy08_v8.blend"
+
+Blender quit

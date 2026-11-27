@@ -1,0 +1,705 @@
+Compiled from "VehicleSelectorScreen.java"
+public class org.mtr.mod.screen.VehicleSelectorScreen extends org.mtr.mod.screen.DashboardListSelectorScreen implements org.mtr.mod.Icons {
+  private final org.mtr.mapping.mapper.ButtonWidgetExtension buttonDuplicateVehicleCars;
+
+  private final org.mtr.core.data.Siding siding;
+
+  private static final org.mtr.libraries.it.unimi.dsi.fastutil.objects.Object2ObjectAVLTreeMap<java.lang.String, java.lang.String> WIKIPEDIA_ARTICLES;
+
+  public org.mtr.mod.screen.VehicleSelectorScreen(org.mtr.core.data.Siding, org.mtr.mapping.mapper.ScreenExtension);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #41                 // Method org/mtr/core/data/Siding.getTransportMode:()Lorg/mtr/core/data/TransportMode;
+       5: invokestatic  #45                 // Method getVehicleList:(Lorg/mtr/core/data/TransportMode;)Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList;
+       8: aload_1
+       9: invokestatic  #49                 // Method getSelectedIds:(Lorg/mtr/core/data/Siding;)Lorg/mtr/libraries/it/unimi/dsi/fastutil/longs/LongArrayList;
+      12: iconst_0
+      13: iconst_1
+      14: aload_2
+      15: invokespecial #52                 // Method org/mtr/mod/screen/DashboardListSelectorScreen."<init>":(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList;Lorg/mtr/libraries/it/unimi/dsi/fastutil/longs/LongCollection;ZZLorg/mtr/mapping/mapper/ScreenExtension;)V
+      18: aload_0
+      19: new           #54                 // class org/mtr/mapping/mapper/ButtonWidgetExtension
+      22: dup
+      23: iconst_0
+      24: iconst_0
+      25: iconst_0
+      26: bipush        20
+      28: getstatic     #58                 // Field org/mtr/mod/generated/lang/TranslationProvider.GUI_MTR_DUPLICATE_VEHICLE_CARS:Lorg/mtr/mod/generated/lang/TranslationProvider$TranslationHolder;
+      31: iconst_0
+      32: anewarray     #60                 // class java/lang/Object
+      35: invokevirtual #64                 // Method org/mtr/mod/generated/lang/TranslationProvider$TranslationHolder.getMutableText:([Ljava/lang/Object;)Lorg/mtr/mapping/holder/MutableText;
+      38: aload_0
+      39: aload_1
+      40: invokedynamic #82,  0             // InvokeDynamic #0:onPress2:(Lorg/mtr/mod/screen/VehicleSelectorScreen;Lorg/mtr/core/data/Siding;)Lorg/mtr/mapping/holder/PressAction;
+      45: invokespecial #85                 // Method org/mtr/mapping/mapper/ButtonWidgetExtension."<init>":(IIIILorg/mtr/mapping/holder/MutableText;Lorg/mtr/mapping/holder/PressAction;)V
+      48: putfield      #87                 // Field buttonDuplicateVehicleCars:Lorg/mtr/mapping/mapper/ButtonWidgetExtension;
+      51: aload_0
+      52: aload_1
+      53: putfield      #89                 // Field siding:Lorg/mtr/core/data/Siding;
+      56: return
+
+  protected void init2();
+    Code:
+       0: aload_0
+       1: invokespecial #96                 // Method org/mtr/mod/screen/DashboardListSelectorScreen.init2:()V
+       4: iconst_0
+       5: aload_0
+       6: getfield      #100                // Field field_22789:I
+       9: bipush        80
+      11: isub
+      12: sipush        288
+      15: isub
+      16: invokestatic  #106                // Method java/lang/Math.max:(II)I
+      19: istore_1
+      20: aload_0
+      21: getfield      #110                // Field availableList:Lorg/mtr/mod/screen/DashboardList;
+      24: bipush        40
+      26: iload_1
+      27: iadd
+      28: putfield      #115                // Field org/mtr/mod/screen/DashboardList.x:I
+      31: aload_0
+      32: getfield      #118                // Field selectedList:Lorg/mtr/mod/screen/DashboardList;
+      35: bipush        60
+      37: iload_1
+      38: iadd
+      39: sipush        144
+      42: iadd
+      43: putfield      #115                // Field org/mtr/mod/screen/DashboardList.x:I
+      46: aload_0
+      47: getfield      #121                // Field buttonDone:Lorg/mtr/mapping/mapper/ButtonWidgetExtension;
+      50: bipush        40
+      52: iload_1
+      53: iadd
+      54: aload_0
+      55: getfield      #124                // Field field_22790:I
+      58: bipush        40
+      60: isub
+      61: sipush        144
+      64: invokestatic  #130                // InterfaceMethod org/mtr/mod/client/IDrawing.setPositionAndWidth:(Lorg/mtr/mapping/mapper/ButtonWidgetExtension;III)V
+      67: aload_0
+      68: getfield      #87                 // Field buttonDuplicateVehicleCars:Lorg/mtr/mapping/mapper/ButtonWidgetExtension;
+      71: bipush        60
+      73: iload_1
+      74: iadd
+      75: sipush        144
+      78: iadd
+      79: aload_0
+      80: getfield      #124                // Field field_22790:I
+      83: bipush        40
+      85: isub
+      86: sipush        144
+      89: invokestatic  #130                // InterfaceMethod org/mtr/mod/client/IDrawing.setPositionAndWidth:(Lorg/mtr/mapping/mapper/ButtonWidgetExtension;III)V
+      92: aload_0
+      93: new           #132                // class org/mtr/mapping/holder/ClickableWidget
+      96: dup
+      97: aload_0
+      98: getfield      #87                 // Field buttonDuplicateVehicleCars:Lorg/mtr/mapping/mapper/ButtonWidgetExtension;
+     101: invokespecial #135                // Method org/mtr/mapping/holder/ClickableWidget."<init>":(Lnet/minecraft/class_339;)V
+     104: invokevirtual #139                // Method addChild:(Lorg/mtr/mapping/holder/ClickableWidget;)V
+     107: return
+
+  public void renderAdditional(org.mtr.mapping.mapper.GraphicsHolder, int, int, float);
+    Code:
+       0: iconst_0
+       1: aload_0
+       2: getfield      #100                // Field field_22789:I
+       5: bipush        80
+       7: isub
+       8: sipush        288
+      11: isub
+      12: invokestatic  #106                // Method java/lang/Math.max:(II)I
+      15: istore        5
+      17: aload_1
+      18: getstatic     #149                // Field org/mtr/mod/generated/lang/TranslationProvider.GUI_MTR_AVAILABLE:Lorg/mtr/mod/generated/lang/TranslationProvider$TranslationHolder;
+      21: iconst_0
+      22: anewarray     #60                 // class java/lang/Object
+      25: invokevirtual #64                 // Method org/mtr/mod/generated/lang/TranslationProvider$TranslationHolder.getMutableText:([Ljava/lang/Object;)Lorg/mtr/mapping/holder/MutableText;
+      28: bipush        40
+      30: iload         5
+      32: iadd
+      33: bipush        72
+      35: iadd
+      36: bipush        20
+      38: iconst_m1
+      39: invokevirtual #155                // Method org/mtr/mapping/mapper/GraphicsHolder.drawCenteredText:(Lorg/mtr/mapping/holder/MutableText;III)V
+      42: aload_1
+      43: getstatic     #158                // Field org/mtr/mod/generated/lang/TranslationProvider.GUI_MTR_SELECTED:Lorg/mtr/mod/generated/lang/TranslationProvider$TranslationHolder;
+      46: iconst_0
+      47: anewarray     #60                 // class java/lang/Object
+      50: invokevirtual #64                 // Method org/mtr/mod/generated/lang/TranslationProvider$TranslationHolder.getMutableText:([Ljava/lang/Object;)Lorg/mtr/mapping/holder/MutableText;
+      53: bipush        60
+      55: iload         5
+      57: iadd
+      58: sipush        216
+      61: iadd
+      62: bipush        20
+      64: iconst_m1
+      65: invokevirtual #155                // Method org/mtr/mapping/mapper/GraphicsHolder.drawCenteredText:(Lorg/mtr/mapping/holder/MutableText;III)V
+      68: aload_0
+      69: getfield      #110                // Field availableList:Lorg/mtr/mod/screen/DashboardList;
+      72: invokevirtual #162                // Method org/mtr/mod/screen/DashboardList.getHoverItemIndex:()I
+      75: istore        6
+      77: aload_0
+      78: getfield      #89                 // Field siding:Lorg/mtr/core/data/Siding;
+      81: invokevirtual #41                 // Method org/mtr/core/data/Siding.getTransportMode:()Lorg/mtr/core/data/TransportMode;
+      84: iload         6
+      86: aload_0
+      87: aload_1
+      88: invokedynamic #175,  0            // InvokeDynamic #1:accept:(Lorg/mtr/mod/screen/VehicleSelectorScreen;Lorg/mtr/mapping/mapper/GraphicsHolder;)Ljava/util/function/Consumer;
+      93: invokestatic  #181                // Method org/mtr/mod/client/CustomResourceLoader.getVehicleByIndex:(Lorg/mtr/core/data/TransportMode;ILjava/util/function/Consumer;)V
+      96: return
+
+  protected void updateList();
+    Code:
+       0: new           #187                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+       3: dup
+       4: invokespecial #189                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList."<init>":()V
+       7: astore_1
+       8: aload_0
+       9: getfield      #193                // Field selectedIds:Lorg/mtr/libraries/it/unimi/dsi/fastutil/longs/LongCollection;
+      12: aload_0
+      13: aload_1
+      14: invokedynamic #203,  0            // InvokeDynamic #2:accept:(Lorg/mtr/mod/screen/VehicleSelectorScreen;Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;)Lorg/mtr/libraries/it/unimi/dsi/fastutil/longs/LongConsumer;
+      19: invokeinterface #209,  2          // InterfaceMethod org/mtr/libraries/it/unimi/dsi/fastutil/longs/LongCollection.forEach:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/longs/LongConsumer;)V
+      24: aload_0
+      25: getfield      #89                 // Field siding:Lorg/mtr/core/data/Siding;
+      28: aload_1
+      29: invokevirtual #213                // Method org/mtr/core/data/Siding.setVehicleCars:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;)V
+      32: aload_0
+      33: getfield      #193                // Field selectedIds:Lorg/mtr/libraries/it/unimi/dsi/fastutil/longs/LongCollection;
+      36: invokeinterface #216,  1          // InterfaceMethod org/mtr/libraries/it/unimi/dsi/fastutil/longs/LongCollection.clear:()V
+      41: aload_0
+      42: getfield      #193                // Field selectedIds:Lorg/mtr/libraries/it/unimi/dsi/fastutil/longs/LongCollection;
+      45: aload_0
+      46: getfield      #89                 // Field siding:Lorg/mtr/core/data/Siding;
+      49: invokestatic  #49                 // Method getSelectedIds:(Lorg/mtr/core/data/Siding;)Lorg/mtr/libraries/it/unimi/dsi/fastutil/longs/LongArrayList;
+      52: invokeinterface #220,  2          // InterfaceMethod org/mtr/libraries/it/unimi/dsi/fastutil/longs/LongCollection.addAll:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/longs/LongCollection;)Z
+      57: pop
+      58: aload_0
+      59: invokespecial #222                // Method org/mtr/mod/screen/DashboardListSelectorScreen.updateList:()V
+      62: getstatic     #228                // Field org/mtr/mod/InitClient.REGISTRY_CLIENT:Lorg/mtr/mapping/registry/RegistryClient;
+      65: new           #230                // class org/mtr/mod/packet/PacketUpdateData
+      68: dup
+      69: new           #232                // class org/mtr/core/operation/UpdateDataRequest
+      72: dup
+      73: invokestatic  #238                // Method org/mtr/mod/client/MinecraftClientData.getDashboardInstance:()Lorg/mtr/mod/client/MinecraftClientData;
+      76: invokespecial #241                // Method org/mtr/core/operation/UpdateDataRequest."<init>":(Lorg/mtr/core/data/Data;)V
+      79: aload_0
+      80: getfield      #89                 // Field siding:Lorg/mtr/core/data/Siding;
+      83: invokevirtual #245                // Method org/mtr/core/operation/UpdateDataRequest.addSiding:(Lorg/mtr/core/data/Siding;)Lorg/mtr/core/operation/UpdateDataRequest;
+      86: invokespecial #248                // Method org/mtr/mod/packet/PacketUpdateData."<init>":(Lorg/mtr/core/operation/UpdateDataRequest;)V
+      89: invokevirtual #254                // Method org/mtr/mapping/registry/RegistryClient.sendPacketToServer:(Lorg/mtr/mapping/registry/PacketHandler;)V
+      92: aload_0
+      93: getfield      #89                 // Field siding:Lorg/mtr/core/data/Siding;
+      96: invokevirtual #258                // Method org/mtr/core/data/Siding.getVehicleCars:()Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+      99: astore_2
+     100: aload_0
+     101: getfield      #89                 // Field siding:Lorg/mtr/core/data/Siding;
+     104: invokevirtual #262                // Method org/mtr/core/data/Siding.getRailLength:()D
+     107: dstore_3
+     108: iconst_0
+     109: istore        5
+     111: iload         5
+     113: aload_2
+     114: invokevirtual #265                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.size:()I
+     117: if_icmpge     152
+     120: dload_3
+     121: aload_2
+     122: iload         5
+     124: invokevirtual #269                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.get:(I)Ljava/lang/Object;
+     127: checkcast     #271                // class org/mtr/core/data/VehicleCar
+     130: iload         5
+     132: ifne          139
+     135: iconst_1
+     136: goto          140
+     139: iconst_0
+     140: iconst_0
+     141: invokevirtual #275                // Method org/mtr/core/data/VehicleCar.getTotalLength:(ZZ)D
+     144: dsub
+     145: dstore_3
+     146: iinc          5, 1
+     149: goto          111
+     152: aload_0
+     153: getfield      #279                // Field allData:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList;
+     156: invokevirtual #285                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList.iterator:()Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectListIterator;
+     159: astore        5
+     161: aload         5
+     163: invokeinterface #291,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     168: ifeq          233
+     171: aload         5
+     173: invokeinterface #295,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     178: checkcast     #297                // class org/mtr/mod/screen/DashboardListItem
+     181: astore        6
+     183: aload         6
+     185: instanceof    #9                  // class org/mtr/mod/screen/VehicleSelectorScreen$VehicleForList
+     188: ifeq          230
+     191: aload         6
+     193: checkcast     #9                  // class org/mtr/mod/screen/VehicleSelectorScreen$VehicleForList
+     196: astore        7
+     198: aload         7
+     200: aload         7
+     202: getfield      #301                // Field org/mtr/mod/screen/VehicleSelectorScreen$VehicleForList.vehicleResource:Lorg/mtr/mod/resource/VehicleResource;
+     205: invokevirtual #306                // Method org/mtr/mod/resource/VehicleResource.getCouplingPadding1:()D
+     208: aload         7
+     210: getfield      #301                // Field org/mtr/mod/screen/VehicleSelectorScreen$VehicleForList.vehicleResource:Lorg/mtr/mod/resource/VehicleResource;
+     213: invokevirtual #309                // Method org/mtr/mod/resource/VehicleResource.getLength:()D
+     216: dadd
+     217: dload_3
+     218: dcmpl
+     219: ifle          226
+     222: iconst_1
+     223: goto          227
+     226: iconst_0
+     227: putfield      #313                // Field org/mtr/mod/screen/VehicleSelectorScreen$VehicleForList.disabled:Z
+     230: goto          161
+     233: return
+
+  private int drawWrappedText(org.mtr.mapping.mapper.GraphicsHolder, org.mtr.mapping.holder.MutableText, int, int);
+    Code:
+       0: aload_2
+       1: iconst_0
+       2: aload_0
+       3: getfield      #100                // Field field_22789:I
+       6: bipush        80
+       8: isub
+       9: sipush        288
+      12: isub
+      13: invokestatic  #106                // Method java/lang/Math.max:(II)I
+      16: invokestatic  #333                // Method org/mtr/mapping/mapper/GraphicsHolder.wrapLines:(Lorg/mtr/mapping/holder/MutableText;I)Ljava/util/List;
+      19: astore        5
+      21: iload_3
+      22: istore        6
+      24: aload         5
+      26: invokeinterface #338,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      31: astore        7
+      33: aload         7
+      35: invokeinterface #291,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      40: ifeq          124
+      43: aload         7
+      45: invokeinterface #295,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      50: checkcast     #340                // class org/mtr/mapping/holder/OrderedText
+      53: astore        8
+      55: iload         6
+      57: bipush        8
+      59: iadd
+      60: iconst_2
+      61: iadd
+      62: istore        9
+      64: iload         9
+      66: aload_0
+      67: getfield      #124                // Field field_22790:I
+      70: bipush        20
+      72: isub
+      73: bipush        8
+      75: isub
+      76: if_icmple     101
+      79: aload_1
+      80: ldc_w         #342                // String ...
+      83: bipush        20
+      85: iload         6
+      87: iload         4
+      89: iconst_0
+      90: invokestatic  #345                // Method org/mtr/mapping/mapper/GraphicsHolder.getDefaultLight:()I
+      93: invokevirtual #349                // Method org/mtr/mapping/mapper/GraphicsHolder.drawText:(Ljava/lang/String;IIIZI)V
+      96: aload_0
+      97: getfield      #124                // Field field_22790:I
+     100: ireturn
+     101: aload_1
+     102: aload         8
+     104: bipush        20
+     106: iload         6
+     108: iload         4
+     110: iconst_0
+     111: invokestatic  #345                // Method org/mtr/mapping/mapper/GraphicsHolder.getDefaultLight:()I
+     114: invokevirtual #352                // Method org/mtr/mapping/mapper/GraphicsHolder.drawText:(Lorg/mtr/mapping/holder/OrderedText;IIIZI)V
+     117: iload         9
+     119: istore        6
+     121: goto          33
+     124: iload         6
+     126: bipush        6
+     128: iadd
+     129: ireturn
+
+  private static org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectImmutableList<org.mtr.mod.screen.DashboardListItem> getVehicleList(org.mtr.core.data.TransportMode);
+    Code:
+       0: new           #187                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+       3: dup
+       4: invokespecial #189                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList."<init>":()V
+       7: astore_1
+       8: iconst_1
+       9: newarray       long
+      11: dup
+      12: iconst_0
+      13: lconst_0
+      14: lastore
+      15: astore_2
+      16: aload_0
+      17: aload_1
+      18: aload_2
+      19: invokedynamic #370,  0            // InvokeDynamic #3:accept:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;[J)Ljava/util/function/Consumer;
+      24: invokestatic  #374                // Method org/mtr/mod/client/CustomResourceLoader.iterateVehicles:(Lorg/mtr/core/data/TransportMode;Ljava/util/function/Consumer;)V
+      27: new           #281                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList
+      30: dup
+      31: aload_1
+      32: invokespecial #377                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList."<init>":(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectList;)V
+      35: areturn
+
+  private static org.mtr.libraries.it.unimi.dsi.fastutil.longs.LongArrayList getSelectedIds(org.mtr.core.data.Siding);
+    Code:
+       0: aload_0
+       1: invokevirtual #41                 // Method org/mtr/core/data/Siding.getTransportMode:()Lorg/mtr/core/data/TransportMode;
+       4: invokestatic  #45                 // Method getVehicleList:(Lorg/mtr/core/data/TransportMode;)Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList;
+       7: astore_1
+       8: new           #384                // class org/mtr/libraries/it/unimi/dsi/fastutil/longs/LongArrayList
+      11: dup
+      12: invokespecial #385                // Method org/mtr/libraries/it/unimi/dsi/fastutil/longs/LongArrayList."<init>":()V
+      15: astore_2
+      16: aload_0
+      17: invokevirtual #258                // Method org/mtr/core/data/Siding.getVehicleCars:()Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+      20: aload_1
+      21: aload_2
+      22: invokedynamic #395,  0            // InvokeDynamic #4:accept:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList;Lorg/mtr/libraries/it/unimi/dsi/fastutil/longs/LongArrayList;)Ljava/util/function/Consumer;
+      27: invokevirtual #398                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.forEach:(Ljava/util/function/Consumer;)V
+      30: aload_2
+      31: areturn
+
+  private static java.lang.String fetchWikipediaArticle(java.lang.String);
+    Code:
+       0: getstatic     #405                // Field WIKIPEDIA_ARTICLES:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectAVLTreeMap;
+       3: aload_0
+       4: invokevirtual #410                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectAVLTreeMap.get:(Ljava/lang/Object;)Ljava/lang/Object;
+       7: checkcast     #412                // class java/lang/String
+      10: astore_1
+      11: aload_1
+      12: ifnonnull     40
+      15: aload_0
+      16: invokedynamic #422,  0            // InvokeDynamic #5:run:(Ljava/lang/String;)Ljava/lang/Runnable;
+      21: invokestatic  #428                // Method java/util/concurrent/CompletableFuture.runAsync:(Ljava/lang/Runnable;)Ljava/util/concurrent/CompletableFuture;
+      24: pop
+      25: getstatic     #405                // Field WIKIPEDIA_ARTICLES:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectAVLTreeMap;
+      28: aload_0
+      29: ldc_w         #430                // String
+      32: invokevirtual #434                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectAVLTreeMap.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      35: pop
+      36: ldc_w         #430                // String
+      39: areturn
+      40: aload_1
+      41: areturn
+
+  private static void lambda$fetchWikipediaArticle$11(java.lang.String);
+    Code:
+       0: aload_0
+       1: invokedynamic #447,  0            // InvokeDynamic #6:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       6: aload_0
+       7: invokedynamic #457,  0            // InvokeDynamic #7:accept:(Ljava/lang/String;)Ljava/util/function/Consumer;
+      12: iconst_0
+      13: anewarray     #412                // class java/lang/String
+      16: invokestatic  #463                // Method org/mtr/mod/Init.openConnectionSafeJson:(Ljava/lang/String;Ljava/util/function/Consumer;[Ljava/lang/String;)V
+      19: return
+
+  private static void lambda$fetchWikipediaArticle$10(java.lang.String, org.mtr.libraries.com.google.gson.JsonElement);
+    Code:
+       0: aload_1
+       1: invokevirtual #470                // Method org/mtr/libraries/com/google/gson/JsonElement.getAsJsonObject:()Lorg/mtr/libraries/com/google/gson/JsonObject;
+       4: ldc_w         #472                // String query
+       7: invokevirtual #477                // Method org/mtr/libraries/com/google/gson/JsonObject.getAsJsonObject:(Ljava/lang/String;)Lorg/mtr/libraries/com/google/gson/JsonObject;
+      10: ldc_w         #479                // String pages
+      13: invokevirtual #477                // Method org/mtr/libraries/com/google/gson/JsonObject.getAsJsonObject:(Ljava/lang/String;)Lorg/mtr/libraries/com/google/gson/JsonObject;
+      16: astore_2
+      17: aload_2
+      18: invokevirtual #483                // Method org/mtr/libraries/com/google/gson/JsonObject.entrySet:()Ljava/util/Set;
+      21: invokeinterface #489,  1          // InterfaceMethod java/util/Set.stream:()Ljava/util/stream/Stream;
+      26: invokeinterface #495,  1          // InterfaceMethod java/util/stream/Stream.findFirst:()Ljava/util/Optional;
+      31: aload_0
+      32: aload_2
+      33: invokedynamic #505,  0            // InvokeDynamic #8:accept:(Ljava/lang/String;Lorg/mtr/libraries/com/google/gson/JsonObject;)Ljava/util/function/Consumer;
+      38: invokevirtual #510                // Method java/util/Optional.ifPresent:(Ljava/util/function/Consumer;)V
+      41: return
+
+  private static void lambda$fetchWikipediaArticle$9(java.lang.String, org.mtr.libraries.com.google.gson.JsonObject, java.util.Map$Entry);
+    Code:
+       0: getstatic     #405                // Field WIKIPEDIA_ARTICLES:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectAVLTreeMap;
+       3: aload_0
+       4: aload_1
+       5: aload_2
+       6: invokeinterface #517,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+      11: checkcast     #412                // class java/lang/String
+      14: invokevirtual #477                // Method org/mtr/libraries/com/google/gson/JsonObject.getAsJsonObject:(Ljava/lang/String;)Lorg/mtr/libraries/com/google/gson/JsonObject;
+      17: ldc_w         #519                // String extract
+      20: invokevirtual #522                // Method org/mtr/libraries/com/google/gson/JsonObject.get:(Ljava/lang/String;)Lorg/mtr/libraries/com/google/gson/JsonElement;
+      23: invokevirtual #526                // Method org/mtr/libraries/com/google/gson/JsonElement.getAsString:()Ljava/lang/String;
+      26: invokevirtual #434                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectAVLTreeMap.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      29: pop
+      30: return
+
+  private static void lambda$getSelectedIds$8(org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectImmutableList, org.mtr.libraries.it.unimi.dsi.fastutil.longs.LongArrayList, org.mtr.core.data.VehicleCar);
+    Code:
+       0: aload_0
+       1: invokevirtual #529                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList.stream:()Ljava/util/stream/Stream;
+       4: aload_2
+       5: invokedynamic #542,  0            // InvokeDynamic #9:test:(Lorg/mtr/core/data/VehicleCar;)Ljava/util/function/Predicate;
+      10: invokeinterface #546,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      15: invokedynamic #558,  0            // InvokeDynamic #10:applyAsLong:()Ljava/util/function/ToLongFunction;
+      20: invokeinterface #562,  2          // InterfaceMethod java/util/stream/Stream.mapToLong:(Ljava/util/function/ToLongFunction;)Ljava/util/stream/LongStream;
+      25: invokeinterface #567,  1          // InterfaceMethod java/util/stream/LongStream.findFirst:()Ljava/util/OptionalLong;
+      30: aload_1
+      31: dup
+      32: invokestatic  #572                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      35: pop
+      36: invokedynamic #580,  0            // InvokeDynamic #11:accept:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/longs/LongArrayList;)Ljava/util/function/LongConsumer;
+      41: invokevirtual #585                // Method java/util/OptionalLong.ifPresent:(Ljava/util/function/LongConsumer;)V
+      44: return
+
+  private static long lambda$getSelectedIds$7(org.mtr.mod.screen.DashboardListItem);
+    Code:
+       0: aload_0
+       1: getfield      #589                // Field org/mtr/mod/screen/DashboardListItem.id:J
+       4: lreturn
+
+  private static boolean lambda$getSelectedIds$6(org.mtr.core.data.VehicleCar, org.mtr.mod.screen.DashboardListItem);
+    Code:
+       0: aload_1
+       1: instanceof    #9                  // class org/mtr/mod/screen/VehicleSelectorScreen$VehicleForList
+       4: ifeq          31
+       7: aload_0
+       8: invokevirtual #592                // Method org/mtr/core/data/VehicleCar.getVehicleId:()Ljava/lang/String;
+      11: aload_1
+      12: checkcast     #9                  // class org/mtr/mod/screen/VehicleSelectorScreen$VehicleForList
+      15: getfield      #301                // Field org/mtr/mod/screen/VehicleSelectorScreen$VehicleForList.vehicleResource:Lorg/mtr/mod/resource/VehicleResource;
+      18: invokevirtual #595                // Method org/mtr/mod/resource/VehicleResource.getId:()Ljava/lang/String;
+      21: invokevirtual #598                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      24: ifeq          31
+      27: iconst_1
+      28: goto          32
+      31: iconst_0
+      32: ireturn
+
+  private static void lambda$getVehicleList$5(org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList, long[], org.mtr.mod.resource.VehicleResource);
+    Code:
+       0: aload_0
+       1: new           #9                  // class org/mtr/mod/screen/VehicleSelectorScreen$VehicleForList
+       4: dup
+       5: aload_1
+       6: iconst_0
+       7: laload
+       8: aload_2
+       9: invokespecial #601                // Method org/mtr/mod/screen/VehicleSelectorScreen$VehicleForList."<init>":(JLorg/mtr/mod/resource/VehicleResource;)V
+      12: invokevirtual #603                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.add:(Ljava/lang/Object;)Z
+      15: pop
+      16: aload_1
+      17: iconst_0
+      18: dup2
+      19: laload
+      20: lconst_1
+      21: ladd
+      22: lastore
+      23: return
+
+  private void lambda$updateList$4(org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList, long);
+    Code:
+       0: aload_0
+       1: getfield      #279                // Field allData:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList;
+       4: invokevirtual #529                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectImmutableList.stream:()Ljava/util/stream/Stream;
+       7: lload_2
+       8: invokedynamic #612,  0            // InvokeDynamic #12:test:(J)Ljava/util/function/Predicate;
+      13: invokeinterface #546,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      18: invokeinterface #495,  1          // InterfaceMethod java/util/stream/Stream.findFirst:()Ljava/util/Optional;
+      23: aload_1
+      24: invokedynamic #622,  0            // InvokeDynamic #13:accept:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;)Ljava/util/function/Consumer;
+      29: invokevirtual #510                // Method java/util/Optional.ifPresent:(Ljava/util/function/Consumer;)V
+      32: return
+
+  private static void lambda$updateList$3(org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectArrayList, org.mtr.mod.screen.DashboardListItem);
+    Code:
+       0: aload_1
+       1: instanceof    #9                  // class org/mtr/mod/screen/VehicleSelectorScreen$VehicleForList
+       4: ifeq          55
+       7: aload_1
+       8: checkcast     #9                  // class org/mtr/mod/screen/VehicleSelectorScreen$VehicleForList
+      11: getfield      #301                // Field org/mtr/mod/screen/VehicleSelectorScreen$VehicleForList.vehicleResource:Lorg/mtr/mod/resource/VehicleResource;
+      14: astore_2
+      15: aload_0
+      16: new           #271                // class org/mtr/core/data/VehicleCar
+      19: dup
+      20: aload_2
+      21: invokevirtual #595                // Method org/mtr/mod/resource/VehicleResource.getId:()Ljava/lang/String;
+      24: aload_2
+      25: invokevirtual #309                // Method org/mtr/mod/resource/VehicleResource.getLength:()D
+      28: aload_2
+      29: invokevirtual #625                // Method org/mtr/mod/resource/VehicleResource.getWidth:()D
+      32: aload_2
+      33: invokevirtual #628                // Method org/mtr/mod/resource/VehicleResource.getBogie1Position:()D
+      36: aload_2
+      37: invokevirtual #631                // Method org/mtr/mod/resource/VehicleResource.getBogie2Position:()D
+      40: aload_2
+      41: invokevirtual #306                // Method org/mtr/mod/resource/VehicleResource.getCouplingPadding1:()D
+      44: aload_2
+      45: invokevirtual #634                // Method org/mtr/mod/resource/VehicleResource.getCouplingPadding2:()D
+      48: invokespecial #637                // Method org/mtr/core/data/VehicleCar."<init>":(Ljava/lang/String;DDDDDD)V
+      51: invokevirtual #603                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.add:(Ljava/lang/Object;)Z
+      54: pop
+      55: return
+
+  private static boolean lambda$updateList$2(long, org.mtr.mod.screen.DashboardListItem);
+    Code:
+       0: aload_2
+       1: getfield      #589                // Field org/mtr/mod/screen/DashboardListItem.id:J
+       4: lload_0
+       5: lcmp
+       6: ifne          13
+       9: iconst_1
+      10: goto          14
+      13: iconst_0
+      14: ireturn
+
+  private void lambda$renderAdditional$1(org.mtr.mapping.mapper.GraphicsHolder, org.mtr.mod.resource.VehicleResource);
+    Code:
+       0: bipush        20
+       2: istore_3
+       3: aload_0
+       4: aload_1
+       5: aload_2
+       6: invokevirtual #641                // Method org/mtr/mod/resource/VehicleResource.getName:()Lorg/mtr/mapping/holder/MutableText;
+       9: iload_3
+      10: iconst_m1
+      11: invokevirtual #643                // Method drawWrappedText:(Lorg/mtr/mapping/mapper/GraphicsHolder;Lorg/mtr/mapping/holder/MutableText;II)I
+      14: istore_3
+      15: aload_0
+      16: aload_1
+      17: getstatic     #646                // Field org/mtr/mod/generated/lang/TranslationProvider.GUI_MTR_VEHICLE_LENGTH:Lorg/mtr/mod/generated/lang/TranslationProvider$TranslationHolder;
+      20: iconst_1
+      21: anewarray     #60                 // class java/lang/Object
+      24: dup
+      25: iconst_0
+      26: aload_2
+      27: invokevirtual #309                // Method org/mtr/mod/resource/VehicleResource.getLength:()D
+      30: invokestatic  #652                // Method java/lang/Double.valueOf:(D)Ljava/lang/Double;
+      33: aastore
+      34: invokevirtual #64                 // Method org/mtr/mod/generated/lang/TranslationProvider$TranslationHolder.getMutableText:([Ljava/lang/Object;)Lorg/mtr/mapping/holder/MutableText;
+      37: iload_3
+      38: iconst_m1
+      39: invokevirtual #643                // Method drawWrappedText:(Lorg/mtr/mapping/mapper/GraphicsHolder;Lorg/mtr/mapping/holder/MutableText;II)I
+      42: istore_3
+      43: aload_2
+      44: invokevirtual #655                // Method org/mtr/mod/resource/VehicleResource.getDescription:()Lorg/mtr/mapping/holder/MutableText;
+      47: invokevirtual #660                // Method org/mtr/mapping/holder/MutableText.getString:()Ljava/lang/String;
+      50: astore        4
+      52: aload         4
+      54: invokevirtual #663                // Method java/lang/String.isEmpty:()Z
+      57: ifne          113
+      60: aload         4
+      62: ldc_w         #665                // String [|\n]
+      65: invokevirtual #669                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+      68: astore        5
+      70: aload         5
+      72: arraylength
+      73: istore        6
+      75: iconst_0
+      76: istore        7
+      78: iload         7
+      80: iload         6
+      82: if_icmpge     113
+      85: aload         5
+      87: iload         7
+      89: aaload
+      90: astore        8
+      92: aload_0
+      93: aload_1
+      94: aload         8
+      96: invokestatic  #677                // Method org/mtr/mapping/mapper/TextHelper.literal:(Ljava/lang/String;)Lorg/mtr/mapping/holder/MutableText;
+      99: iload_3
+     100: ldc_w         #678                // int -5592406
+     103: invokevirtual #643                // Method drawWrappedText:(Lorg/mtr/mapping/mapper/GraphicsHolder;Lorg/mtr/mapping/holder/MutableText;II)I
+     106: istore_3
+     107: iinc          7, 1
+     110: goto          78
+     113: aload_2
+     114: invokevirtual #681                // Method org/mtr/mod/resource/VehicleResource.getWikipediaArticle:()Ljava/lang/String;
+     117: astore        5
+     119: aload         5
+     121: invokevirtual #663                // Method java/lang/String.isEmpty:()Z
+     124: ifne          187
+     127: aload         5
+     129: invokestatic  #683                // Method fetchWikipediaArticle:(Ljava/lang/String;)Ljava/lang/String;
+     132: astore        6
+     134: aload         6
+     136: ldc_w         #685                // String \n
+     139: invokevirtual #669                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+     142: astore        7
+     144: aload         7
+     146: arraylength
+     147: istore        8
+     149: iconst_0
+     150: istore        9
+     152: iload         9
+     154: iload         8
+     156: if_icmpge     187
+     159: aload         7
+     161: iload         9
+     163: aaload
+     164: astore        10
+     166: aload_0
+     167: aload_1
+     168: aload         10
+     170: invokestatic  #677                // Method org/mtr/mapping/mapper/TextHelper.literal:(Ljava/lang/String;)Lorg/mtr/mapping/holder/MutableText;
+     173: iload_3
+     174: ldc_w         #678                // int -5592406
+     177: invokevirtual #643                // Method drawWrappedText:(Lorg/mtr/mapping/mapper/GraphicsHolder;Lorg/mtr/mapping/holder/MutableText;II)I
+     180: istore_3
+     181: iinc          9, 1
+     184: goto          152
+     187: return
+
+  private void lambda$new$0(org.mtr.core.data.Siding, org.mtr.mapping.holder.ButtonWidget);
+    Code:
+       0: new           #187                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+       3: dup
+       4: aload_1
+       5: invokevirtual #258                // Method org/mtr/core/data/Siding.getVehicleCars:()Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+       8: invokespecial #690                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList."<init>":(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectList;)V
+      11: astore_3
+      12: new           #187                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList
+      15: dup
+      16: aload_1
+      17: invokevirtual #258                // Method org/mtr/core/data/Siding.getVehicleCars:()Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+      20: invokespecial #690                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList."<init>":(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectList;)V
+      23: astore        4
+      25: aload         4
+      27: invokevirtual #265                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.size:()I
+      30: istore        5
+      32: aload         4
+      34: aload_3
+      35: invokevirtual #693                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.addAll:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectList;)Z
+      38: pop
+      39: aload_1
+      40: aload         4
+      42: invokevirtual #213                // Method org/mtr/core/data/Siding.setVehicleCars:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;)V
+      45: aload_1
+      46: invokevirtual #258                // Method org/mtr/core/data/Siding.getVehicleCars:()Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList;
+      49: invokevirtual #265                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/ObjectArrayList.size:()I
+      52: iload         5
+      54: if_icmpne     60
+      57: goto          63
+      60: goto          12
+      63: aload_0
+      64: getfield      #193                // Field selectedIds:Lorg/mtr/libraries/it/unimi/dsi/fastutil/longs/LongCollection;
+      67: invokeinterface #216,  1          // InterfaceMethod org/mtr/libraries/it/unimi/dsi/fastutil/longs/LongCollection.clear:()V
+      72: aload_0
+      73: getfield      #193                // Field selectedIds:Lorg/mtr/libraries/it/unimi/dsi/fastutil/longs/LongCollection;
+      76: aload_1
+      77: invokestatic  #49                 // Method getSelectedIds:(Lorg/mtr/core/data/Siding;)Lorg/mtr/libraries/it/unimi/dsi/fastutil/longs/LongArrayList;
+      80: invokeinterface #220,  2          // InterfaceMethod org/mtr/libraries/it/unimi/dsi/fastutil/longs/LongCollection.addAll:(Lorg/mtr/libraries/it/unimi/dsi/fastutil/longs/LongCollection;)Z
+      85: pop
+      86: aload_0
+      87: invokevirtual #694                // Method updateList:()V
+      90: return
+
+  static {};
+    Code:
+       0: new           #407                // class org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectAVLTreeMap
+       3: dup
+       4: invokespecial #700                // Method org/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectAVLTreeMap."<init>":()V
+       7: putstatic     #405                // Field WIKIPEDIA_ARTICLES:Lorg/mtr/libraries/it/unimi/dsi/fastutil/objects/Object2ObjectAVLTreeMap;
+      10: return
+}

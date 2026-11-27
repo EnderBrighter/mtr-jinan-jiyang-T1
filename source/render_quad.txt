@@ -1,0 +1,490 @@
+Compiled from "QuadDrawCall.java"
+public class com.lx862.mtrscripting.core.util.render.QuadDrawCall extends com.lx862.mtrscripting.core.util.render.RenderDrawCall<com.lx862.mtrscripting.core.util.render.QuadDrawCall> {
+  private static final org.mtr.mapping.holder.Identifier WHITE_TEXTURE;
+
+  private final com.lx862.mtrscripting.core.util.render.QuadDrawCall$QuadDefinition quadDefinition;
+
+  private org.mtr.mapping.holder.Direction normalOverride;
+
+  private org.mtr.mapping.holder.Identifier textureId;
+
+  private org.mtr.mod.render.QueuedRenderLayer renderType;
+
+  private int color;
+
+  private float u1;
+
+  private float v1;
+
+  private float u2;
+
+  private float v2;
+
+  public com.lx862.mtrscripting.core.util.render.QuadDrawCall();
+    Code:
+       0: aload_0
+       1: invokespecial #34                 // Method com/lx862/mtrscripting/core/util/render/RenderDrawCall."<init>":()V
+       4: aload_0
+       5: aconst_null
+       6: putfield      #36                 // Field normalOverride:Lorg/mtr/mapping/holder/Direction;
+       9: aload_0
+      10: ldc           #37                 // int 16777215
+      12: putfield      #39                 // Field color:I
+      15: aload_0
+      16: fconst_0
+      17: putfield      #41                 // Field u1:F
+      20: aload_0
+      21: fconst_0
+      22: putfield      #43                 // Field v1:F
+      25: aload_0
+      26: fconst_1
+      27: putfield      #45                 // Field u2:F
+      30: aload_0
+      31: fconst_1
+      32: putfield      #47                 // Field v2:F
+      35: aload_0
+      36: getstatic     #49                 // Field WHITE_TEXTURE:Lorg/mtr/mapping/holder/Identifier;
+      39: putfield      #51                 // Field textureId:Lorg/mtr/mapping/holder/Identifier;
+      42: aload_0
+      43: new           #8                  // class com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition
+      46: dup
+      47: invokespecial #52                 // Method com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition."<init>":()V
+      50: putfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+      53: aload_0
+      54: getstatic     #59                 // Field org/mtr/mod/render/QueuedRenderLayer.LIGHT:Lorg/mtr/mod/render/QueuedRenderLayer;
+      57: putfield      #61                 // Field renderType:Lorg/mtr/mod/render/QueuedRenderLayer;
+      60: return
+
+  public static com.lx862.mtrscripting.core.util.render.QuadDrawCall create();
+    Code:
+       0: new           #2                  // class com/lx862/mtrscripting/core/util/render/QuadDrawCall
+       3: dup
+       4: invokespecial #66                 // Method "<init>":()V
+       7: areturn
+
+  public static com.lx862.mtrscripting.core.util.render.QuadDrawCall create(java.lang.String);
+    Code:
+       0: invokestatic  #70                 // Method create:()Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall;
+       3: areturn
+
+  public com.lx862.mtrscripting.core.util.render.QuadDrawCall quad(com.lx862.mtrscripting.core.util.ScriptVector3f, com.lx862.mtrscripting.core.util.ScriptVector3f, com.lx862.mtrscripting.core.util.ScriptVector3f, com.lx862.mtrscripting.core.util.ScriptVector3f);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #81                 // Method corner1:(Lcom/lx862/mtrscripting/core/util/ScriptVector3f;)Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall;
+       5: pop
+       6: aload_0
+       7: aload_2
+       8: invokevirtual #84                 // Method corner2:(Lcom/lx862/mtrscripting/core/util/ScriptVector3f;)Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall;
+      11: pop
+      12: aload_0
+      13: aload_3
+      14: invokevirtual #87                 // Method corner3:(Lcom/lx862/mtrscripting/core/util/ScriptVector3f;)Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall;
+      17: pop
+      18: aload_0
+      19: aload         4
+      21: invokevirtual #90                 // Method corner4:(Lcom/lx862/mtrscripting/core/util/ScriptVector3f;)Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall;
+      24: pop
+      25: aload_0
+      26: areturn
+
+  public com.lx862.mtrscripting.core.util.render.QuadDrawCall corner1(com.lx862.mtrscripting.core.util.ScriptVector3f);
+    Code:
+       0: aload_0
+       1: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+       4: aload_1
+       5: invokevirtual #96                 // Method com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.setPair1:(Lcom/lx862/mtrscripting/core/util/ScriptVector3f;)V
+       8: aload_0
+       9: areturn
+
+  public com.lx862.mtrscripting.core.util.render.QuadDrawCall corner2(com.lx862.mtrscripting.core.util.ScriptVector3f);
+    Code:
+       0: aload_0
+       1: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+       4: aload_1
+       5: invokevirtual #99                 // Method com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.setPair2:(Lcom/lx862/mtrscripting/core/util/ScriptVector3f;)V
+       8: aload_0
+       9: areturn
+
+  public com.lx862.mtrscripting.core.util.render.QuadDrawCall corner3(com.lx862.mtrscripting.core.util.ScriptVector3f);
+    Code:
+       0: aload_0
+       1: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+       4: aload_1
+       5: invokevirtual #102                // Method com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.setPair3:(Lcom/lx862/mtrscripting/core/util/ScriptVector3f;)V
+       8: aload_0
+       9: areturn
+
+  public com.lx862.mtrscripting.core.util.render.QuadDrawCall corner4(com.lx862.mtrscripting.core.util.ScriptVector3f);
+    Code:
+       0: aload_0
+       1: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+       4: aload_1
+       5: invokevirtual #105                // Method com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.setPair4:(Lcom/lx862/mtrscripting/core/util/ScriptVector3f;)V
+       8: aload_0
+       9: areturn
+
+  public com.lx862.mtrscripting.core.util.render.QuadDrawCall uv(float, float, float, float);
+    Code:
+       0: aload_0
+       1: fload_1
+       2: putfield      #41                 // Field u1:F
+       5: aload_0
+       6: fload_2
+       7: putfield      #43                 // Field v1:F
+      10: aload_0
+      11: fload_3
+      12: putfield      #45                 // Field u2:F
+      15: aload_0
+      16: fload         4
+      18: putfield      #47                 // Field v2:F
+      21: aload_0
+      22: areturn
+
+  public com.lx862.mtrscripting.core.util.render.QuadDrawCall uv(float, float);
+    Code:
+       0: aload_0
+       1: fconst_0
+       2: putfield      #41                 // Field u1:F
+       5: aload_0
+       6: fconst_0
+       7: putfield      #43                 // Field v1:F
+      10: aload_0
+      11: fload_1
+      12: putfield      #45                 // Field u2:F
+      15: aload_0
+      16: fload_2
+      17: putfield      #47                 // Field v2:F
+      20: aload_0
+      21: areturn
+
+  public com.lx862.mtrscripting.core.util.render.QuadDrawCall texture(java.lang.String);
+    Code:
+       0: aload_0
+       1: new           #112                // class org/mtr/mapping/holder/Identifier
+       4: dup
+       5: aload_1
+       6: invokespecial #115                // Method org/mtr/mapping/holder/Identifier."<init>":(Ljava/lang/String;)V
+       9: invokevirtual #118                // Method texture:(Lorg/mtr/mapping/holder/Identifier;)Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall;
+      12: areturn
+
+  public com.lx862.mtrscripting.core.util.render.QuadDrawCall texture(org.mtr.mapping.holder.Identifier);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #51                 // Field textureId:Lorg/mtr/mapping/holder/Identifier;
+       5: aload_0
+       6: areturn
+
+  public com.lx862.mtrscripting.core.util.render.QuadDrawCall color(int);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: putfield      #39                 // Field color:I
+       5: aload_0
+       6: areturn
+
+  public com.lx862.mtrscripting.core.util.render.QuadDrawCall normal(int, int, int);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: iload_2
+       3: iload_3
+       4: invokestatic  #130                // Method org/mtr/mapping/holder/Direction.fromVector:(III)Lorg/mtr/mapping/holder/Direction;
+       7: putfield      #36                 // Field normalOverride:Lorg/mtr/mapping/holder/Direction;
+      10: aload_0
+      11: areturn
+
+  public com.lx862.mtrscripting.core.util.render.QuadDrawCall renderType(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #134                // Method org/mtr/mod/render/QueuedRenderLayer.valueOf:(Ljava/lang/String;)Lorg/mtr/mod/render/QueuedRenderLayer;
+       5: putfield      #61                 // Field renderType:Lorg/mtr/mod/render/QueuedRenderLayer;
+       8: aload_0
+       9: areturn
+
+  public com.lx862.mtrscripting.core.util.render.QuadDrawCall copy();
+    Code:
+       0: new           #2                  // class com/lx862/mtrscripting/core/util/render/QuadDrawCall
+       3: dup
+       4: invokespecial #66                 // Method "<init>":()V
+       7: aload_0
+       8: getfield      #51                 // Field textureId:Lorg/mtr/mapping/holder/Identifier;
+      11: invokevirtual #118                // Method texture:(Lorg/mtr/mapping/holder/Identifier;)Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall;
+      14: new           #137                // class com/lx862/mtrscripting/core/util/ScriptVector3f
+      17: dup
+      18: aload_0
+      19: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+      22: getfield      #140                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.x1:F
+      25: aload_0
+      26: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+      29: getfield      #143                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.y1:F
+      32: aload_0
+      33: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+      36: getfield      #146                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.z1:F
+      39: invokespecial #149                // Method com/lx862/mtrscripting/core/util/ScriptVector3f."<init>":(FFF)V
+      42: invokevirtual #81                 // Method corner1:(Lcom/lx862/mtrscripting/core/util/ScriptVector3f;)Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall;
+      45: new           #137                // class com/lx862/mtrscripting/core/util/ScriptVector3f
+      48: dup
+      49: aload_0
+      50: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+      53: getfield      #152                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.x2:F
+      56: aload_0
+      57: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+      60: getfield      #155                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.y2:F
+      63: aload_0
+      64: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+      67: getfield      #158                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.z2:F
+      70: invokespecial #149                // Method com/lx862/mtrscripting/core/util/ScriptVector3f."<init>":(FFF)V
+      73: invokevirtual #84                 // Method corner2:(Lcom/lx862/mtrscripting/core/util/ScriptVector3f;)Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall;
+      76: new           #137                // class com/lx862/mtrscripting/core/util/ScriptVector3f
+      79: dup
+      80: aload_0
+      81: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+      84: getfield      #161                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.x3:F
+      87: aload_0
+      88: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+      91: getfield      #164                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.y3:F
+      94: aload_0
+      95: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+      98: getfield      #167                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.z3:F
+     101: invokespecial #149                // Method com/lx862/mtrscripting/core/util/ScriptVector3f."<init>":(FFF)V
+     104: invokevirtual #87                 // Method corner3:(Lcom/lx862/mtrscripting/core/util/ScriptVector3f;)Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall;
+     107: new           #137                // class com/lx862/mtrscripting/core/util/ScriptVector3f
+     110: dup
+     111: aload_0
+     112: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+     115: getfield      #170                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.x4:F
+     118: aload_0
+     119: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+     122: getfield      #173                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.y4:F
+     125: aload_0
+     126: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+     129: getfield      #176                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.z4:F
+     132: invokespecial #149                // Method com/lx862/mtrscripting/core/util/ScriptVector3f."<init>":(FFF)V
+     135: invokevirtual #90                 // Method corner4:(Lcom/lx862/mtrscripting/core/util/ScriptVector3f;)Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall;
+     138: aload_0
+     139: getfield      #39                 // Field color:I
+     142: invokevirtual #178                // Method color:(I)Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall;
+     145: aload_0
+     146: getfield      #41                 // Field u1:F
+     149: aload_0
+     150: getfield      #43                 // Field v1:F
+     153: aload_0
+     154: getfield      #45                 // Field u2:F
+     157: aload_0
+     158: getfield      #47                 // Field v2:F
+     161: invokevirtual #180                // Method uv:(FFFF)Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall;
+     164: aload_0
+     165: getfield      #61                 // Field renderType:Lorg/mtr/mod/render/QueuedRenderLayer;
+     168: invokevirtual #184                // Method org/mtr/mod/render/QueuedRenderLayer.toString:()Ljava/lang/String;
+     171: invokevirtual #186                // Method renderType:(Ljava/lang/String;)Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall;
+     174: aload_0
+     175: getfield      #190                // Field storedMatrixTransformations:Lorg/mtr/mod/render/StoredMatrixTransformations;
+     178: invokevirtual #194                // Method setMatrices:(Lorg/mtr/mod/render/StoredMatrixTransformations;)Lcom/lx862/mtrscripting/core/util/render/RenderDrawCall;
+     181: checkcast     #2                  // class com/lx862/mtrscripting/core/util/render/QuadDrawCall
+     184: astore_1
+     185: aload_1
+     186: aload_0
+     187: getfield      #36                 // Field normalOverride:Lorg/mtr/mapping/holder/Direction;
+     190: putfield      #36                 // Field normalOverride:Lorg/mtr/mapping/holder/Direction;
+     193: aload_1
+     194: areturn
+
+  public void run(org.mtr.mapping.holder.World, org.mtr.mod.render.StoredMatrixTransformations, org.mtr.mapping.holder.Direction, int);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: aload_3
+       4: iload         4
+       6: invokespecial #201                // Method com/lx862/mtrscripting/core/util/render/RenderDrawCall.run:(Lorg/mtr/mapping/holder/World;Lorg/mtr/mod/render/StoredMatrixTransformations;Lorg/mtr/mapping/holder/Direction;I)V
+       9: aload_0
+      10: getfield      #61                 // Field renderType:Lorg/mtr/mod/render/QueuedRenderLayer;
+      13: aload_0
+      14: aload_2
+      15: aload_3
+      16: iload         4
+      18: invokedynamic #221,  0            // InvokeDynamic #0:accept:(Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall;Lorg/mtr/mod/render/StoredMatrixTransformations;Lorg/mtr/mapping/holder/Direction;I)Ljava/util/function/BiConsumer;
+      23: invokestatic  #227                // Method org/mtr/mod/render/MainRenderer.scheduleRender:(Lorg/mtr/mod/render/QueuedRenderLayer;Ljava/util/function/BiConsumer;)V
+      26: return
+
+  private org.mtr.mapping.holder.RenderLayer getRenderType(org.mtr.mapping.holder.Identifier);
+    Code:
+       0: aload_0
+       1: getfield      #61                 // Field renderType:Lorg/mtr/mod/render/QueuedRenderLayer;
+       4: getstatic     #233                // Field org/mtr/mod/render/QueuedRenderLayer.EXTERIOR:Lorg/mtr/mod/render/QueuedRenderLayer;
+       7: if_acmpne     15
+      10: aload_1
+      11: invokestatic  #238                // Method org/mtr/mod/render/MoreRenderLayers.getExterior:(Lorg/mtr/mapping/holder/Identifier;)Lorg/mtr/mapping/holder/RenderLayer;
+      14: areturn
+      15: aload_0
+      16: getfield      #61                 // Field renderType:Lorg/mtr/mod/render/QueuedRenderLayer;
+      19: getstatic     #241                // Field org/mtr/mod/render/QueuedRenderLayer.EXTERIOR_TRANSLUCENT:Lorg/mtr/mod/render/QueuedRenderLayer;
+      22: if_acmpne     30
+      25: aload_1
+      26: invokestatic  #244                // Method org/mtr/mod/render/MoreRenderLayers.getExteriorTranslucent:(Lorg/mtr/mapping/holder/Identifier;)Lorg/mtr/mapping/holder/RenderLayer;
+      29: areturn
+      30: aload_0
+      31: getfield      #61                 // Field renderType:Lorg/mtr/mod/render/QueuedRenderLayer;
+      34: getstatic     #247                // Field org/mtr/mod/render/QueuedRenderLayer.INTERIOR:Lorg/mtr/mod/render/QueuedRenderLayer;
+      37: if_acmpne     45
+      40: aload_1
+      41: invokestatic  #250                // Method org/mtr/mod/render/MoreRenderLayers.getInterior:(Lorg/mtr/mapping/holder/Identifier;)Lorg/mtr/mapping/holder/RenderLayer;
+      44: areturn
+      45: aload_0
+      46: getfield      #61                 // Field renderType:Lorg/mtr/mod/render/QueuedRenderLayer;
+      49: getstatic     #253                // Field org/mtr/mod/render/QueuedRenderLayer.INTERIOR_TRANSLUCENT:Lorg/mtr/mod/render/QueuedRenderLayer;
+      52: if_acmpne     60
+      55: aload_1
+      56: invokestatic  #256                // Method org/mtr/mod/render/MoreRenderLayers.getInteriorTranslucent:(Lorg/mtr/mapping/holder/Identifier;)Lorg/mtr/mapping/holder/RenderLayer;
+      59: areturn
+      60: aload_0
+      61: getfield      #61                 // Field renderType:Lorg/mtr/mod/render/QueuedRenderLayer;
+      64: getstatic     #59                 // Field org/mtr/mod/render/QueuedRenderLayer.LIGHT:Lorg/mtr/mod/render/QueuedRenderLayer;
+      67: if_acmpne     76
+      70: aload_1
+      71: iconst_0
+      72: invokestatic  #260                // Method org/mtr/mod/render/MoreRenderLayers.getLight:(Lorg/mtr/mapping/holder/Identifier;Z)Lorg/mtr/mapping/holder/RenderLayer;
+      75: areturn
+      76: aload_0
+      77: getfield      #61                 // Field renderType:Lorg/mtr/mod/render/QueuedRenderLayer;
+      80: getstatic     #263                // Field org/mtr/mod/render/QueuedRenderLayer.LIGHT_TRANSLUCENT:Lorg/mtr/mod/render/QueuedRenderLayer;
+      83: if_acmpne     92
+      86: aload_1
+      87: iconst_1
+      88: invokestatic  #260                // Method org/mtr/mod/render/MoreRenderLayers.getLight:(Lorg/mtr/mapping/holder/Identifier;Z)Lorg/mtr/mapping/holder/RenderLayer;
+      91: areturn
+      92: aload_0
+      93: getfield      #61                 // Field renderType:Lorg/mtr/mod/render/QueuedRenderLayer;
+      96: getstatic     #266                // Field org/mtr/mod/render/QueuedRenderLayer.LIGHT_2:Lorg/mtr/mod/render/QueuedRenderLayer;
+      99: if_acmpne     107
+     102: aload_1
+     103: invokestatic  #269                // Method org/mtr/mod/render/MoreRenderLayers.getLight2:(Lorg/mtr/mapping/holder/Identifier;)Lorg/mtr/mapping/holder/RenderLayer;
+     106: areturn
+     107: new           #271                // class java/lang/IllegalStateException
+     110: dup
+     111: aload_0
+     112: getfield      #61                 // Field renderType:Lorg/mtr/mod/render/QueuedRenderLayer;
+     115: invokestatic  #276                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+     118: invokedynamic #288,  0            // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     123: invokespecial #289                // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+     126: athrow
+
+  public void validate();
+    Code:
+       0: aload_0
+       1: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+       4: invokevirtual #294                // Method com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.isValid:()Z
+       7: ifne          21
+      10: new           #271                // class java/lang/IllegalStateException
+      13: dup
+      14: ldc_w         #296                // String Quad definition must have the position of the 4 vertices specified!
+      17: invokespecial #289                // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+      20: athrow
+      21: return
+
+  private void lambda$run$0(org.mtr.mod.render.StoredMatrixTransformations, org.mtr.mapping.holder.Direction, int, org.mtr.mapping.mapper.GraphicsHolder, org.mtr.mapping.holder.Vector3d);
+    Code:
+       0: aload         4
+       2: aload_0
+       3: aload_0
+       4: getfield      #51                 // Field textureId:Lorg/mtr/mapping/holder/Identifier;
+       7: invokevirtual #300                // Method getRenderType:(Lorg/mtr/mapping/holder/Identifier;)Lorg/mtr/mapping/holder/RenderLayer;
+      10: invokevirtual #306                // Method org/mtr/mapping/mapper/GraphicsHolder.createVertexConsumer:(Lorg/mtr/mapping/holder/RenderLayer;)V
+      13: aload_1
+      14: aload         4
+      16: aload         5
+      18: invokevirtual #311                // Method org/mtr/mod/render/StoredMatrixTransformations.transform:(Lorg/mtr/mapping/mapper/GraphicsHolder;Lorg/mtr/mapping/holder/Vector3d;)V
+      21: aload         4
+      23: ldc_w         #312                // float -180.0f
+      26: invokevirtual #316                // Method org/mtr/mapping/mapper/GraphicsHolder.rotateXDegrees:(F)V
+      29: aload_0
+      30: getfield      #61                 // Field renderType:Lorg/mtr/mod/render/QueuedRenderLayer;
+      33: getstatic     #247                // Field org/mtr/mod/render/QueuedRenderLayer.INTERIOR:Lorg/mtr/mod/render/QueuedRenderLayer;
+      36: if_acmpeq     49
+      39: aload_0
+      40: getfield      #61                 // Field renderType:Lorg/mtr/mod/render/QueuedRenderLayer;
+      43: getstatic     #253                // Field org/mtr/mod/render/QueuedRenderLayer.INTERIOR_TRANSLUCENT:Lorg/mtr/mod/render/QueuedRenderLayer;
+      46: if_acmpne     53
+      49: iconst_1
+      50: goto          54
+      53: iconst_0
+      54: istore        6
+      56: aload         4
+      58: aload_0
+      59: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+      62: getfield      #152                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.x2:F
+      65: aload_0
+      66: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+      69: getfield      #155                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.y2:F
+      72: aload_0
+      73: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+      76: getfield      #158                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.z2:F
+      79: aload_0
+      80: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+      83: getfield      #161                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.x3:F
+      86: aload_0
+      87: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+      90: getfield      #164                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.y3:F
+      93: aload_0
+      94: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+      97: getfield      #167                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.z3:F
+     100: aload_0
+     101: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+     104: getfield      #170                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.x4:F
+     107: aload_0
+     108: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+     111: getfield      #173                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.y4:F
+     114: aload_0
+     115: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+     118: getfield      #176                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.z4:F
+     121: aload_0
+     122: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+     125: getfield      #140                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.x1:F
+     128: aload_0
+     129: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+     132: getfield      #143                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.y1:F
+     135: aload_0
+     136: getfield      #54                 // Field quadDefinition:Lcom/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition;
+     139: getfield      #146                // Field com/lx862/mtrscripting/core/util/render/QuadDrawCall$QuadDefinition.z1:F
+     142: aload_0
+     143: getfield      #41                 // Field u1:F
+     146: aload_0
+     147: getfield      #43                 // Field v1:F
+     150: aload_0
+     151: getfield      #45                 // Field u2:F
+     154: aload_0
+     155: getfield      #47                 // Field v2:F
+     158: aload_0
+     159: getfield      #36                 // Field normalOverride:Lorg/mtr/mapping/holder/Direction;
+     162: ifnull        172
+     165: aload_0
+     166: getfield      #36                 // Field normalOverride:Lorg/mtr/mapping/holder/Direction;
+     169: goto          173
+     172: aload_2
+     173: ldc_w         #319                // int -16777216
+     176: aload_0
+     177: getfield      #39                 // Field color:I
+     180: iadd
+     181: iload         6
+     183: ifeq          192
+     186: ldc_w         #320                // int 15728816
+     189: goto          193
+     192: iload_3
+     193: invokevirtual #324                // Method org/mtr/mapping/mapper/GraphicsHolder.drawTextureInWorld:(FFFFFFFFFFFFFFFFLorg/mtr/mapping/holder/Direction;II)V
+     196: aload         4
+     198: invokevirtual #327                // Method org/mtr/mapping/mapper/GraphicsHolder.pop:()V
+     201: return
+
+  static {};
+    Code:
+       0: new           #112                // class org/mtr/mapping/holder/Identifier
+       3: dup
+       4: ldc_w         #334                // String mtr
+       7: ldc_w         #336                // String textures/block/white.png
+      10: invokespecial #339                // Method org/mtr/mapping/holder/Identifier."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      13: putstatic     #49                 // Field WHITE_TEXTURE:Lorg/mtr/mapping/holder/Identifier;
+      16: return
+}
