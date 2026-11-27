@@ -94,3 +94,11 @@ Minecraft Transit Railway（MTR）列车追加包
 详细参考资料见 `source/references/SOURCES.md`。
 
 本追加包为非官方同人作品，与济南轨道交通集团及车辆制造商无关。
+
+### 图集
+
+<img src="preview/exterior.png" width="300">
+
+<img src="preview/interior.png" width="300">
+
+<img src="preview/v8_lcd_blink.png" width="300">
