@@ -101,4 +101,4 @@ Minecraft Transit Railway（MTR）列车追加包
 
 <img src="preview/interior.png" width="300">
 
-<img src="preview/v8_lcd_blink.png" width="300">
+<img src="preview/v8_lcd_blink.gif" width="300">
