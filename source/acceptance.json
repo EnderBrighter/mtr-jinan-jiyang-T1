@@ -164,7 +164,7 @@
     "Flat-side normals isolated from window bevels",
     "Off-centre single-bogie attitude replaced with two distinct rail samples and four visible bogies"
   ],
-  "glass_water_status": "JCM vanilla translucent quad path replaces optimized OBJ glass; current-game observation required, not passed",
+  "glass_water_status": "JCM LIGHT_TRANSLUCENT cab glass, RGBA (92,137,142,64), closed central leaf and fixed panes on both sides, +0.36 m cab platform with two 0.18 m rises; added native walkable cab/step FLOOR, no door barrier on cars 01/03; current-game water/night/shader observation required, not passed",
   "door_verification": "224 integer-core cubes, exact inflated shape comparison, native uninﬂated bounds swept through 101 steps; not in-game acceptance",
   "curve_pose_status": "Analytic 24040-state checks; saved consist must be rebuilt; current-version in-game verification pending",
   "lcd_route_progress": {

@@ -192,13 +192,15 @@ assert report['middleSeatFootwellDepthM']>=.38
 assert 4.85-.875>4.15-.255
 for f in data['mp']['interior']:
  if f['c']=='wood':assert max(abs(v[0]) for v in f['v'])<=1.181
-# Open real-glass leaf has one physical surface, drawn only through the JCM quad path.
-assert 'cab_glass' in data['mc'] and len(data['mc']['cab_glass'])==1
-for f in data['mc']['cab_glass']:
- assert max(v[0] for v in f['v'])-min(v[0] for v in f['v'])<.025
- assert max(v[2] for v in f['v'])-min(v[2] for v in f['v'])>.64
-report['cabAccessClearWidthM']=.337-max(v[0] for f in data['mc']['cab_glass'] for v in f['v'])
-assert report['cabAccessClearWidthM']>.64
+# Fixed pane and closed door pane, each single-layer and rendered only via JCM.
+assert len(data['mc']['cab_glass'])==3
+for f,width in zip(data['mc']['cab_glass'],[.235,.235,.646]):
+ assert abs(max(v[0] for v in f['v'])-min(v[0] for v in f['v'])-width)<1e-9
+ assert max(v[2] for v in f['v'])-min(v[2] for v in f['v'])<1e-9
+report['cabPartitionDoorState']='closed central leaf; fixed panes on both sides; raised cab floor'
+for vehicle in reg['vehicles']:
+ if vehicle['id'].endswith('_mp'):continue
+ assert scripts[vehicle['scriptId']]['input']['cabGlassById'][vehicle['id']]==[f['v'] for f in data['mc']['cab_glass']]
 for v in reg['vehicles']:
  if v['id'].endswith('_mp'):continue
  interaction=json.loads((R/'assets'/v['models'][2]['modelResource'].replace(':','/')).read_text())
@@ -216,7 +218,7 @@ for f in groups['lcd']:
   for b in [.08,.50,.92]:
    vs=np.asarray(f['v']);point=(vs[0]*(1-a)+vs[1]*a)*(1-b)+(vs[3]*(1-a)+vs[2]*a)*b
    for x in [-.12,0,.12]:
-    eye=np.array([x,1.68,-4.05]);ray=point-eye;distance=np.linalg.norm(ray)
+    eye=np.array([x,2.04,-4.05]);ray=point-eye;distance=np.linalg.norm(ray)
     assert not front_hit(blockers,eye,ray/distance,distance-.004),('console blocks display',point.tolist(),x)
     report['driverScreenSightlines']+=1
 # Follow the actual OBJ -> MTL -> texture path for each carriage number.
@@ -321,9 +323,11 @@ dump=lambda p,x:p.write_text(json.dumps(x,ensure_ascii=False,indent=2),encoding=
 report['minimumSeatWallClearanceMm']=round(1000*min(1.222-max(abs(p[0]) for f in data[name]['seats'] for p in f['v']) for name in ('mc','mp')),1)
 from check_curves import check as check_curves
 report['curvePoseChecks']=check_curves()
-dump(R/'preview/v8_validation.json',report)
-with zipfile.ZipFile(R/'dist/jinan_jiyang_sfy08_v8.zip','w',zipfile.ZIP_DEFLATED) as z:
+from check_cab import check as check_cab
+report['cabPlatformAndAccess']=check_cab()
+dump(R/'preview/v11_validation.json',report)
+with zipfile.ZipFile(R/'dist/jinan_jiyang_sfy08_v11.zip','w',zipfile.ZIP_DEFLATED) as z:
  for p in [R/'pack.mcmeta',R/'pack.png',R/'README.md',R/'source/references/SOURCES.md',R/'source/acceptance.json']+list((R/'assets').rglob('*')):
   if p.is_file():z.write(p,p.relative_to(R).as_posix())
-with zipfile.ZipFile(R/'dist/jinan_jiyang_sfy08_v8.zip') as z:assert z.testzip() is None
+with zipfile.ZipFile(R/'dist/jinan_jiyang_sfy08_v11.zip') as z:assert z.testzip() is None
 print(json.dumps(report,ensure_ascii=False,indent=2))

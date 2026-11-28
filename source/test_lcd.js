@@ -43,9 +43,9 @@ var ring=mapLayout(loop);assert(loop.stops.length===5&&ring.loop&&ring.points.le
 loop.direction='逆时针';var reverse=mapLayout(loop);assert(reverse.points[0].x>reverse.points[1].x,'counterclockwise map flow');
 stop.route={getCircularState:function(){return 'ANTICLOCKWISE';}};v.getNextStopIndex=function(){return 0;};
 assert(snapshot(v).circular&&snapshot(v).direction.indexOf('逆时针')===0,'actual route circular state');
-config.cabGlassById={fixture:[[0,0,0],[1,0,0],[1,1,0],[0,1,0]]};
-clock=42000;drawn=[];render(ctx,state,v);assert(drawn.length===7&&state.glassDraws.length===2,'glass uses the quad renderer');
-assert(state.glassDraws[0].call.type==='EXTERIOR_TRANSLUCENT','glass uses vanilla translucent buffer');
+config.cabGlassById={fixture:[[[0,0,0],[1,0,0],[1,1,0],[0,1,0]],[[2,0,0],[3,0,0],[3,1,0],[2,1,0]]]};
+clock=42000;drawn=[];render(ctx,state,v);assert(drawn.length===9&&state.glassDraws.length===4,'glass uses the quad renderer');
+assert(state.glassDraws[0].call.type==='LIGHT_TRANSLUCENT','cab glass uses the non-depth-writing light translucent layer');
 // Zero and positive path dwell values must not suppress off-station temporary stops.
 v.getThisRouteStops=function(){return list([stop]);};v.getRailProgress=function(){return 40;};v.getSpeedMs=function(){return 0;};v.getDoorValue=function(){return 0;};
 for(var dwell=0;dwell<=20000;dwell+=20000) {

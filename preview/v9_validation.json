@@ -1,0 +1,112 @@
+{
+  "vehicles": [
+    {
+      "id": "jiyang_sfy08_mc1",
+      "length": 12
+    },
+    {
+      "id": "jiyang_sfy08_mp",
+      "length": 12
+    },
+    {
+      "id": "jiyang_sfy08_tmc2",
+      "length": 12
+    }
+  ],
+  "references": 91,
+  "doorSweeps": 12,
+  "trainLength": 36.0,
+  "bogieCount": 4,
+  "opaqueInteriorRays": 1400,
+  "cabJointRays": 1579,
+  "cabCheekRays": 406,
+  "doorCentresFromFrontM": [
+    4.5,
+    8.5,
+    15.5,
+    20.5,
+    27.5,
+    31.5
+  ],
+  "doorOpeningWidthM": 2,
+  "railNodeGridOffsetM": 0.5,
+  "doorCentresOnBlockGridM": [
+    5.0,
+    9.0,
+    16.0,
+    21.0,
+    28.0,
+    32.0
+  ],
+  "nativeDoorwayMatches": 12,
+  "wheelCaseAndSeatPlinth": "PASS: hidden running gear has at least 20 mm longitudinal clearance to exposed pod faces",
+  "artworkAspectChecks": 48,
+  "middleSeatFootwellDepthM": 0.395,
+  "cabPartitionDoorState": "closed; fixed pane left, door leaf right",
+  "bodyGapM": 0.5,
+  "driverScreenSightlines": 81,
+  "carNumberMaterialBindings": [
+    {
+      "vehicle": "jiyang_sfy08_mc1",
+      "mtl": "jiyang.mtl",
+      "texture": "mtr:jiyang/textures/atlas.png"
+    },
+    {
+      "vehicle": "jiyang_sfy08_mp",
+      "mtl": "jiyang_mp.mtl",
+      "texture": "mtr:jiyang/textures/atlas_2.png"
+    },
+    {
+      "vehicle": "jiyang_sfy08_tmc2",
+      "mtl": "jiyang_tail.mtl",
+      "texture": "mtr:jiyang/textures/atlas_3.png"
+    }
+  ],
+  "pantographContactHeightM": 5.0025,
+  "neighborDoorSweeps": 4,
+  "doorJambSightlines": 96,
+  "readerSeatEnvelope": "PASS",
+  "nativeIntegerCoreBoxes": 224,
+  "nativeDoorRoundingAndSweeps": "PASS: integer cores, inflated surface match, 101-step native bounds sweeps",
+  "connectionPortalOuterClearanceM": 0.115,
+  "flatSideNormalTriangles": 852,
+  "gridAndThresholdChecks": "PASS",
+  "status": "PASS: static resource/geometry/door-sweep checks only; not an in-game test",
+  "minimumSeatWallClearanceMm": 30.8,
+  "curvePoseChecks": {
+    "method": "MTR 4.0.5 planar pose formula; analytic check, not in-game acceptance",
+    "old_R68": [
+      {
+        "shear": 0.6121990135157441,
+        "gap": 0.5773753188878132,
+        "minimum_side_gap": 0.2779660771334226,
+        "yaw_degrees": 13.312842886863221
+      },
+      {
+        "shear": -0.6121990135157411,
+        "gap": 0.5773753188878028,
+        "minimum_side_gap": 0.27796607713341226,
+        "yaw_degrees": 13.312842886863221
+      }
+    ],
+    "new_R68": [
+      {
+        "shear": -0.0017920287633622634,
+        "gap": 0.5296628846043984,
+        "minimum_side_gap": 0.3110345198900484,
+        "yaw_degrees": 9.710792042474532
+      },
+      {
+        "shear": 0.0017920287633574061,
+        "gap": 0.5296628846043925,
+        "minimum_side_gap": 0.31103451989004155,
+        "yaw_degrees": 9.710792042474646
+      }
+    ],
+    "transition_samples": 24040,
+    "maximum_transition_shear_m": 0.12514751684654765,
+    "minimum_connection_side_gap_m": 0.23237951067326418,
+    "R68_transition_max_shear_m": 0.09183923506324171,
+    "old_R68_transition_max_shear_m": 0.7055164732205017
+  }
+}

@@ -94,6 +94,15 @@
     },
     {
       "names": [
+        "cab_platform"
+      ],
+      "positionDefinitions": [
+        "origin"
+      ],
+      "renderStage": "INTERIOR"
+    },
+    {
+      "names": [
         "lcd"
       ],
       "positionDefinitions": [

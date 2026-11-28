@@ -12,14 +12,14 @@ Minecraft Transit Railway（MTR）列车追加包
 | 模组加载器 | Fabric |
 | Minecraft Transit Railway（MTR） | 4.0.5 |
 | Joban Client Mod（JCM） | 2.3.0 |
-| 追加包版本 | v8（首个公开版本） |
+| 追加包版本 | v11 |
 
 ## 追加包特色
 
 - 济阳线 SFY08 型三节编组列车，车组编号 T0101。
 - 还原实车蓝青色涂装、金色饰线及车头造型。
 - 完整的客室内饰，包括蓝色座椅、木纹饰板、三角拉环、扶手、通风口、摄像头、刷卡机及各类标识。
-- 驾驶室内饰及可开启的驾驶室隔门。
+- 驾驶室内饰及关闭状态的驾驶室隔门。
 - 双扇车门及开关门动画，适配 MTR 原生上下车机制。
 - 适配弯道运行的车厢连接及贯通道。
 - 动态车头目的地显示屏。
@@ -44,7 +44,7 @@ Minecraft Transit Railway（MTR）列车追加包
 ## 安装方法
 
 1. 确认已安装对应版本的 Minecraft、Fabric 和 MTR，推荐同时安装 JCM。
-2. 将 `jinan_jiyang_sfy08_v8.zip` 放入游戏的 `resourcepacks` 文件夹。
+2. 将 `jinan_jiyang_sfy08_v11.zip` 放入游戏的 `resourcepacks` 文件夹。
 3. 在游戏资源包设置中启用本追加包。
 4. 进入 MTR 车厂，选择对应车辆并按下列顺序编组。
 
@@ -102,3 +102,7 @@ Minecraft Transit Railway（MTR）列车追加包
 <img src="preview/interior.png" width="300">
 
 <img src="preview/v8_lcd_blink.gif" width="300">
+
+## 更新记录
+
+2026/11/28 18:44：v11 驾驶室隔断修正

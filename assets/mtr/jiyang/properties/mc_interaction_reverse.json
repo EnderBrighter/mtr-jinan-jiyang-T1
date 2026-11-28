@@ -2,7 +2,9 @@
   "parts": [
     {
       "names": [
-        "floor"
+        "floor",
+        "floor_cab",
+        "floor_cab_step"
       ],
       "positionDefinitions": [
         "origin"

@@ -1,0 +1,22 @@
+{
+  "scope": "01/03 cab partition only; fixed glass left, closed door right; no packaging",
+  "unchanged": "all other geometry groups, textures, passenger door models, interaction models and vehicle properties",
+  "originalInteriorFacesRetained": 7962,
+  "glassRGBA": [
+    92,
+    137,
+    142,
+    64
+  ],
+  "glassRenderType": "LIGHT_TRANSLUCENT",
+  "playerAccess": "unchanged; original interaction models byte-identical; visual door adds no collision",
+  "changedFiles": [
+    "assets/mtr/mtr_custom_resources.json",
+    "assets/mtr/jiyang/models/mc.obj",
+    "assets/mtr/jiyang/models/mc_tail.obj",
+    "assets/mtr/jiyang/scripts/lcd.js",
+    "source/geometry.json",
+    "pack.mcmeta"
+  ],
+  "runtime": "Rhino PASS; geometry/resource checks PASS; Minecraft water/night/shaders not observed"
+}

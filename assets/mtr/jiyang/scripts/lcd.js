@@ -307,13 +307,16 @@ function render(ctx, state, v) {
             var centers = config.doorsById[id] || [];
             var sign = config.flipIds.indexOf(id) >= 0 ? -1 : 1;
             if(config.cabGlassById && config.cabGlassById[id]) {
-                var glass=config.cabGlassById[id];
+                var panes=config.cabGlassById[id];
+                for(var pane=0;pane<panes.length;pane++) {
+                var glass=panes[pane];
                 for(var face=0;face<2;face++) {
                     var vertices=face?glass.slice().reverse():glass;
                     function gp(v){return new Vector3f(v[0]*sign,v[1]-1,v[2]*sign);}
                     var call=QuadDrawCall.create('SFY08 cab door glass').quad(gp(vertices[0]),gp(vertices[1]),gp(vertices[2]),gp(vertices[3]))
-                        .texture('mtr:jiyang/textures/atlas.png').uv(3904/4096,64/2048,3904/4096,64/2048).renderType('EXTERIOR_TRANSLUCENT');
+                        .texture('mtr:jiyang/textures/atlas.png').uv(3904/4096,64/2048,3904/4096,64/2048).renderType('LIGHT_TRANSLUCENT');
                     state.glassDraws.push({car:car,call:call});
+                }
                 }
             }
             if(config.headFacesById && config.headFacesById[id]) {

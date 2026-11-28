@@ -7,6 +7,7 @@ ROOT=pathlib.Path(__file__).resolve().parents[1]
 A=ROOT/'assets/mtr/jiyang'; M=A/'models'; P=A/'properties'; T=A/'textures'
 for p in [M,P,T,ROOT/'preview',ROOT/'dist']:p.mkdir(parents=True,exist_ok=True)
 def dump(p,x):p.write_text(json.dumps(x,ensure_ascii=False,indent=2),encoding='utf-8')
+CAB_RISE=.36  # Photo-based game adaptation: 350 mm passenger floor -> 710 mm cab platform.
 C={'silver':'#d2d6d9','white':'#efefe8','black':'#121b22','rubber':'#3b4246','steel':'#b4babc','floor':'#747d80','blue':'#2466c5','cyan':'#12bfe7','yellow':'#edb738','red':'#d63842','light':'#f0f8ef','screen':'#102a38','glass':'#365565','roof':'#969fa6','dark':'#222b35'}
 im=Image.new('RGBA',(4096,2048),'#d2d6d9');d=ImageDraw.Draw(im);UV={}
 for i,(k,c) in enumerate(C.items()):
@@ -424,7 +425,7 @@ def make_car(name,L,offset,cab=False):
  m.box('interior',0,.305,(start+end)/2,2.58,.09,end-start,'floor')
  m.box('interior',0,2.88,(start+end)/2,2.42,.10,end-start,'white')
  for side in [-1,1]:
-  for zz in ([-3.8] if cab else [-4.85,4.85]):
+  for zz in ([] if cab else [-4.85,4.85]):
    pod_length=1.80 if cab else 1.75
    m.box('interior',side*.765,.52,zz,.87,.34,pod_length,'floor')
    m.box('interior',side*.765,.694,zz,.87,.008,pod_length,'lining')
@@ -499,8 +500,12 @@ def make_car(name,L,offset,cab=False):
   for z in ([-.22,.26,.74,1.22] if cab else [-.72,-.24,.24,.72]):seat(m,side*.891,z,side*math.pi/2,priority=z==(1.22 if cab else .72))
   for z in ([4.80] if cab else [-4.15,4.15]):
    for xx in [.566,.982]:seat(m,side*xx,z,0 if z>0 else math.pi,compact=True,pedestal=not cab)
-  m.rod('interior',(side*.67,2.64,start+.3),(side*.67,2.64,end-.3),.017)
+  # The cab partition's passenger face is start+.606; stop the rail there,
+  # rather than running it through the jamb into the driver's room.
+  rail_start=start+.608 if cab else start+.3
+  m.rod('interior',(side*.67,2.64,rail_start),(side*.67,2.64,end-.3),.017)
   for support in np.arange(start+.48,end-.3,1.8):
+   if cab and support<rail_start:support=rail_start+.12
    m.rod('interior',(side*.67,2.64,support),(side*.67,2.81,support),.019,'steel')
   for z in np.arange(start+.65,end-.3,.64):
    if all(abs(z-door)>.83 for door in doors):grab_loop(m,side,z)
@@ -687,6 +692,22 @@ def make_cab(m,h,start,offset):
   m.poly('shell',[c,d,(xb*1.225,.273,start),(xa*1.225,.273,start)],'dark')
   m.poly('shell',[c,a,b,d],'dark')
  m.box('shell',0,3.29,-h+1.3,.18,.12,.25,'black')
+ # A continuous raised cab floor encloses the running gear. No white side boxes
+ # extend into the passenger bay. Its rear edge meets the partition threshold.
+ # The old partition cut through the rear of the -3.8 m running gear envelope.
+ # Keep 0.075 m behind its 0.855 m rear reach and 0.10 m ahead of the doorway.
+ partition_start=start+.475
+ cab_y=.35+CAB_RISE
+ for xa,xb in zip(floor_x,floor_x[1:]):
+  a,b=floor_strip(xa,cab_y),floor_strip(xb,cab_y)
+  m.poly('cab_platform',[(xa*1.225,cab_y,partition_start+.100),(xb*1.225,cab_y,partition_start+.100),b,a],'floor')
+ m.box('cab_platform',0,.35+CAB_RISE/2,partition_start+.087,2.45,CAB_RISE,.026,'floor')
+ # One intermediate tread gives two 180 mm rises at the central entrance.
+ m.box('cab_platform',0,.35+CAB_RISE/4,partition_start+.225,.875,CAB_RISE/2,.250,'floor')
+ for z in [partition_start+.12+i*.025 for i in range(10)]:
+  m.box('cab_platform',0,.35+CAB_RISE/2+.001,z,.77,.002,.006,'steel')
+ # Translate the driver's furniture as one assembly, preserving relative heights.
+ furniture_start={g:len(m.groups.get(g,[])) for g in ['interior','seats','lcd']}
  # Driver desk, instrument LCDs, controller, buttons and partition door.
  m.box('interior',0,.745,-h+1.10,2.12,.39,.74,'dark')
  m.box('interior',0,.958,-h+1.12,2.11,.036,.76,'dark')
@@ -716,30 +737,30 @@ def make_cab(m,h,start,offset):
  m.rod('interior',(-.43,.99,-h+1.31),(-.43,1.13,-h+1.28),.018,'black',16)
  m.box('interior',-.43,1.13,-h+1.28,.10,.035,.045,'black')
  seat(m,0,-h+1.85,0)
- for x in [-.806,.806]:m.box('interior',x,1.60,start+.087,.831,2.50,.075,'wood')
- decal(m,0,-.82,2.60,start+.132,.33,.11,'fleet')
- for x in [-.364,.364]:
-  m.box('interior',x,1.55,start+.088,.054,2.40,.086,'trim')
-  m.rod('interior',(x,1.02,start+.155),(x,1.22,start+.155),.017)
- m.box('interior',0,2.73,start+.088,.708,.16,.086,'lining')
- m.box('interior',0,.358,start+.088,.708,.016,.086,'steel')
- # The real glass door is retained, held open into the driver's room for access.
- # Its glass is drawn through JCM's vanilla-buffer quad path, not the optimized OBJ batch.
- def door_point(x,y,z):
-  angle=math.radians(88);u=x+.364;dz=z-(start+.100)
-  return (-.364+u*math.cos(angle)+dz*math.sin(angle),y,start+.100-u*math.sin(angle)+dz*math.cos(angle))
- old=m.groups.pop('cab_glass',[])
- # Moving leaf frame is separate from the two fixed jambs above.
- for x in [-.337,.337]:
-  first=len(m.groups['interior']);m.box('interior',x,1.52,start+.100,.028,2.30,.028,'trim')
-  for face in m.groups['interior'][first:]:face['v']=[door_point(*v) for v in face['v']]
- for y in [.384,2.656]:
-  first=len(m.groups['interior']);m.box('interior',0,y,start+.100,.702,.028,.028,'trim')
-  for face in m.groups['interior'][first:]:face['v']=[door_point(*v) for v in face['v']]
- vertices=[door_point(x,y,start+.100) for x,y in [(-.323,.398),(.323,.398),(.323,2.642),(-.323,2.642)]]
- m.poly('cab_glass',vertices,'cab_clear')
- first=len(m.groups['interior']);m.box('interior',.275,1.26,start+.141,.024,.34,.027,'steel')
- for face in m.groups['interior'][first:]:face['v']=[door_point(*v) for v in face['v']]
+ for g,first in furniture_start.items():
+  for face in m.groups[g][first:]:face['v']=[(x,y+CAB_RISE,z) for x,y,z in face['v']]
+ # Bare partition: narrow central door, fixed glass on BOTH sides. No protective film.
+ for x in [-.95125,.95125]:m.box('interior',x,1.60,partition_start+.087,.5405,2.50,.075,'wood')
+ decal(m,0,-.90,2.60,partition_start+.132,.33,.11,'fleet')
+ # Butt the jamb against the header underside at 2.65 m. Their front faces
+ # share a plane: overlapping their heights causes the reported z-fighting.
+ for x in [-.654,.654]:m.box('interior',x,1.50,partition_start+.088,.054,2.30,.086,'trim')
+ m.box('interior',0,2.73,partition_start+.088,1.288,.16,.086,'lining')
+ low=cab_y+.034; high=2.656; mid=(low+high)/2
+ m.box('interior',0,cab_y+.008,partition_start+.088,1.288,.016,.086,'steel')
+ m.groups.pop('cab_glass',None)
+ # Fixed side panes stay in the partition plane; door has its own distinct frame.
+ for side in [-1,1]:
+  m.box('interior',side*.627,mid,partition_start+.100,.028,high-low+.028,.028,'trim')
+  m.box('interior',side*.364,mid,partition_start+.100,.026,high-low+.028,.036,'trim')
+  for y in [low,high]:m.box('interior',side*.4955,y,partition_start+.100,.291,.028,.028,'trim')
+  xs=sorted([side*.378,side*.613])
+  m.poly('cab_glass',[(x,y,partition_start+.100) for x,y in [(xs[0],low+.014),(xs[1],low+.014),(xs[1],high-.014),(xs[0],high-.014)]],'cab_clear')
+ for x in [-.337,.337]:m.box('interior',x,mid,partition_start+.100,.028,high-low+.028,.028,'trim')
+ for y in [low,high]:m.box('interior',0,y,partition_start+.100,.702,.028,.028,'trim')
+ m.poly('cab_glass',[(x,y,partition_start+.100) for x,y in [(-.323,low+.014),(.323,low+.014),(.323,high-.014),(-.323,high-.014)]],'cab_clear')
+ m.box('interior',.275,1.40,partition_start+.141,.024,.34,.027,'steel')
+
 
 
 scenes={};cars={}
@@ -787,6 +808,8 @@ for name,(L,doors) in cars.items():
  for s in [-1,1]:
   for i,z in enumerate(doors):
    xx=sorted([s*20.0,s*27.5]);boxes.append((f'way_{s}_{i}',[xx[0],0,-z*16-16],[xx[1],0,-z*16+16],'floor'))
+ if name=='mc':
+  boxes += [('floor_cab',[-19.5,CAB_RISE*16,2.875*16],[19.5,CAB_RISE*16,5.5*16],'floor'),('floor_cab_step',[-7,CAB_RISE*8,2.625*16],[7,CAB_RISE*8,2.875*16],'floor')]
  bbmodel(name+'_interaction',boxes)
  for rev in [False,True]:
   suffix='_reverse' if rev else '';pos='flipped' if rev else 'origin'
@@ -795,7 +818,7 @@ for name,(L,doors) in cars.items():
   parts=[]
   for g in scenes[name]:
    if g.startswith('door_') or g=='cab_glass':continue
-   stage='INTERIOR_TRANSLUCENT' if g in ['glazing','cab_glass'] else 'LIGHT' if g in ['lights','lcd'] else 'INTERIOR' if g in ['interior','seats','cab_privacy'] else 'EXTERIOR'
+   stage='INTERIOR_TRANSLUCENT' if g in ['glazing','cab_glass'] else 'LIGHT' if g in ['lights','lcd'] else 'INTERIOR' if g in ['interior','seats','cab_privacy','cab_platform'] else 'EXTERIOR'
    p={'names':[g],'positionDefinitions':[objpos],'renderStage':stage}
    if g in ['headlights','taillights']:
     p.update(renderStage='ALWAYS_ON_LIGHT',condition=('ON_ROUTE_BACKWARDS' if rev else 'ON_ROUTE_FORWARDS') if g=='headlights' else ('ON_ROUTE_FORWARDS' if rev else 'ON_ROUTE_BACKWARDS'))
@@ -812,7 +835,7 @@ for name,(L,doors) in cars.items():
   # Match OBJ flip: leading cab doors use flipped native positions.
   doorpos='origin' if rev else 'flipped'
   dump(P/(name+'_doors'+suffix+'.json'),{'parts':[{'names':[g],'positionDefinitions':[doorpos],'renderStage':'INTERIOR_TRANSLUCENT' if g.endswith('_glass') else 'INTERIOR','doorAnimationType':'STANDARD','doorZMultiplier':16 if g.split('_')[3]=='a' else -16} for g in groups],'modelYOffset':0})
-  dump(P/(name+'_interaction'+suffix+'.json'),{'parts':[{'names':['floor'],'positionDefinitions':[doorpos],'type':'FLOOR'}]+[{'names':[f'way_{s}_{i}'],'positionDefinitions':[doorpos],'type':'DOORWAY'} for s in [-1,1] for i in range(2)],'modelYOffset':.35})
+  dump(P/(name+'_interaction'+suffix+'.json'),{'parts':[{'names':(['floor','floor_cab','floor_cab_step'] if name=='mc' else ['floor']),'positionDefinitions':[doorpos],'type':'FLOOR'}]+[{'names':[f'way_{s}_{i}'],'positionDefinitions':[doorpos],'type':'DOORWAY'} for s in [-1,1] for i in range(2)],'modelYOffset':.35})
 dump(P/'bogie.json',{'parts':[{'names':['bogie'],'positionDefinitions':['origin'],'renderStage':'EXTERIOR'}],'modelYOffset':0})
 def model(name,props=None,bb=False):return {'modelResource':f'mtr:jiyang/models/{name+"_tail" if name=="mc" and props and props.endswith("_reverse") else name}.{"bbmodel" if bb else "obj"}','modelPropertiesResource':f'mtr:jiyang/properties/{props or name}.json','positionDefinitionsResource':'mtr:jiyang/properties/origin.json','textureResource':('mtr:jiyang/textures/atlas_2.png' if name=='mp' else 'mtr:jiyang/textures/atlas_3.png' if name=='mc' and props and props.endswith('_reverse') else 'mtr:jiyang/textures/atlas.png'),'flipTextureV':False}
 vehicles=[]
@@ -831,11 +854,11 @@ for id,label,name,rev in [('mc1','Mc1 头车','mc',False),('mp','Mp 中间受电
 for v in vehicles:v['scriptId']='jiyang_sfy08_lcd'
 registration={
  'id':'jiyang_sfy08_lcd','scriptLocations':['mtr:jiyang/scripts/lcd.js'],'dataFetchMode':'ALL',
- 'input':{'cabGlassById':{v['id']:scenes['mc']['cab_glass'][0]['v'] for v in vehicles if not v['id'].endswith('_mp')},'headFacesById':{v['id']:[front(x,y,6.026) for x,y in [( .51,3.17),(.51,3.01),(-.51,3.01),(-.51,3.17)]] for v in vehicles if not v['id'].endswith('_mp')},'doorsById':{v['id']:cars['mp' if v['id'].endswith('_mp') else 'mc'][1] for v in vehicles},
+ 'input':{'cabGlassById':{v['id']:[f['v'] for f in scenes['mc']['cab_glass']] for v in vehicles if not v['id'].endswith('_mp')},'headFacesById':{v['id']:[front(x,y,6.026) for x,y in [( .51,3.17),(.51,3.01),(-.51,3.01),(-.51,3.17)]] for v in vehicles if not v['id'].endswith('_mp')},'doorsById':{v['id']:cars['mp' if v['id'].endswith('_mp') else 'mc'][1] for v in vehicles},
           'display':{'halfWidth':.975,'bottom':2.435,'top':2.765,'xAtBase':1.14,'baseY':2.42,'slope':.09/.37,'inset':.012},
           'flipIds':[v['id'] for v in vehicles if not v['id'].endswith('_tmc2')]}
 }
 dump(ROOT/'assets/mtr/mtr_custom_resources.json',{'vehicles':vehicles,'vehicleScripts':[registration],'signs':[],'rails':[],'objects':[],'lifts':[]})
-dump(ROOT/'pack.mcmeta',{'pack':{'pack_format':22,'description':'济南济阳线 SFY08 · 100%低地板有轨电车 · v8 | MTR 4.0.5'}})
+dump(ROOT/'pack.mcmeta',{'pack':{'pack_format':22,'description':'济南济阳线 SFY08 · 100%低地板有轨电车 · v11 | MTR 4.0.5'}})
 icon=Image.new('RGB',(128,128),'#152e41');dd=ImageDraw.Draw(icon);dd.rounded_rectangle((30,10,98,112),18,fill='#d2d6d9');dd.rounded_rectangle((38,17,90,77),10,fill='#192934');dd.line((33,84,95,84),fill='#15c7e8',width=5);dd.text((35,48),'济阳',font=font(25),fill='white');icon.save(ROOT/'pack.png')
 print('Built independent SFY08:',[(k,len(v)) for k,v in scenes.items()])

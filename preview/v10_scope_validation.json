@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "scope": "01/03 cab interior only",
+  "unchanged": [
+    "entire middle car",
+    "outer body and roof",
+    "all textures and livery",
+    "passenger doors and original boarding/walkable floor elements",
+    "bogies and vehicle dimensions/anchors",
+    "glass rendering script LIGHT_TRANSLUCENT"
+  ],
+  "changes": [
+    "raised cab platform and intermediate tread",
+    "closed central door and two fixed side panes",
+    "partition moved behind running-gear envelope",
+    "driver furniture raised together by 0.36 m",
+    "two added native FLOOR planes, no door barrier"
+  ],
+  "gameTest": "not performed"
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "changedInteriorFaces": 64,
+  "unchanged": "all other geometry groups; scripts; walkable/collision models; textures; doors and middle car",
+  "jambTopM": 2.65,
+  "headerBottomM": 2.65,
+  "railOffsetFromPartitionFaceM": 0.002,
+  "gameTest": "not performed"
+}
