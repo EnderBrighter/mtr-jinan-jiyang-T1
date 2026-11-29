@@ -325,9 +325,13 @@ from check_curves import check as check_curves
 report['curvePoseChecks']=check_curves()
 from check_cab import check as check_cab
 report['cabPlatformAndAccess']=check_cab()
-dump(R/'preview/v11_validation.json',report)
-with zipfile.ZipFile(R/'dist/jinan_jiyang_sfy08_v11.zip','w',zipfile.ZIP_DEFLATED) as z:
+from check_roof import check as check_roof
+report['cabRoofClosure']=check_roof()
+from check_surface_sides import check as check_surface_sides
+report['surfaceSides']=check_surface_sides()
+dump(R/'preview/v13_validation.json',report)
+with zipfile.ZipFile(R/'dist/jinan_jiyang_sfy08_v13.zip','w',zipfile.ZIP_DEFLATED) as z:
  for p in [R/'pack.mcmeta',R/'pack.png',R/'README.md',R/'source/references/SOURCES.md',R/'source/acceptance.json']+list((R/'assets').rglob('*')):
   if p.is_file():z.write(p,p.relative_to(R).as_posix())
-with zipfile.ZipFile(R/'dist/jinan_jiyang_sfy08_v11.zip') as z:assert z.testzip() is None
+with zipfile.ZipFile(R/'dist/jinan_jiyang_sfy08_v13.zip') as z:assert z.testzip() is None
 print(json.dumps(report,ensure_ascii=False,indent=2))

@@ -12,7 +12,7 @@ Minecraft Transit Railway（MTR）列车追加包
 | 模组加载器 | Fabric |
 | Minecraft Transit Railway（MTR） | 4.0.5 |
 | Joban Client Mod（JCM） | 2.3.0 |
-| 追加包版本 | v11 |
+| 追加包版本 | v13 |
 
 ## 追加包特色
 
@@ -44,7 +44,7 @@ Minecraft Transit Railway（MTR）列车追加包
 ## 安装方法
 
 1. 确认已安装对应版本的 Minecraft、Fabric 和 MTR，推荐同时安装 JCM。
-2. 将 `jinan_jiyang_sfy08_v11.zip` 放入游戏的 `resourcepacks` 文件夹。
+2. 将 `jinan_jiyang_sfy08_v13.zip` 放入游戏的 `resourcepacks` 文件夹。
 3. 在游戏资源包设置中启用本追加包。
 4. 进入 MTR 车厂，选择对应车辆并按下列顺序编组。
 
@@ -104,5 +104,7 @@ Minecraft Transit Railway（MTR）列车追加包
 <img src="preview/v8_lcd_blink.gif" width="300">
 
 ## 更新记录
+
+2026/11/29：v13 修复从车顶夹层等背面视角看车壳消失的问题。v12 补齐驾驶室顶衬与客室天花板交界处的封板，修复从车头上方向后看时顶部漏空的问题。
 
 2026/11/28 18:44：v11 驾驶室隔断修正

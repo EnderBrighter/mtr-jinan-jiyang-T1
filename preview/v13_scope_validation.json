@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "originalPositionsUVAndMaterials": "unchanged",
+  "nativeDoorsAndInteraction": "byte-identical",
+  "texturesAndVehicleScripts": "byte-identical",
+  "changedRuntimeAssets": [
+    "assets/mtr/jiyang/models/bogie.obj",
+    "assets/mtr/jiyang/models/mc.obj",
+    "assets/mtr/jiyang/models/mc_tail.obj",
+    "assets/mtr/jiyang/models/mp.obj"
+  ],
+  "gameTest": "not performed"
+}

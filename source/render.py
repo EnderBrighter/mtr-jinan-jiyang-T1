@@ -1,4 +1,6 @@
 import bpy,bmesh,json,pathlib,math,sys
+sys.path.insert(0,str(pathlib.Path(__file__).resolve().parent))
+from surface_sides import expanded_faces
 from mathutils import Vector
 R=pathlib.Path(__file__).resolve().parents[1]
 data=json.loads((R/'source/geometry.json').read_text())
@@ -28,7 +30,7 @@ def instance(name,offset,reverse=False):
  for g,fs in data[name].items():
   if g=='taillights':continue
   verts=[];faces=[];uvs=[];cols=[]
-  for f in fs:
+  for f in expanded_faces(fs):
    idx=len(verts)
    for x,y,z in f['v']:
     if reverse:x,z=-x,-z
@@ -40,7 +42,9 @@ def instance(name,offset,reverse=False):
    if key=='fleet' and (name=='mp' or reverse):mat=fleet_materials[2 if name=='mp' else 3]
    me.materials.append(mat)
   for p,c in zip(me.polygons,cols):p.material_index=keys.index(c)
-  bm=bmesh.new();bm.from_mesh(me);bmesh.ops.remove_doubles(bm,verts=list(bm.verts),dist=.000001);bm.to_mesh(me);bm.free();me.use_auto_smooth=True;me.auto_smooth_angle=math.radians(35)
+  bm=bmesh.new();bm.from_mesh(me)
+  if not any(f.get('twoSided') for f in fs):bmesh.ops.remove_doubles(bm,verts=list(bm.verts),dist=.000001)
+  bm.to_mesh(me);bm.free();me.use_auto_smooth=True;me.auto_smooth_angle=math.radians(35)
   ob=bpy.data.objects.new(name+'_'+g,me);bpy.context.collection.objects.link(ob);ob['reverse']=reverse
   for p in me.polygons:
    points=[me.vertices[i].co for i in p.vertices]

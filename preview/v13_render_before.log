@@ -1,0 +1,520 @@
+Blender 3.0.0 (hash f1cca3055776 built 2021-12-03 00:44:02)
+Read prefs: C:\Users\Administrator01\AppData\Roaming\Blender Foundation\Blender\3.0\config\userpref.blend
+帧号:1 | 内存:67.85M (峰值 68.50M) | 时间:00:01.60 | Syncing mc_interior
+帧号:1 | 内存:103.22M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_shell
+帧号:1 | 内存:104.51M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_glazing
+帧号:1 | 内存:105.46M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_passenger_lcd
+帧号:1 | 内存:105.47M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_door_l_0_a
+帧号:1 | 内存:105.50M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_door_l_0_a_glass
+帧号:1 | 内存:105.52M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_door_l_0_b
+帧号:1 | 内存:105.77M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_door_l_0_b_glass
+帧号:1 | 内存:105.78M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_door_l_1_a
+帧号:1 | 内存:105.81M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_door_l_1_a_glass
+帧号:1 | 内存:105.83M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_door_l_1_b
+帧号:1 | 内存:105.86M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_door_l_1_b_glass
+帧号:1 | 内存:105.87M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_seats
+帧号:1 | 内存:106.41M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_lights
+帧号:1 | 内存:106.43M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_door_r_0_a
+帧号:1 | 内存:106.46M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_door_r_0_a_glass
+帧号:1 | 内存:106.47M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_door_r_0_b
+帧号:1 | 内存:106.50M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_door_r_0_b_glass
+帧号:1 | 内存:106.52M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_door_r_1_a
+帧号:1 | 内存:106.55M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_door_r_1_a_glass
+帧号:1 | 内存:106.56M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_door_r_1_b
+帧号:1 | 内存:106.59M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_door_r_1_b_glass
+帧号:1 | 内存:106.61M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_headlights
+帧号:1 | 内存:106.63M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_head_number
+帧号:1 | 内存:106.65M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_cab_roof
+帧号:1 | 内存:106.79M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_cab_platform
+帧号:1 | 内存:106.82M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_lcd
+帧号:1 | 内存:106.83M (峰值 132.26M) | 时间:00:04.91 | Syncing mc_cab_glass
+帧号:1 | 内存:106.85M (峰值 132.26M) | 时间:00:04.91 | Syncing mp_interior
+帧号:1 | 内存:140.52M (峰值 170.87M) | 时间:00:04.99 | Syncing mp_shell
+帧号:1 | 内存:141.02M (峰值 170.87M) | 时间:00:04.99 | Syncing mp_glazing
+帧号:1 | 内存:141.05M (峰值 170.87M) | 时间:00:04.99 | Syncing mp_passenger_lcd
+帧号:1 | 内存:141.06M (峰值 170.87M) | 时间:00:04.99 | Syncing mp_door_l_0_a
+帧号:1 | 内存:141.09M (峰值 170.87M) | 时间:00:04.99 | Syncing mp_door_l_0_a_glass
+帧号:1 | 内存:141.11M (峰值 170.87M) | 时间:00:04.99 | Syncing mp_door_l_0_b
+帧号:1 | 内存:141.14M (峰值 170.87M) | 时间:00:04.99 | Syncing mp_door_l_0_b_glass
+帧号:1 | 内存:141.15M (峰值 170.87M) | 时间:00:04.99 | Syncing mp_door_l_1_a
+帧号:1 | 内存:141.18M (峰值 170.87M) | 时间:00:04.99 | Syncing mp_door_l_1_a_glass
+帧号:1 | 内存:141.23M (峰值 170.87M) | 时间:00:04.99 | Syncing mp_door_l_1_b
+帧号:1 | 内存:141.26M (峰值 170.87M) | 时间:00:04.99 | Syncing mp_door_l_1_b_glass
+帧号:1 | 内存:141.28M (峰值 170.87M) | 时间:00:04.99 | Syncing mp_seats
+帧号:1 | 内存:141.94M (峰值 170.87M) | 时间:00:04.99 | Syncing mp_lights
+帧号:1 | 内存:141.95M (峰值 170.87M) | 时间:00:04.99 | Syncing mp_door_r_0_a
+帧号:1 | 内存:141.98M (峰值 170.87M) | 时间:00:04.99 | Syncing mp_door_r_0_a_glass
+帧号:1 | 内存:142.00M (峰值 170.87M) | 时间:00:04.99 | Syncing mp_door_r_0_b
+帧号:1 | 内存:142.03M (峰值 170.87M) | 时间:00:04.99 | Syncing mp_door_r_0_b_glass
+帧号:1 | 内存:142.04M (峰值 170.87M) | 时间:00:04.99 | Syncing mp_door_r_1_a
+帧号:1 | 内存:142.07M (峰值 170.87M) | 时间:00:04.99 | Syncing mp_door_r_1_a_glass
+帧号:1 | 内存:142.09M (峰值 170.87M) | 时间:00:04.99 | Syncing mp_door_r_1_b
+帧号:1 | 内存:142.12M (峰值 170.87M) | 时间:00:04.99 | Syncing mp_door_r_1_b_glass
+帧号:1 | 内存:142.13M (峰值 170.87M) | 时间:00:04.99 | Syncing mc_interior.001
+帧号:1 | 内存:176.25M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_shell.001
+帧号:1 | 内存:177.54M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_glazing.001
+帧号:1 | 内存:178.48M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_passenger_lcd.001
+帧号:1 | 内存:178.50M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_door_l_0_a.001
+帧号:1 | 内存:178.53M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_door_l_0_a_glass.001
+帧号:1 | 内存:178.54M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_door_l_0_b.001
+帧号:1 | 内存:178.57M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_door_l_0_b_glass.001
+帧号:1 | 内存:178.59M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_door_l_1_a.001
+帧号:1 | 内存:178.62M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_door_l_1_a_glass.001
+帧号:1 | 内存:178.63M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_door_l_1_b.001
+帧号:1 | 内存:178.66M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_door_l_1_b_glass.001
+帧号:1 | 内存:178.68M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_seats.001
+帧号:1 | 内存:179.22M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_lights.001
+帧号:1 | 内存:179.23M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_door_r_0_a.001
+帧号:1 | 内存:179.27M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_door_r_0_a_glass.001
+帧号:1 | 内存:179.28M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_door_r_0_b.001
+帧号:1 | 内存:179.31M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_door_r_0_b_glass.001
+帧号:1 | 内存:179.33M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_door_r_1_a.001
+帧号:1 | 内存:179.39M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_door_r_1_a_glass.001
+帧号:1 | 内存:179.40M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_door_r_1_b.001
+帧号:1 | 内存:179.43M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_door_r_1_b_glass.001
+帧号:1 | 内存:179.45M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_headlights.001
+帧号:1 | 内存:179.47M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_head_number.001
+帧号:1 | 内存:179.49M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_cab_roof.001
+帧号:1 | 内存:179.63M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_cab_platform.001
+帧号:1 | 内存:179.66M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_lcd.001
+帧号:1 | 内存:179.67M (峰值 206.15M) | 时间:00:05.16 | Syncing mc_cab_glass.001
+帧号:1 | 内存:179.69M (峰值 206.15M) | 时间:00:05.16 | Syncing bogie_bogie
+帧号:1 | 内存:179.77M (峰值 206.15M) | 时间:00:05.16 | Syncing bogie_bogie.001
+帧号:1 | 内存:179.84M (峰值 206.15M) | 时间:00:05.16 | Syncing bogie_bogie.002
+帧号:1 | 内存:179.92M (峰值 206.15M) | 时间:00:05.16 | Syncing bogie_bogie.003
+帧号:1 | 内存:180.00M (峰值 206.15M) | 时间:00:05.16 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.21M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.22M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.22M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.23M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.23M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.24M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.24M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.25M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.25M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.26M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.26M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.27M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.30M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.31M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.31M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.32M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.32M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.33M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.33M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.34M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.34M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.35M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.35M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.36M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.36M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.36M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.37M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.37M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.38M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.38M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.39M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.39M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.40M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.40M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.41M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.41M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.42M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.42M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.43M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.43M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.44M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.44M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.45M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.45M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.46M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.46M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.47M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.47M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.48M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.48M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.49M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.49M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.50M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.50M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.51M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.51M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.52M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.52M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.53M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.53M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.54M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.54M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.55M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.55M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.56M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.56M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.57M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.57M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.58M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.58M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.59M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.59M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.60M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.60M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.60M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.61M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.61M (峰值 206.15M) | 时间:00:05.96 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.62M (峰值 206.15M) | 时间:00:05.96 | Syncing Studio
+帧号:1 | 内存:180.62M (峰值 206.15M) | 时间:00:05.96 | Syncing 面光
+帧号:1 | 内存:180.62M (峰值 206.15M) | 时间:00:05.96 | Syncing 面光.001
+帧号:1 | 内存:180.62M (峰值 206.15M) | 时间:00:05.96 | Syncing 面光.002
+帧号:1 | 内存:180.62M (峰值 206.15M) | 时间:00:05.96 | Syncing 面光.003
+帧号:1 | 内存:180.62M (峰值 206.15M) | 时间:00:05.96 | Syncing 摄像机
+帧号:1 | 内存:175.82M (峰值 206.15M) | 时间:00:05.96 | Rendering 1 / 32 samples
+帧号:1 | 内存:167.88M (峰值 206.15M) | 时间:00:07.29 | Rendering 26 / 32 samples
+帧号:1 | 内存:167.88M (峰值 206.15M) | 时间:00:07.32 | Rendering 32 / 32 samples
+Saved: 'E:\MC 1.20.1 联机用\.minecraft\versions\1.20.4-Fabric\resourcepacks\济南地铁-济阳线-6.1sol\preview\v13_plenum_before.png'
+ Time: 00:07.77 (Saving: 00:00.43)
+
+帧号:1 | 内存:165.31M (峰值 165.49M) | 时间:00:00.01 | Syncing mc_interior
+帧号:1 | 内存:167.47M (峰值 167.56M) | 时间:00:00.01 | Syncing mc_shell
+帧号:1 | 内存:168.76M (峰值 168.80M) | 时间:00:00.01 | Syncing mc_glazing
+帧号:1 | 内存:169.70M (峰值 169.73M) | 时间:00:00.01 | Syncing mc_passenger_lcd
+帧号:1 | 内存:169.72M (峰值 169.73M) | 时间:00:00.01 | Syncing mc_door_l_0_a
+帧号:1 | 内存:169.75M (峰值 169.75M) | 时间:00:00.01 | Syncing mc_door_l_0_a_glass
+帧号:1 | 内存:169.76M (峰值 169.76M) | 时间:00:00.01 | Syncing mc_door_l_0_b
+帧号:1 | 内存:170.01M (峰值 170.01M) | 时间:00:00.01 | Syncing mc_door_l_0_b_glass
+帧号:1 | 内存:170.03M (峰值 170.03M) | 时间:00:00.01 | Syncing mc_door_l_1_a
+帧号:1 | 内存:170.06M (峰值 170.06M) | 时间:00:00.01 | Syncing mc_door_l_1_a_glass
+帧号:1 | 内存:170.07M (峰值 170.07M) | 时间:00:00.01 | Syncing mc_door_l_1_b
+帧号:1 | 内存:170.10M (峰值 170.10M) | 时间:00:00.01 | Syncing mc_door_l_1_b_glass
+帧号:1 | 内存:170.12M (峰值 170.12M) | 时间:00:00.01 | Syncing mc_seats
+帧号:1 | 内存:170.66M (峰值 170.67M) | 时间:00:00.01 | Syncing mc_lights
+帧号:1 | 内存:170.67M (峰值 170.67M) | 时间:00:00.01 | Syncing mc_door_r_0_a
+帧号:1 | 内存:170.70M (峰值 170.70M) | 时间:00:00.01 | Syncing mc_door_r_0_a_glass
+帧号:1 | 内存:170.72M (峰值 170.72M) | 时间:00:00.01 | Syncing mc_door_r_0_b
+帧号:1 | 内存:170.75M (峰值 170.75M) | 时间:00:00.01 | Syncing mc_door_r_0_b_glass
+帧号:1 | 内存:170.76M (峰值 170.76M) | 时间:00:00.01 | Syncing mc_door_r_1_a
+帧号:1 | 内存:170.79M (峰值 170.79M) | 时间:00:00.01 | Syncing mc_door_r_1_a_glass
+帧号:1 | 内存:170.81M (峰值 170.81M) | 时间:00:00.01 | Syncing mc_door_r_1_b
+帧号:1 | 内存:170.84M (峰值 170.84M) | 时间:00:00.01 | Syncing mc_door_r_1_b_glass
+帧号:1 | 内存:170.85M (峰值 170.85M) | 时间:00:00.01 | Syncing mc_headlights
+帧号:1 | 内存:170.88M (峰值 170.88M) | 时间:00:00.01 | Syncing mc_head_number
+帧号:1 | 内存:170.89M (峰值 170.89M) | 时间:00:00.01 | Syncing mc_cab_roof
+帧号:1 | 内存:171.03M (峰值 171.04M) | 时间:00:00.01 | Syncing mc_cab_platform
+帧号:1 | 内存:171.07M (峰值 171.07M) | 时间:00:00.01 | Syncing mc_lcd
+帧号:1 | 内存:171.08M (峰值 171.08M) | 时间:00:00.01 | Syncing mc_cab_glass
+帧号:1 | 内存:171.09M (峰值 171.09M) | 时间:00:00.01 | Syncing mp_interior
+帧号:1 | 内存:172.75M (峰值 172.82M) | 时间:00:00.01 | Syncing mp_shell
+帧号:1 | 内存:173.25M (峰值 173.27M) | 时间:00:00.01 | Syncing mp_glazing
+帧号:1 | 内存:173.28M (峰值 173.29M) | 时间:00:00.01 | Syncing mp_passenger_lcd
+帧号:1 | 内存:173.29M (峰值 173.29M) | 时间:00:00.01 | Syncing mp_door_l_0_a
+帧号:1 | 内存:173.33M (峰值 173.33M) | 时间:00:00.01 | Syncing mp_door_l_0_a_glass
+帧号:1 | 内存:173.34M (峰值 173.34M) | 时间:00:00.01 | Syncing mp_door_l_0_b
+帧号:1 | 内存:173.37M (峰值 173.37M) | 时间:00:00.01 | Syncing mp_door_l_0_b_glass
+帧号:1 | 内存:173.39M (峰值 173.39M) | 时间:00:00.01 | Syncing mp_door_l_1_a
+帧号:1 | 内存:173.42M (峰值 173.42M) | 时间:00:00.01 | Syncing mp_door_l_1_a_glass
+帧号:1 | 内存:173.46M (峰值 173.46M) | 时间:00:00.01 | Syncing mp_door_l_1_b
+帧号:1 | 内存:173.50M (峰值 173.50M) | 时间:00:00.01 | Syncing mp_door_l_1_b_glass
+帧号:1 | 内存:173.51M (峰值 173.51M) | 时间:00:00.01 | Syncing mp_seats
+帧号:1 | 内存:174.17M (峰值 174.19M) | 时间:00:00.02 | Syncing mp_lights
+帧号:1 | 内存:174.19M (峰值 174.19M) | 时间:00:00.02 | Syncing mp_door_r_0_a
+帧号:1 | 内存:174.22M (峰值 174.22M) | 时间:00:00.02 | Syncing mp_door_r_0_a_glass
+帧号:1 | 内存:174.23M (峰值 174.23M) | 时间:00:00.02 | Syncing mp_door_r_0_b
+帧号:1 | 内存:174.26M (峰值 174.26M) | 时间:00:00.02 | Syncing mp_door_r_0_b_glass
+帧号:1 | 内存:174.28M (峰值 174.28M) | 时间:00:00.02 | Syncing mp_door_r_1_a
+帧号:1 | 内存:174.31M (峰值 174.31M) | 时间:00:00.02 | Syncing mp_door_r_1_a_glass
+帧号:1 | 内存:174.32M (峰值 174.32M) | 时间:00:00.02 | Syncing mp_door_r_1_b
+帧号:1 | 内存:174.35M (峰值 174.35M) | 时间:00:00.02 | Syncing mp_door_r_1_b_glass
+帧号:1 | 内存:174.37M (峰值 174.37M) | 时间:00:00.02 | Syncing mc_interior.001
+帧号:1 | 内存:176.47M (峰值 176.56M) | 时间:00:00.02 | Syncing mc_shell.001
+帧号:1 | 内存:177.76M (峰值 177.81M) | 时间:00:00.02 | Syncing mc_glazing.001
+帧号:1 | 内存:178.70M (峰值 178.74M) | 时间:00:00.02 | Syncing mc_passenger_lcd.001
+帧号:1 | 内存:178.72M (峰值 178.74M) | 时间:00:00.02 | Syncing mc_door_l_0_a.001
+帧号:1 | 内存:178.75M (峰值 178.75M) | 时间:00:00.02 | Syncing mc_door_l_0_a_glass.001
+帧号:1 | 内存:178.76M (峰值 178.76M) | 时间:00:00.02 | Syncing mc_door_l_0_b.001
+帧号:1 | 内存:178.80M (峰值 178.80M) | 时间:00:00.02 | Syncing mc_door_l_0_b_glass.001
+帧号:1 | 内存:178.81M (峰值 178.81M) | 时间:00:00.02 | Syncing mc_door_l_1_a.001
+帧号:1 | 内存:178.84M (峰值 178.84M) | 时间:00:00.02 | Syncing mc_door_l_1_a_glass.001
+帧号:1 | 内存:178.86M (峰值 178.86M) | 时间:00:00.02 | Syncing mc_door_l_1_b.001
+帧号:1 | 内存:178.89M (峰值 178.89M) | 时间:00:00.02 | Syncing mc_door_l_1_b_glass.001
+帧号:1 | 内存:178.90M (峰值 178.90M) | 时间:00:00.02 | Syncing mc_seats.001
+帧号:1 | 内存:179.44M (峰值 179.46M) | 时间:00:00.02 | Syncing mc_lights.001
+帧号:1 | 内存:179.46M (峰值 179.46M) | 时间:00:00.02 | Syncing mc_door_r_0_a.001
+帧号:1 | 内存:179.49M (峰值 179.49M) | 时间:00:00.02 | Syncing mc_door_r_0_a_glass.001
+帧号:1 | 内存:179.50M (峰值 179.50M) | 时间:00:00.02 | Syncing mc_door_r_0_b.001
+帧号:1 | 内存:179.53M (峰值 179.53M) | 时间:00:00.02 | Syncing mc_door_r_0_b_glass.001
+帧号:1 | 内存:179.55M (峰值 179.55M) | 时间:00:00.02 | Syncing mc_door_r_1_a.001
+帧号:1 | 内存:179.61M (峰值 179.61M) | 时间:00:00.02 | Syncing mc_door_r_1_a_glass.001
+帧号:1 | 内存:179.63M (峰值 179.63M) | 时间:00:00.02 | Syncing mc_door_r_1_b.001
+帧号:1 | 内存:179.66M (峰值 179.66M) | 时间:00:00.02 | Syncing mc_door_r_1_b_glass.001
+帧号:1 | 内存:179.67M (峰值 179.67M) | 时间:00:00.02 | Syncing mc_headlights.001
+帧号:1 | 内存:179.69M (峰值 179.70M) | 时间:00:00.02 | Syncing mc_head_number.001
+帧号:1 | 内存:179.71M (峰值 179.71M) | 时间:00:00.02 | Syncing mc_cab_roof.001
+帧号:1 | 内存:179.85M (峰值 179.85M) | 时间:00:00.02 | Syncing mc_cab_platform.001
+帧号:1 | 内存:179.88M (峰值 179.88M) | 时间:00:00.02 | Syncing mc_lcd.001
+帧号:1 | 内存:179.90M (峰值 179.90M) | 时间:00:00.02 | Syncing mc_cab_glass.001
+帧号:1 | 内存:179.91M (峰值 179.91M) | 时间:00:00.02 | Syncing bogie_bogie
+帧号:1 | 内存:179.99M (峰值 179.99M) | 时间:00:00.02 | Syncing bogie_bogie.001
+帧号:1 | 内存:180.07M (峰值 180.07M) | 时间:00:00.02 | Syncing bogie_bogie.002
+帧号:1 | 内存:180.14M (峰值 180.14M) | 时间:00:00.02 | Syncing bogie_bogie.003
+帧号:1 | 内存:180.22M (峰值 180.22M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.23M (峰值 180.44M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.23M (峰值 180.44M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.24M (峰值 180.44M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.24M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.25M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.25M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.26M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.26M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.27M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.27M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.28M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.28M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.32M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.32M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.33M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.33M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.34M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.34M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.35M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.35M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.36M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.36M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.37M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.37M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.38M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.38M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.39M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.39M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.40M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.40M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.41M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.41M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.42M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.42M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.43M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.43M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.44M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.44M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.44M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.45M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.45M (峰值 180.45M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.46M (峰值 180.46M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.46M (峰值 180.46M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.47M (峰值 180.47M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.47M (峰值 180.47M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.48M (峰值 180.48M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.49M (峰值 180.49M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.49M (峰值 180.49M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.50M (峰值 180.50M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.50M (峰值 180.50M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.51M (峰值 180.51M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.51M (峰值 180.51M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.52M (峰值 180.52M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.52M (峰值 180.52M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.53M (峰值 180.53M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.53M (峰值 180.53M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.53M (峰值 180.53M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.54M (峰值 180.54M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.54M (峰值 180.54M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.55M (峰值 180.55M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.55M (峰值 180.55M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.56M (峰值 180.56M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.56M (峰值 180.56M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.57M (峰值 180.57M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.57M (峰值 180.57M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.58M (峰值 180.58M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.58M (峰值 180.58M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.59M (峰值 180.59M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.59M (峰值 180.59M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.60M (峰值 180.60M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.60M (峰值 180.60M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.61M (峰值 180.61M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.61M (峰值 180.61M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.62M (峰值 180.62M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.62M (峰值 180.62M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.63M (峰值 180.63M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.63M (峰值 180.63M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.64M (峰值 180.64M) | 时间:00:00.02 | Syncing Studio
+帧号:1 | 内存:180.64M (峰值 180.85M) | 时间:00:00.02 | Syncing 面光
+帧号:1 | 内存:180.64M (峰值 180.85M) | 时间:00:00.02 | Syncing 面光.001
+帧号:1 | 内存:180.64M (峰值 180.85M) | 时间:00:00.02 | Syncing 面光.002
+帧号:1 | 内存:180.64M (峰值 180.85M) | 时间:00:00.02 | Syncing 面光.003
+帧号:1 | 内存:180.64M (峰值 180.85M) | 时间:00:00.02 | Syncing 摄像机
+帧号:1 | 内存:175.83M (峰值 180.85M) | 时间:00:00.02 | Rendering 1 / 32 samples
+帧号:1 | 内存:167.88M (峰值 180.85M) | 时间:00:00.18 | Rendering 26 / 32 samples
+帧号:1 | 内存:167.88M (峰值 180.85M) | 时间:00:00.20 | Rendering 32 / 32 samples
+Saved: 'E:\MC 1.20.1 联机用\.minecraft\versions\1.20.4-Fabric\resourcepacks\济南地铁-济阳线-6.1sol\preview\v13_tail_plenum_before.png'
+ Time: 00:00.30 (Saving: 00:00.08)
+
+帧号:1 | 内存:165.31M (峰值 165.49M) | 时间:00:00.00 | Syncing mc_interior
+帧号:1 | 内存:167.47M (峰值 167.56M) | 时间:00:00.01 | Syncing mc_shell
+帧号:1 | 内存:168.76M (峰值 168.80M) | 时间:00:00.01 | Syncing mc_glazing
+帧号:1 | 内存:169.70M (峰值 169.73M) | 时间:00:00.01 | Syncing mc_passenger_lcd
+帧号:1 | 内存:169.72M (峰值 169.73M) | 时间:00:00.01 | Syncing mc_door_l_0_a
+帧号:1 | 内存:169.75M (峰值 169.75M) | 时间:00:00.01 | Syncing mc_door_l_0_a_glass
+帧号:1 | 内存:169.76M (峰值 169.76M) | 时间:00:00.01 | Syncing mc_door_l_0_b
+帧号:1 | 内存:170.01M (峰值 170.01M) | 时间:00:00.01 | Syncing mc_door_l_0_b_glass
+帧号:1 | 内存:170.03M (峰值 170.03M) | 时间:00:00.01 | Syncing mc_door_l_1_a
+帧号:1 | 内存:170.06M (峰值 170.06M) | 时间:00:00.01 | Syncing mc_door_l_1_a_glass
+帧号:1 | 内存:170.07M (峰值 170.07M) | 时间:00:00.01 | Syncing mc_door_l_1_b
+帧号:1 | 内存:170.10M (峰值 170.10M) | 时间:00:00.01 | Syncing mc_door_l_1_b_glass
+帧号:1 | 内存:170.12M (峰值 170.12M) | 时间:00:00.01 | Syncing mc_seats
+帧号:1 | 内存:170.66M (峰值 170.67M) | 时间:00:00.01 | Syncing mc_lights
+帧号:1 | 内存:170.67M (峰值 170.67M) | 时间:00:00.01 | Syncing mc_door_r_0_a
+帧号:1 | 内存:170.70M (峰值 170.70M) | 时间:00:00.01 | Syncing mc_door_r_0_a_glass
+帧号:1 | 内存:170.72M (峰值 170.72M) | 时间:00:00.01 | Syncing mc_door_r_0_b
+帧号:1 | 内存:170.75M (峰值 170.75M) | 时间:00:00.01 | Syncing mc_door_r_0_b_glass
+帧号:1 | 内存:170.76M (峰值 170.76M) | 时间:00:00.01 | Syncing mc_door_r_1_a
+帧号:1 | 内存:170.79M (峰值 170.79M) | 时间:00:00.01 | Syncing mc_door_r_1_a_glass
+帧号:1 | 内存:170.81M (峰值 170.81M) | 时间:00:00.01 | Syncing mc_door_r_1_b
+帧号:1 | 内存:170.84M (峰值 170.84M) | 时间:00:00.01 | Syncing mc_door_r_1_b_glass
+帧号:1 | 内存:170.85M (峰值 170.85M) | 时间:00:00.01 | Syncing mc_headlights
+帧号:1 | 内存:170.88M (峰值 170.88M) | 时间:00:00.01 | Syncing mc_head_number
+帧号:1 | 内存:170.89M (峰值 170.89M) | 时间:00:00.01 | Syncing mc_cab_roof
+帧号:1 | 内存:171.03M (峰值 171.04M) | 时间:00:00.01 | Syncing mc_cab_platform
+帧号:1 | 内存:171.07M (峰值 171.07M) | 时间:00:00.01 | Syncing mc_lcd
+帧号:1 | 内存:171.08M (峰值 171.08M) | 时间:00:00.01 | Syncing mc_cab_glass
+帧号:1 | 内存:171.09M (峰值 171.09M) | 时间:00:00.01 | Syncing mp_interior
+帧号:1 | 内存:172.75M (峰值 172.82M) | 时间:00:00.01 | Syncing mp_shell
+帧号:1 | 内存:173.25M (峰值 173.27M) | 时间:00:00.01 | Syncing mp_glazing
+帧号:1 | 内存:173.28M (峰值 173.29M) | 时间:00:00.01 | Syncing mp_passenger_lcd
+帧号:1 | 内存:173.29M (峰值 173.29M) | 时间:00:00.01 | Syncing mp_door_l_0_a
+帧号:1 | 内存:173.33M (峰值 173.33M) | 时间:00:00.01 | Syncing mp_door_l_0_a_glass
+帧号:1 | 内存:173.34M (峰值 173.34M) | 时间:00:00.01 | Syncing mp_door_l_0_b
+帧号:1 | 内存:173.37M (峰值 173.37M) | 时间:00:00.01 | Syncing mp_door_l_0_b_glass
+帧号:1 | 内存:173.39M (峰值 173.39M) | 时间:00:00.01 | Syncing mp_door_l_1_a
+帧号:1 | 内存:173.42M (峰值 173.42M) | 时间:00:00.01 | Syncing mp_door_l_1_a_glass
+帧号:1 | 内存:173.46M (峰值 173.46M) | 时间:00:00.01 | Syncing mp_door_l_1_b
+帧号:1 | 内存:173.50M (峰值 173.50M) | 时间:00:00.01 | Syncing mp_door_l_1_b_glass
+帧号:1 | 内存:173.51M (峰值 173.51M) | 时间:00:00.01 | Syncing mp_seats
+帧号:1 | 内存:174.17M (峰值 174.19M) | 时间:00:00.01 | Syncing mp_lights
+帧号:1 | 内存:174.19M (峰值 174.19M) | 时间:00:00.01 | Syncing mp_door_r_0_a
+帧号:1 | 内存:174.22M (峰值 174.22M) | 时间:00:00.01 | Syncing mp_door_r_0_a_glass
+帧号:1 | 内存:174.23M (峰值 174.23M) | 时间:00:00.01 | Syncing mp_door_r_0_b
+帧号:1 | 内存:174.26M (峰值 174.26M) | 时间:00:00.01 | Syncing mp_door_r_0_b_glass
+帧号:1 | 内存:174.28M (峰值 174.28M) | 时间:00:00.01 | Syncing mp_door_r_1_a
+帧号:1 | 内存:174.31M (峰值 174.31M) | 时间:00:00.01 | Syncing mp_door_r_1_a_glass
+帧号:1 | 内存:174.32M (峰值 174.32M) | 时间:00:00.01 | Syncing mp_door_r_1_b
+帧号:1 | 内存:174.35M (峰值 174.35M) | 时间:00:00.01 | Syncing mp_door_r_1_b_glass
+帧号:1 | 内存:174.37M (峰值 174.37M) | 时间:00:00.01 | Syncing mc_interior.001
+帧号:1 | 内存:176.47M (峰值 176.56M) | 时间:00:00.01 | Syncing mc_shell.001
+帧号:1 | 内存:177.76M (峰值 177.81M) | 时间:00:00.01 | Syncing mc_glazing.001
+帧号:1 | 内存:178.70M (峰值 178.74M) | 时间:00:00.01 | Syncing mc_passenger_lcd.001
+帧号:1 | 内存:178.72M (峰值 178.74M) | 时间:00:00.01 | Syncing mc_door_l_0_a.001
+帧号:1 | 内存:178.75M (峰值 178.75M) | 时间:00:00.01 | Syncing mc_door_l_0_a_glass.001
+帧号:1 | 内存:178.76M (峰值 178.76M) | 时间:00:00.01 | Syncing mc_door_l_0_b.001
+帧号:1 | 内存:178.80M (峰值 178.80M) | 时间:00:00.01 | Syncing mc_door_l_0_b_glass.001
+帧号:1 | 内存:178.81M (峰值 178.81M) | 时间:00:00.01 | Syncing mc_door_l_1_a.001
+帧号:1 | 内存:178.84M (峰值 178.84M) | 时间:00:00.01 | Syncing mc_door_l_1_a_glass.001
+帧号:1 | 内存:178.86M (峰值 178.86M) | 时间:00:00.01 | Syncing mc_door_l_1_b.001
+帧号:1 | 内存:178.89M (峰值 178.89M) | 时间:00:00.01 | Syncing mc_door_l_1_b_glass.001
+帧号:1 | 内存:178.90M (峰值 178.90M) | 时间:00:00.01 | Syncing mc_seats.001
+帧号:1 | 内存:179.44M (峰值 179.46M) | 时间:00:00.01 | Syncing mc_lights.001
+帧号:1 | 内存:179.46M (峰值 179.46M) | 时间:00:00.01 | Syncing mc_door_r_0_a.001
+帧号:1 | 内存:179.49M (峰值 179.49M) | 时间:00:00.01 | Syncing mc_door_r_0_a_glass.001
+帧号:1 | 内存:179.50M (峰值 179.50M) | 时间:00:00.01 | Syncing mc_door_r_0_b.001
+帧号:1 | 内存:179.53M (峰值 179.53M) | 时间:00:00.01 | Syncing mc_door_r_0_b_glass.001
+帧号:1 | 内存:179.55M (峰值 179.55M) | 时间:00:00.01 | Syncing mc_door_r_1_a.001
+帧号:1 | 内存:179.61M (峰值 179.61M) | 时间:00:00.01 | Syncing mc_door_r_1_a_glass.001
+帧号:1 | 内存:179.63M (峰值 179.63M) | 时间:00:00.01 | Syncing mc_door_r_1_b.001
+帧号:1 | 内存:179.66M (峰值 179.66M) | 时间:00:00.01 | Syncing mc_door_r_1_b_glass.001
+帧号:1 | 内存:179.67M (峰值 179.67M) | 时间:00:00.01 | Syncing mc_headlights.001
+帧号:1 | 内存:179.69M (峰值 179.70M) | 时间:00:00.01 | Syncing mc_head_number.001
+帧号:1 | 内存:179.71M (峰值 179.71M) | 时间:00:00.01 | Syncing mc_cab_roof.001
+帧号:1 | 内存:179.85M (峰值 179.85M) | 时间:00:00.01 | Syncing mc_cab_platform.001
+帧号:1 | 内存:179.88M (峰值 179.88M) | 时间:00:00.01 | Syncing mc_lcd.001
+帧号:1 | 内存:179.90M (峰值 179.90M) | 时间:00:00.01 | Syncing mc_cab_glass.001
+帧号:1 | 内存:179.91M (峰值 179.91M) | 时间:00:00.01 | Syncing bogie_bogie
+帧号:1 | 内存:179.99M (峰值 179.99M) | 时间:00:00.01 | Syncing bogie_bogie.001
+帧号:1 | 内存:180.07M (峰值 180.07M) | 时间:00:00.01 | Syncing bogie_bogie.002
+帧号:1 | 内存:180.14M (峰值 180.14M) | 时间:00:00.01 | Syncing bogie_bogie.003
+帧号:1 | 内存:180.22M (峰值 180.22M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.23M (峰值 180.44M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.23M (峰值 180.44M) | 时间:00:00.01 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.24M (峰值 180.44M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.24M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.25M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.25M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.26M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.26M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.27M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.27M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.28M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.28M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.32M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.32M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.33M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.33M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.34M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.34M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.35M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.35M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.36M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.36M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.37M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.37M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.38M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.38M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.39M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.39M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.40M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.40M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.41M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.41M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.42M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.42M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.43M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.43M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.44M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.44M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.44M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.45M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.45M (峰值 180.45M) | 时间:00:00.01 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.46M (峰值 180.46M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.46M (峰值 180.46M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.47M (峰值 180.47M) | 时间:00:00.01 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.47M (峰值 180.47M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.48M (峰值 180.48M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.49M (峰值 180.49M) | 时间:00:00.01 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.49M (峰值 180.49M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.50M (峰值 180.50M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.50M (峰值 180.50M) | 时间:00:00.01 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.51M (峰值 180.51M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.51M (峰值 180.51M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.52M (峰值 180.52M) | 时间:00:00.01 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.52M (峰值 180.52M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.53M (峰值 180.53M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.53M (峰值 180.53M) | 时间:00:00.01 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.53M (峰值 180.53M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.54M (峰值 180.54M) | 时间:00:00.01 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.54M (峰值 180.54M) | 时间:00:00.01 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.55M (峰值 180.55M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.55M (峰值 180.55M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.56M (峰值 180.56M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.56M (峰值 180.56M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.57M (峰值 180.57M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.57M (峰值 180.57M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.58M (峰值 180.58M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.58M (峰值 180.58M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.59M (峰值 180.59M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.59M (峰值 180.59M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.60M (峰值 180.60M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.60M (峰值 180.60M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.61M (峰值 180.61M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.61M (峰值 180.61M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.62M (峰值 180.62M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.62M (峰值 180.62M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.63M (峰值 180.63M) | 时间:00:00.02 | Syncing Native articulation preview, oute
+帧号:1 | 内存:180.63M (峰值 180.63M) | 时间:00:00.02 | Syncing Native articulation preview, uppe
+帧号:1 | 内存:180.64M (峰值 180.64M) | 时间:00:00.02 | Syncing Studio
+帧号:1 | 内存:180.64M (峰值 180.85M) | 时间:00:00.02 | Syncing 面光
+帧号:1 | 内存:180.64M (峰值 180.85M) | 时间:00:00.02 | Syncing 面光.001
+帧号:1 | 内存:180.64M (峰值 180.85M) | 时间:00:00.02 | Syncing 面光.002
+帧号:1 | 内存:180.64M (峰值 180.85M) | 时间:00:00.02 | Syncing 面光.003
+帧号:1 | 内存:180.64M (峰值 180.85M) | 时间:00:00.02 | Syncing 摄像机
+帧号:1 | 内存:175.83M (峰值 180.85M) | 时间:00:00.02 | Rendering 1 / 32 samples
+帧号:1 | 内存:167.88M (峰值 180.85M) | 时间:00:00.13 | Rendering 26 / 32 samples
+帧号:1 | 内存:167.88M (峰值 180.85M) | 时间:00:00.16 | Rendering 32 / 32 samples
+Saved: 'E:\MC 1.20.1 联机用\.minecraft\versions\1.20.4-Fabric\resourcepacks\济南地铁-济阳线-6.1sol\preview\v13_middle_plenum_before.png'
+ Time: 00:00.25 (Saving: 00:00.08)
+
+hello kumopult!
+goodbye kumopult!

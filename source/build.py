@@ -2,6 +2,7 @@
 import json, math, pathlib, uuid, base64, zipfile
 import numpy as np
 from PIL import Image,ImageDraw,ImageFont,ImageOps
+from surface_sides import mark_sheets, expanded_faces
 from livery import TRAIN_LENGTH, SILVER, curve, draw_train_side, draw_cheek_base, smooth_outline
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 A=ROOT/'assets/mtr/jiyang'; M=A/'models'; P=A/'properties'; T=A/'textures'
@@ -263,6 +264,7 @@ class Mesh:
   self.poly(g,rings[0][::-1],c);self.poly(g,rings[1],c)
   for i in range(n):j=(i+1)%n;self.poly(g,[rings[0][i],rings[0][j],rings[1][j],rings[1][i]],c)
  def write(self,name):
+  mark_sheets(self.groups)
   lines=['# Independent SFY08 metre geometry','mtllib jiyang.mtl'];idx=1;ni=1
   # Smooth normals on the painted outer skin only. Match position across the
   # front, cheek and roof groups as well as across their UV boundaries.
@@ -280,15 +282,17 @@ class Mesh:
   for g,fs in self.groups.items():
    if g.startswith('door_') or g=='cab_glass':continue
    lines+=['g '+g,'usemtl atlas']
-   for f in fs:
+   for f in expanded_faces(fs):
     vs=f['v'];n=unit_normal(vs)
     if n is None:continue
     lines+=['v '+' '.join(f'{q:.6f}' for q in v) for v in vs]
     lines+=['vt '+' '.join(f'{q:.7f}' for q in uv) for uv in f['uv']]
     flat_side=max(v[0] for v in vs)-min(v[0] for v in vs)<1e-7 and abs(abs(vs[0][0])-1.345)<1e-6
     for v in vs:
-     similar=[vnormal for vnormal in normals.get(key(v),[]) if np.dot(n,vnormal)>.70] if g in skin and not flat_side else []
+     seed=-n if f.get('_backSide') else n
+     similar=[vnormal for vnormal in normals.get(key(v),[]) if np.dot(seed,vnormal)>.70] if g in skin and not flat_side else []
      normal=sum(similar) if similar else n
+     if similar and f.get('_backSide'):normal=-normal
      normal=normal/np.linalg.norm(normal)
      lines.append('vn '+' '.join(f'{q:.7f}' for q in normal))
     for j in range(1,len(vs)-1):lines+=['f '+' '.join(f'{idx+k}/{idx+k}/{ni+k}' for k in [0,j,j+1])]
@@ -671,6 +675,12 @@ def make_cab(m,h,start,offset):
    m.poly('interior',[(x,y-.044,z) for x,y,z in v[::-1]],'lining')
  # Backing plate spans the entire width across the cab/first-bay roof joint.
  m.box('interior',0,2.911,start-.005,2.63,.125,.28,'lining')
+ # Close the plenum above the lower passenger ceiling. The old backing plate
+ # stopped at 2.9735 m, leaving a rearward view through the single-sided shell.
+ # Follow the cab liner's exact shoulder samples and overlap the backing plate.
+ return_profile=[(upper(q,1)[0],upper(q,1)[1]-.044) for q in roof_samples]
+ return_profile += [(1.345,2.96),(-1.345,2.96)]
+ m.loft('interior',return_profile,start-.012,start+.012,'lining')
  for side in [-1,1]:
   # Solid reveal runs from the partition edge into the cab and passenger wall
   # returns. Its trim remains inboard of the outer livery.
@@ -859,6 +869,6 @@ registration={
           'flipIds':[v['id'] for v in vehicles if not v['id'].endswith('_tmc2')]}
 }
 dump(ROOT/'assets/mtr/mtr_custom_resources.json',{'vehicles':vehicles,'vehicleScripts':[registration],'signs':[],'rails':[],'objects':[],'lifts':[]})
-dump(ROOT/'pack.mcmeta',{'pack':{'pack_format':22,'description':'济南济阳线 SFY08 · 100%低地板有轨电车 · v11 | MTR 4.0.5'}})
+dump(ROOT/'pack.mcmeta',{'pack':{'pack_format':22,'description':'济南济阳线 SFY08 · 100%低地板有轨电车 · v13 | MTR 4.0.5'}})
 icon=Image.new('RGB',(128,128),'#152e41');dd=ImageDraw.Draw(icon);dd.rounded_rectangle((30,10,98,112),18,fill='#d2d6d9');dd.rounded_rectangle((38,17,90,77),10,fill='#192934');dd.line((33,84,95,84),fill='#15c7e8',width=5);dd.text((35,48),'济阳',font=font(25),fill='white');icon.save(ROOT/'pack.png')
 print('Built independent SFY08:',[(k,len(v)) for k,v in scenes.items()])

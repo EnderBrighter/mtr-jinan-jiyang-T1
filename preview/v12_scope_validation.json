@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "addedInteriorFaces": 53,
+  "originalGeometryUnchanged": true,
+  "changedRuntimeAssets": [
+    "assets/mtr/jiyang/models/mc.obj",
+    "assets/mtr/jiyang/models/mc_tail.obj"
+  ],
+  "gameTest": "not performed"
+}
